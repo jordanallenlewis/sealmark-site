@@ -1552,5 +1552,11 @@
     "name": "@usestring/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @usestring/mcp@1.6.0"
+  },
+  {
+    "id": "lhub-kit",
+    "name": "lhub-kit",
+    "ecosystem": "pypi",
+    "launch": "uvx lhub-kit==0.3.5 mcp"
   }
 ]

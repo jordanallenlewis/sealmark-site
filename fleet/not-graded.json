@@ -1,57 +1,78 @@
 {
-  "count": 152,
+  "count": 153,
   "byReason": {
     "missing-runtime": 8,
     "initialize-timeout": 13,
-    "exited-no-error": 72,
-    "dependency-resolution": 27,
-    "bad-launch": 8,
+    "exited-no-error": 73,
     "unknown": 10,
+    "bad-launch": 8,
+    "dependency-resolution": 27,
     "needs-credentials": 11,
     "needs-service": 3
   },
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.30",
+      "version": "4.25.32",
       "lastTried": "2026-11-28",
-      "attempts": 37,
+      "attempts": 38,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.30",
+      "version": "4.15.35",
       "lastTried": "2026-11-28",
-      "attempts": 5,
+      "attempts": 6,
       "reason": "missing-runtime"
     },
     {
       "id": "dosco-deeporg",
-      "version": "3.27.2",
+      "version": "3.28.0",
       "lastTried": "2026-11-28",
-      "attempts": 10,
+      "attempts": 11,
       "reason": "initialize-timeout"
     },
     {
       "id": "getaccord-mcp",
-      "version": "0.9.9",
+      "version": "0.10.1",
+      "lastTried": "2026-11-28",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "ink-q-agy-fast",
+      "version": "0.3.2",
       "lastTried": "2026-11-28",
       "attempts": 1,
       "reason": "exited-no-error"
     },
     {
       "id": "kajisho5-ffmpeg-skill",
-      "version": "4.23.0",
+      "version": "4.26.4",
       "lastTried": "2026-11-28",
-      "attempts": 34,
+      "attempts": 35,
       "reason": "exited-no-error"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.7.1",
+      "id": "minishlab-semble",
+      "version": "0.8.0",
       "lastTried": "2026-11-28",
-      "attempts": 22,
+      "attempts": 3,
+      "reason": "unknown"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.7.3",
+      "lastTried": "2026-11-28",
+      "attempts": 23,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.6.3",
+      "lastTried": "2026-11-28",
+      "attempts": 3,
+      "reason": "bad-launch"
     },
     {
       "id": "czlonkowski-n8n-mcp",
@@ -101,13 +122,6 @@
       "lastTried": "2026-11-27",
       "attempts": 2,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.6.2",
-      "lastTried": "2026-11-27",
-      "attempts": 2,
-      "reason": "bad-launch"
     },
     {
       "id": "arxhr007-aliens-eye",
@@ -192,13 +206,6 @@
       "lastTried": "2026-11-25",
       "attempts": 4,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "minishlab-semble",
-      "version": "0.7.4",
-      "lastTried": "2026-11-25",
-      "attempts": 2,
-      "reason": "unknown"
     },
     {
       "id": "open-webui-mcpo",
