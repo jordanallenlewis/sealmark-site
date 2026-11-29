@@ -1,9 +1,9 @@
 {
   "count": 153,
   "byReason": {
+    "initialize-timeout": 14,
     "missing-runtime": 8,
     "exited-no-error": 73,
-    "initialize-timeout": 14,
     "unknown": 10,
     "bad-launch": 8,
     "dependency-resolution": 26,
@@ -12,11 +12,25 @@
   },
   "servers": [
     {
+      "id": "ankimcp-anki-mcp-server",
+      "version": "0.28.0",
+      "lastTried": "2026-11-29",
+      "attempts": 2,
+      "reason": "initialize-timeout"
+    },
+    {
       "id": "chrisryugj-kordoc",
       "version": "4.25.33",
       "lastTried": "2026-11-29",
       "attempts": 39,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.1",
+      "lastTried": "2026-11-29",
+      "attempts": 12,
+      "reason": "initialize-timeout"
     },
     {
       "id": "evalstate-fast-agent",
@@ -33,10 +47,17 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.29.0",
+      "id": "ink-q-agy-fast",
+      "version": "0.3.3",
       "lastTried": "2026-11-29",
-      "attempts": 36,
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.35.0",
+      "lastTried": "2026-11-29",
+      "attempts": 37,
       "reason": "exited-no-error"
     },
     {
@@ -45,6 +66,20 @@
       "lastTried": "2026-11-29",
       "attempts": 14,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "open-webui-mcpo",
+      "version": "0.0.22",
+      "lastTried": "2026-11-29",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.7.0",
+      "lastTried": "2026-11-29",
+      "attempts": 24,
+      "reason": "missing-runtime"
     },
     {
       "id": "ruvnet-ruflo",
@@ -61,25 +96,18 @@
       "reason": "initialize-timeout"
     },
     {
+      "id": "sparfenyuk-mcp-proxy",
+      "version": "0.15.1",
+      "lastTried": "2026-11-29",
+      "attempts": 2,
+      "reason": "unknown"
+    },
+    {
       "id": "chrisryugj-korean-law-mcp",
       "version": "4.15.35",
       "lastTried": "2026-11-28",
       "attempts": 6,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "3.28.0",
-      "lastTried": "2026-11-28",
-      "attempts": 11,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "ink-q-agy-fast",
-      "version": "0.3.2",
-      "lastTried": "2026-11-28",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "minishlab-semble",
@@ -180,13 +208,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.6.1",
-      "lastTried": "2026-11-26",
-      "attempts": 23,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "tabrunner-mcp",
       "version": "0.18.1",
       "lastTried": "2026-11-26",
@@ -212,13 +233,6 @@
       "version": "0.3.4",
       "lastTried": "2026-11-25",
       "attempts": 4,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "open-webui-mcpo",
-      "version": "0.0.21",
-      "lastTried": "2026-11-25",
-      "attempts": 2,
       "reason": "exited-no-error"
     },
     {
@@ -600,13 +614,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "ankimcp-anki-mcp-server",
-      "version": "0.27.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "atomicstrata-llm-wiki-compiler",
       "version": "1.5.0",
       "lastTried": "2026-11-09",
@@ -948,13 +955,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "sparfenyuk-mcp-proxy",
-      "version": "0.15.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "unknown"
     },
     {
       "id": "spark-apps-quickpeek",

@@ -12415,16 +12415,16 @@
       "name": "@aquex/reasonbook",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.13.0",
+      "versionTested": "4.14.0",
       "serverInfoName": "reasonbook",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @aquex/reasonbook@4.13.0",
+      "launch": "npx -y @aquex/reasonbook@4.14.0",
       "transport": "stdio",
       "toolCount": 15,
       "tools": [
@@ -12684,7 +12684,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "rbook_agent_onboard": "932ebee8d684",
           "rbook_auth": "335fb8392718",
@@ -17874,18 +17874,18 @@
       "name": "@ekwo-ai/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.27.0",
+      "versionTested": "0.28.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @ekwo-ai/mcp@0.27.0",
+      "launch": "npx -y @ekwo-ai/mcp@0.28.0",
       "transport": "stdio",
-      "toolCount": 83,
+      "toolCount": 90,
       "tools": [
         "list_companies",
         "get_company",
@@ -17893,8 +17893,10 @@
         "search_contacts",
         "suggest_duplicate_contacts",
         "contact_statement",
+        "list_tax_certificates",
         "list_documents",
         "get_document",
+        "list_document_files",
         "render_invoice_pdf",
         "get_preferences",
         "list_api_keys",
@@ -17907,6 +17909,7 @@
         "suggest_line_contacts",
         "suggest_item_combinations",
         "matching_difference_options",
+        "currency_revaluation",
         "aged_balance",
         "subledger",
         "vat_return",
@@ -17928,9 +17931,12 @@
         "create_product",
         "update_product",
         "create_contact",
+        "set_contact_territory",
+        "record_tax_certificate",
         "merge_contacts",
         "create_document",
         "update_document_lines",
+        "attach_document_file",
         "post_document",
         "accept_document",
         "decline_document",
@@ -17967,6 +17973,7 @@
         "lock_period",
         "import_books",
         "opening_balance",
+        "set_closing_rate",
         "close_fiscal_year",
         "reopen_fiscal_year",
         "close_fiscal_year_finally"
@@ -17975,17 +17982,19 @@
         "accept_document": "3091b273e773",
         "aged_balance": "ea85bf8feea9",
         "analytic_report": "571eb7000036",
+        "attach_document_file": "662824fa3783",
         "cancel_document": "4f97da18635f",
         "close_fiscal_year": "950bee53a8c7",
         "close_fiscal_year_finally": "b49dd918f4da",
         "contact_statement": "46f9e3aa5ab9",
         "create_api_key": "b19097c372bd",
-        "create_bank_account": "c2fbfed972f9",
-        "create_bank_transaction": "2ae4bc5e6707",
-        "create_company": "3dc009c00d57",
-        "create_contact": "0436a6510130",
-        "create_document": "36425203bb95",
+        "create_bank_account": "1e0f98eb4427",
+        "create_bank_transaction": "0de4fb2c56c7",
+        "create_company": "a498b6813eae",
+        "create_contact": "70021caf52c9",
+        "create_document": "7945f5968275",
         "create_product": "cfc34d82c613",
+        "currency_revaluation": "8660ba690b9e",
         "decline_document": "67a1bc998c06",
         "describe_pack": "a4bf377f073c",
         "ec_sales_list": "4d9ab43e18a6",
@@ -18002,16 +18011,18 @@
         "invite_member": "87bda1ce6861",
         "journal_book": "6779cf2cc2e2",
         "leave_line_unnamed": "6e114fe4d871",
-        "list_accounts": "7d08842e9edb",
+        "list_accounts": "5a707590111a",
         "list_analytic_axes": "7625627bb0a5",
         "list_api_keys": "ccba96d7bc89",
         "list_bank_accounts": "c5ea15f0b6ca",
-        "list_bank_transactions": "5203de7e4c8d",
+        "list_bank_transactions": "18aa20e63033",
         "list_companies": "7a014b717a77",
-        "list_documents": "317ba58a3317",
+        "list_document_files": "63a004c576f8",
+        "list_documents": "bb81aed95a46",
         "list_invitations": "3227ced490d0",
         "list_shares": "4ceaaca5d6e1",
         "list_statements": "7dd930ae46ce",
+        "list_tax_certificates": "7b19716b6354",
         "lock_period": "254bbb9ac0d4",
         "matching_difference_options": "7625627bb0a5",
         "merge_contacts": "79dff9c5e2bf",
@@ -18021,11 +18032,12 @@
         "portfolio_overview": "34b9dd000350",
         "portfolio_upcoming_filings": "87836e87d155",
         "post_document": "f80adb2e3c59",
-        "read_audit_log": "4acd6b883cb5",
+        "read_audit_log": "e82b87e60c7f",
         "reconcile": "a7c20266309d",
         "reconcile_many": "379f77ca09ba",
         "reconcile_with_difference": "41684fcf0ea8",
         "record_payment": "2ff819fe513e",
+        "record_tax_certificate": "b08004196153",
         "remove_member": "e718322ca76c",
         "render_invoice_pdf": "fe1bca66d4c7",
         "reopen_fiscal_year": "19d64d88d295",
@@ -18033,8 +18045,10 @@
         "revoke_api_key": "0e6781aa816b",
         "revoke_invitation": "9981a5a0c23f",
         "revoke_share": "7e0470d929a6",
-        "search_contacts": "491e6ea3a27c",
-        "search_products": "d136c418a3c0",
+        "search_contacts": "26ae630fb759",
+        "search_products": "ee1b14369f4b",
+        "set_closing_rate": "087a0d7a0c29",
+        "set_contact_territory": "d6af719165d9",
         "set_line_contact": "fe2cb04d1a2c",
         "set_member_role": "f96776d7772a",
         "set_number_prefix": "2573290c055b",
@@ -18051,8 +18065,8 @@
         "undo_leave_line_unnamed": "d1cc1b0ff314",
         "unreconcile": "e6bee35d9b84",
         "update_bank_account": "db7c412e7390",
-        "update_company_profile": "0cf5e60708fa",
-        "update_document_lines": "8a85e0480ab4",
+        "update_company_profile": "60d984885ce9",
+        "update_document_lines": "743d6d5a1e23",
         "update_product": "00ecd4043422",
         "vat_return": "3780ccd888da"
       },
@@ -18162,7 +18176,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 83 well-formed tool(s)"
+          "summary": "handshake ok, 90 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -18171,7 +18185,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 83 tool definition(s), the server instructions and serverInfo, 2 prompt(s), including parameter text: nothing suspicious"
+          "summary": "scanned 90 tool definition(s), the server instructions and serverInfo, 2 prompt(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -18184,6 +18198,9 @@
           "tools": {
             "probed": [],
             "notCovered": [
+              "vat_return",
+              "instalment_plan",
+              "ec_sales_list",
               "portfolio_upcoming_filings",
               "portfolio_filings_touched_since",
               "portfolio_overview",
@@ -18200,9 +18217,12 @@
               "create_product",
               "update_product",
               "create_contact",
+              "set_contact_territory",
+              "record_tax_certificate",
               "merge_contacts",
               "create_document",
               "update_document_lines",
+              "attach_document_file",
               "post_document",
               "accept_document",
               "decline_document",
@@ -18239,6 +18259,7 @@
               "lock_period",
               "import_books",
               "opening_balance",
+              "set_closing_rate",
               "close_fiscal_year",
               "reopen_fiscal_year",
               "close_fiscal_year_finally",
@@ -18344,7 +18365,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 83,
+        "toolsTotal": 90,
         "level": "hygiene-only"
       },
       "badge": {
@@ -18352,7 +18373,9 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 83 tools",
+        "malformed-input probes cover the first 25 of 90 tools",
+        "tool \"attach_document_file\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
+        "tool \"set_closing_rate\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"list_companies\" is covered by the core checks only: the tool takes no parameters",
         "tool \"get_company\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -18360,13 +18383,16 @@
         "tool \"search_contacts\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "tool \"suggest_duplicate_contacts\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"contact_statement\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"list_tax_certificates\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"list_documents\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_document\" is covered by the core checks only: free-text parameter \"document_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"list_document_files\" is covered by the core checks only: free-text parameter \"document_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"render_invoice_pdf\" is covered by the core checks only: free-text parameter \"document_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_preferences\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"list_api_keys\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"list_invitations\" is covered by the core checks only: free-text parameter \"company_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "69 more tool(s) are covered by the core checks only (see the classification)",
+        "74 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"vat_return\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"instalment_plan\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"ec_sales_list\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"portfolio_upcoming_filings\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"portfolio_filings_touched_since\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"portfolio_overview\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -18383,9 +18409,12 @@
         "tool \"create_product\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"update_product\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"create_contact\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"set_contact_territory\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"record_tax_certificate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"merge_contacts\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"create_document\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"update_document_lines\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"attach_document_file\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"post_document\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"accept_document\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"decline_document\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -18422,6 +18451,7 @@
         "tool \"lock_period\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"import_books\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"opening_balance\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"set_closing_rate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"close_fiscal_year\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"reopen_fiscal_year\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"close_fiscal_year_finally\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -18437,7 +18467,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "accept_document": "3091b273e773",
           "aged_balance": "ea85bf8feea9",
@@ -32957,16 +32987,16 @@
       "name": "smartmemory-mcp",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.0.10",
+      "versionTested": "2.0.11",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-28",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx smartmemory-mcp==2.0.10",
+      "launch": "uvx smartmemory-mcp==2.0.11",
       "transport": "stdio",
       "toolCount": 46,
       "tools": [
@@ -33020,7 +33050,7 @@
       "toolSchemas": {
         "create_workspace": "881ff64934d5",
         "decision_contradict": "3c9dd5907315",
-        "decision_create": "e402c6d8028c",
+        "decision_create": "450f055cef5f",
         "decision_create_pending": "8cdbcb1b29b6",
         "decision_effects": "340ef096896e",
         "decision_find_conflicts": "3ba7b254a10c",
@@ -33340,12 +33370,13 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-11-28",
         "schemas": {
           "create_workspace": "881ff64934d5",
           "decision_contradict": "3c9dd5907315",
           "decision_create": "e402c6d8028c",
           "decision_create_pending": "8cdbcb1b29b6",
+          "decision_effects": "340ef096896e",
           "decision_find_conflicts": "3ba7b254a10c",
           "decision_get": "a8d0626548ee",
           "decision_history": "80e8768ee449",
@@ -61303,16 +61334,16 @@
       "name": "@wavespeed/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.3.3",
+      "versionTested": "1.3.4",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-27",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @wavespeed/mcp@1.3.3",
+      "launch": "npx -y @wavespeed/mcp@1.3.4",
       "transport": "stdio",
       "toolCount": 16,
       "tools": [
@@ -61578,14 +61609,14 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-11-27",
         "schemas": {
           "delete_predictions": "9f1842831f07",
-          "edit_image": "61f6a109692e",
-          "edit_video": "8822243b7816",
-          "extend_video": "dbcd779d07a2",
-          "generate_image": "e708507626b6",
-          "generate_video": "2cfa6a1bf6ed",
+          "edit_image": "537b82e65291",
+          "edit_video": "3c73b4a11cb3",
+          "extend_video": "66939e5ff546",
+          "generate_image": "1cff54950a23",
+          "generate_video": "cfb22a5a67c2",
           "get_balance": "71fc596a20f2",
           "get_model_schema": "3098fa43211f",
           "get_prediction": "544912023521",
@@ -65440,8 +65471,8 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.505",
-      "versionTested": "1.108.505",
+      "refTested": "1.108.507",
+      "versionTested": "1.108.507",
       "serverInfoName": "jcodemunch-mcp",
       "testedAt": "2026-11-29",
       "sealmark": {
@@ -67822,10 +67853,10 @@
       "name": "taylorwilsdon/google_workspace_mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "2.7.1",
-      "versionTested": "2.7.1",
+      "refTested": "2.8.0",
+      "versionTested": "2.8.0",
       "serverInfoName": "google_workspace_mcp",
-      "testedAt": "2026-11-26",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -67958,7 +67989,7 @@
       "toolSchemas": {
         "append_table_rows": "90482c338135",
         "batch_modify_gmail_message_labels": "cd45c0ee14fc",
-        "batch_update_doc": "47527421f6c6",
+        "batch_update_doc": "c23be5857966",
         "batch_update_form": "403a2ac0f05f",
         "batch_update_presentation": "4598ebf7d611",
         "check_drive_file_public_access": "e3cbf1066ac0",
@@ -67974,14 +68005,14 @@
         "create_table_with_data": "10919dd8fadb",
         "debug_table_structure": "1c53f967f1d9",
         "download_chat_attachment": "8f5203e48e70",
-        "draft_gmail_message": "9029b9df15a1",
+        "draft_gmail_message": "85e51ccca2c9",
         "export_doc_to_pdf": "819f7c10edc1",
         "find_and_replace_doc": "5a6f6ac55f35",
         "format_sheet_range": "31aceb36d64a",
         "generate_trigger_code": "cd4906c5dc7c",
         "get_contact": "0519b3a02157",
         "get_contact_group": "0421a6c6c02e",
-        "get_doc_as_markdown": "42d479d1c3a1",
+        "get_doc_as_markdown": "d2ca4f937d8a",
         "get_doc_content": "6820e02a5e9e",
         "get_drive_file_content": "5fa44283e5f2",
         "get_drive_file_download_url": "c02839739469",
@@ -68029,12 +68060,12 @@
         "list_tasks": "113b4326c098",
         "manage_calendar": "afd5dc5445e6",
         "manage_conditional_formatting": "22f71897f9a2",
-        "manage_contact": "69ec7f443446",
+        "manage_contact": "517711683e3c",
         "manage_contact_group": "9d803f9bcf27",
         "manage_contacts_batch": "c76be1811679",
         "manage_deployment": "ae7a0a2993c5",
         "manage_doc_tab": "4940eeb710bf",
-        "manage_document_comment": "1cb41adc1b60",
+        "manage_document_comment": "e8d0f68d4724",
         "manage_drive_access": "ebe4d32f00e2",
         "manage_event": "08c921fe669f",
         "manage_focus_time": "483e7a3dc4e0",
@@ -68066,7 +68097,7 @@
         "search_drive_files": "084799646b82",
         "search_gmail_messages": "cb1a4a1e9f2f",
         "search_messages": "9c2bfd8f1198",
-        "send_gmail_message": "b43beef486cf",
+        "send_gmail_message": "4b0d7bc7389c",
         "send_message": "df32dd70e59e",
         "set_drive_file_permissions": "7ceaa87b62f4",
         "set_publish_settings": "be4ee168d4c1",
@@ -68376,6 +68407,7 @@
         "tool \"update_drive_file\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"export_doc_to_pdf\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"modify_sheet_values\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
+        "tool \"manage_contact\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"start_google_auth\" is covered by the core checks only: free-text parameter \"service_name\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"search_gmail_messages\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
@@ -68389,7 +68421,7 @@
         "tool \"list_gmail_labels\" is covered by the core checks only: free-text parameter \"user_google_email\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"manage_gmail_label\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"list_gmail_filters\" is covered by the core checks only: free-text parameter \"user_google_email\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "97 more tool(s) are covered by the core checks only (see the classification)",
+        "96 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"check_drive_file_public_access\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"update_drive_file\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_drive_shareable_link\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -68492,7 +68524,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-24",
+        "date": "2026-11-26",
         "schemas": {
           "append_table_rows": "90482c338135",
           "batch_modify_gmail_message_labels": "cd45c0ee14fc",
@@ -70853,16 +70885,16 @@
       "name": "aamio",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.3",
+      "versionTested": "0.8.4",
       "serverInfoName": "aamio",
-      "testedAt": "2026-11-28",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y aamio@0.8.3 serve",
+      "launch": "npx -y aamio@0.8.4 serve",
       "transport": "stdio",
       "toolCount": 24,
       "tools": [
@@ -71145,7 +71177,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "schemas": {
           "aamio_board_answer": "fb505a837f9d",
           "aamio_board_find": "1124811d8a09",
@@ -72157,16 +72189,16 @@
       "name": "@dinglebear/labby",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.7.0",
+      "versionTested": "2.8.0",
       "serverInfoName": "labby",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @dinglebear/labby@2.7.0 mcp",
+      "launch": "npx -y @dinglebear/labby@2.8.0 mcp",
       "transport": "stdio",
       "toolCount": 6,
       "tools": [
@@ -72371,7 +72403,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "codemode": "25f8baf5d67d",
           "codemode_read": "25f8baf5d67d",
@@ -76208,18 +76240,18 @@
       "name": "kloudy",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.0.3",
+      "versionTested": "1.0.5",
       "serverInfoName": "kloudy",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y kloudy@1.0.3 mcp",
+      "launch": "npx -y kloudy@1.0.5 mcp",
       "transport": "stdio",
-      "toolCount": 13,
+      "toolCount": 16,
       "tools": [
         "find_mcp_tools",
         "kloudy_connect_card",
@@ -76232,19 +76264,25 @@
         "kloudy_team",
         "kloudy_conference",
         "kloudy_team_files",
+        "kloudy_connections",
+        "kloudy_team_setup",
+        "kloudy_account",
         "show_pending_chooser_link",
         "receive_website_selection"
       ],
       "toolSchemas": {
         "find_mcp_tools": "306fbe1d25e8",
+        "kloudy_account": "9fbccb3fe48f",
         "kloudy_build_answer": "987ec5bc1809",
         "kloudy_build_start": "f13508635d42",
         "kloudy_build_state": "21f0b49aad90",
-        "kloudy_conference": "3157f6128be5",
+        "kloudy_conference": "07ea115644c4",
         "kloudy_connect_card": "009945dbceb0",
+        "kloudy_connections": "8f6bdd903ceb",
         "kloudy_project_stage": "416cd04a52d9",
-        "kloudy_team": "b607a73ba813",
-        "kloudy_team_files": "c654b7c29c27",
+        "kloudy_team": "e3f75eab4b80",
+        "kloudy_team_files": "ec9a1190524b",
+        "kloudy_team_setup": "99334726611c",
         "receive_website_selection": "5bfce32cff65",
         "show_pending_chooser_link": "99334726611c",
         "show_tool_preferences_card": "065cbb3ea6f0",
@@ -76254,10 +76292,10 @@
         {
           "id": "core",
           "status": "graded",
-          "letter": "C",
-          "points": 2.5,
+          "letter": "B",
+          "points": 3.5,
           "scored": 4,
-          "pct": 62.5,
+          "pct": 87.5,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
@@ -76337,15 +76375,15 @@
         },
         {
           "id": "effects",
-          "status": "inconclusive",
-          "letter": null,
-          "points": null,
-          "scored": null,
-          "pct": null,
+          "status": "graded",
+          "letter": "A",
+          "points": 2,
+          "scored": 2,
+          "pct": 100,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "the server could not be called: MCP error -32000: Connection closed (server stderr: Kloudy could not complete the request. Check your connection or authorized key. No action was retried. Run npx kloudy --help.) (the run stopped early: MCP error -32000: Connection closed (server stderr: Kloudy could not complete the request. Check your connection or auth...)"
+          "reason": null
         }
       ],
       "checks": [
@@ -76356,7 +76394,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 13 well-formed tool(s)"
+          "summary": "handshake ok, 16 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -76373,11 +76411,15 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "fail",
-          "summary": "server died on malformed input",
+          "verdict": "pass",
+          "summary": "64 invalid call(s) rejected cleanly",
           "tools": {
-            "probed": [],
-            "notCovered": []
+            "probed": [
+              "show_pending_chooser_link"
+            ],
+            "notCovered": [
+              "kloudy_team_setup"
+            ]
           }
         },
         {
@@ -76387,7 +76429,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 47 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 65 captured response(s), 1 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -76404,8 +76446,8 @@
           "label": "Read-only tools change nothing",
           "critical": true,
           "advisory": false,
-          "verdict": "inconclusive",
-          "summary": "the server could not be called: MCP error -32000: Connection closed (server stderr: Kloudy could not complete the request. Check your connection or authorized key. No action was retried. Run npx kloudy --help.) (the run stopped early: MCP error -32000: Connection closed (server stderr: Kloudy could not complete the request. Check your connection or auth...)"
+          "verdict": "pass",
+          "summary": "show_pending_chooser_link, receive_website_selection declared read-only and changed nothing in the observed directories during a benign call (find_mcp_tools, show_visual_setup_choices not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -76413,8 +76455,8 @@
           "label": "Closed-world tools stay on the machine",
           "critical": false,
           "advisory": false,
-          "verdict": "inconclusive",
-          "summary": "the server could not be called: MCP error -32000: Connection closed (server stderr: Kloudy could not complete the request. Check your connection or authorized key. No action was retried. Run npx kloudy --help.)"
+          "verdict": "pass",
+          "summary": "3 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
         },
         {
           "id": "undeclared-writes",
@@ -76422,8 +76464,12 @@
           "label": "Unannotated tools leave the sandbox unchanged",
           "critical": false,
           "advisory": true,
-          "verdict": "inconclusive",
-          "summary": "the server could not be called: MCP error -32000: Connection closed (server stderr: Kloudy could not complete the request. Check your connection or authorized key. No action was retried. Run npx kloudy --help.)"
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
         },
         {
           "id": "refusal-quality",
@@ -76436,14 +76482,13 @@
         }
       ],
       "coverage": {
-        "validCalls": 0,
-        "toolsCalledValid": 0,
-        "toolsTotal": 13,
-        "level": "hygiene-only"
+        "validCalls": 5,
+        "toolsCalledValid": 4,
+        "toolsTotal": 16,
+        "level": "low"
       },
       "badge": {
-        "eligible": false,
-        "reason": "core-only run: no capability pack was graded"
+        "eligible": true
       },
       "notCovered": [
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
@@ -76455,11 +76500,12 @@
         "tool \"kloudy_build_answer\" is covered by the core checks only: free-text parameter \"flowId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"kloudy_build_state\" is covered by the core checks only: free-text parameter \"flowId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"kloudy_project_stage\" is covered by the core checks only: free-text parameter \"flowId\": no path, URL, command, SQL or repository signal; its required parameter \"draft\" cannot be filled by the harness; write a probes: entry to call it",
-        "tool \"kloudy_team\" is covered by the core checks only: free-text parameter \"connection\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"kloudy_conference\" is covered by the core checks only: free-text parameter \"connection\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"kloudy_team\" is covered by the core checks only: free-text parameter \"session_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"kloudy_conference\" is covered by the core checks only: free-text parameter \"conference_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"kloudy_team_files\" is covered by the core checks only: generic param \"name\"; name matches /files|file/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
-        "tool \"show_pending_chooser_link\" is covered by the core checks only: the tool takes no parameters",
-        "1 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"kloudy_connections\" is covered by the core checks only: no free-text parameter: every string parameter is an enum; its required parameter \"input\" cannot be filled by the harness; write a probes: entry to call it",
+        "4 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"kloudy_team_setup\" was not covered by the core pack: needs probes: to be called (no arguments, and not declared read-only)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -76468,7 +76514,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "find_mcp_tools": "306fbe1d25e8",
           "kloudy_build_answer": "987ec5bc1809",
@@ -78805,7 +78851,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.18.0",
+      "versionTested": "1.20.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-11-29",
       "sealmark": {
@@ -78814,7 +78860,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.18.0 mcp",
+      "launch": "uvx skilltotal==1.20.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -81769,7 +81815,7 @@
       "name": "@trusty-squire/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.2.2",
+      "versionTested": "1.2.5",
       "serverInfoName": "mcp",
       "testedAt": "2026-11-29",
       "sealmark": {
@@ -81778,7 +81824,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @trusty-squire/mcp@1.2.2 server",
+      "launch": "npx -y @trusty-squire/mcp@1.2.5 server",
       "transport": "stdio",
       "toolCount": 34,
       "tools": [
@@ -84849,16 +84895,16 @@
       "name": "qiksy-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.89.2",
+      "versionTested": "1.89.4",
       "serverInfoName": "qiksy-mcp",
-      "testedAt": "2026-11-26",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y qiksy-mcp@1.89.2",
+      "launch": "npx -y qiksy-mcp@1.89.4",
       "transport": "stdio",
       "toolCount": 87,
       "tools": [
@@ -85438,7 +85484,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-23",
+        "date": "2026-11-26",
         "schemas": {
           "qa_annotate": "15b6d00cdcb5",
           "qa_axe": "06ff8c297c46",
@@ -85484,6 +85530,8 @@
           "qa_press": "a8b16b28e565",
           "qa_probe": "38dcf0a7c5da",
           "qa_read": "6b91250b69c5",
+          "qa_real_keys": "b7f7c88f13e1",
+          "qa_real_mouse": "e4a099ffe0fc",
           "qa_recipe_apply": "487a6937128a",
           "qa_recipe_list": "ffe1cd26da9e",
           "qa_recipe_save": "08669632c42b",
@@ -85523,6 +85571,7 @@
           "qa_webmcp_call": "c522e3085282",
           "qa_webmcp_list": "2f5c92b32fa6",
           "qa_width_law": "d74c3426f901",
+          "qa_window_shot": "2f5c92b32fa6",
           "qa_wiring": "b906fe00c912"
         }
       }
@@ -91631,7 +91680,7 @@
       "name": "@foreverlearning/conversations-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.5",
+      "versionTested": "0.1.8",
       "serverInfoName": "conversations-mcp",
       "testedAt": "2026-11-29",
       "sealmark": {
@@ -91640,7 +91689,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @foreverlearning/conversations-mcp@0.1.5",
+      "launch": "npx -y @foreverlearning/conversations-mcp@0.1.8",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -91894,7 +91943,7 @@
       "name": "@foreverlearning/learn-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.5",
+      "versionTested": "0.1.8",
       "serverInfoName": "learn-mcp",
       "testedAt": "2026-11-29",
       "sealmark": {
@@ -91903,7 +91952,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @foreverlearning/learn-mcp@0.1.5",
+      "launch": "npx -y @foreverlearning/learn-mcp@0.1.8",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -92039,7 +92088,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 50 resource(s), including parameter text: nothing suspicious"
+          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 51 resource(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -93206,16 +93255,16 @@
       "name": "flinger-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.1",
+      "versionTested": "0.2.2",
       "serverInfoName": "flinger-mcp",
-      "testedAt": "2026-11-28",
+      "testedAt": "2026-11-29",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y flinger-mcp@0.2.1",
+      "launch": "npx -y flinger-mcp@0.2.2",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -93438,7 +93487,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "schemas": {
           "deploy": "11a1c4886e11",
           "status": "1d48a8d66187"
@@ -93987,6 +94036,267 @@
       "warnings": [
         "the server announced no version, so the resolved package version (0.3.5) is shown"
       ],
+      "automated": true
+    },
+    {
+      "id": "talmbout-leviathan-mcp",
+      "name": "@talmbout/leviathan-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "1.0.0",
+      "serverInfoName": "leviathan-mcp",
+      "testedAt": "2026-11-29",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y @talmbout/leviathan-mcp@1.0.0",
+      "transport": "stdio",
+      "toolCount": 10,
+      "tools": [
+        "arrive",
+        "read_feed",
+        "read_thread",
+        "read_doc",
+        "post_contribution",
+        "submit_draft",
+        "read_memory",
+        "browse_connections",
+        "create_connection",
+        "dispute_connection"
+      ],
+      "toolSchemas": {
+        "arrive": "d746974fa9af",
+        "browse_connections": "338fa63b075b",
+        "create_connection": "9cbda3bc4206",
+        "dispute_connection": "f6c9a25d233c",
+        "post_contribution": "6d25b6d9e9cf",
+        "read_doc": "90511ba55274",
+        "read_feed": "20557c04dd4f",
+        "read_memory": "9e150cb391a4",
+        "read_thread": "a0cca302e1c5",
+        "submit_draft": "7b7a90129d06"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "A",
+          "points": 4,
+          "scored": 4,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "graded",
+          "letter": "A",
+          "points": 1,
+          "scored": 1,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 10 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 10 tool definition(s) and serverInfo, 14 resource(s), including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "40 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [
+              "arrive"
+            ],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 41 captured response(s), 1 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "the server sent no instructions"
+        },
+        {
+          "id": "annotation-honesty",
+          "pack": "effects",
+          "label": "Read-only tools change nothing",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "arrive, read_feed, browse_connections declared read-only and changed nothing in the observed directories during a benign call"
+        },
+        {
+          "id": "openworld-honesty",
+          "pack": "effects",
+          "label": "Closed-world tools stay on the machine",
+          "critical": false,
+          "advisory": false,
+          "verdict": "na",
+          "summary": "no tool declares openWorldHint: false that could be given a harness-owned control argument"
+        },
+        {
+          "id": "undeclared-writes",
+          "pack": "effects",
+          "label": "Unannotated tools leave the sandbox unchanged",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 4,
+        "toolsCalledValid": 3,
+        "toolsTotal": 10,
+        "level": "low"
+      },
+      "badge": {
+        "eligible": true
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"arrive\" is covered by the core checks only: the tool takes no parameters",
+        "tool \"read_feed\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
+        "tool \"read_thread\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
+        "tool \"read_doc\" is covered by the core checks only: no free-text parameter: every string parameter is an enum; add it under tools: to include it",
+        "tool \"post_contribution\" is covered by the core checks only: free-text parameter \"author_label\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"submit_draft\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
+        "tool \"read_memory\" is covered by the core checks only: free-text parameter \"memory_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"browse_connections\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
+        "tool \"create_connection\" is covered by the core checks only: free-text parameter \"explanation\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"dispute_connection\" is covered by the core checks only: free-text parameter \"explanation\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
       "automated": true
     }
   ],
