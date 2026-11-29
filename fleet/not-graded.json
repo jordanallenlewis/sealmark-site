@@ -2,21 +2,63 @@
   "count": 153,
   "byReason": {
     "missing-runtime": 8,
-    "initialize-timeout": 13,
     "exited-no-error": 73,
+    "initialize-timeout": 14,
     "unknown": 10,
     "bad-launch": 8,
-    "dependency-resolution": 27,
+    "dependency-resolution": 26,
     "needs-credentials": 11,
     "needs-service": 3
   },
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.32",
-      "lastTried": "2026-11-28",
-      "attempts": 38,
+      "version": "4.25.33",
+      "lastTried": "2026-11-29",
+      "attempts": 39,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "evalstate-fast-agent",
+      "version": "0.10.70",
+      "lastTried": "2026-11-29",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "getaccord-mcp",
+      "version": "0.10.2",
+      "lastTried": "2026-11-29",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.29.0",
+      "lastTried": "2026-11-29",
+      "attempts": 36,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "marker-inc-korea-autorag",
+      "version": "2.16.1",
+      "lastTried": "2026-11-29",
+      "attempts": 14,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.80.12",
+      "lastTried": "2026-11-29",
+      "attempts": 19,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.7.4",
+      "lastTried": "2026-11-29",
+      "attempts": 24,
+      "reason": "initialize-timeout"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -33,24 +75,10 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "getaccord-mcp",
-      "version": "0.10.1",
-      "lastTried": "2026-11-28",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "ink-q-agy-fast",
       "version": "0.3.2",
       "lastTried": "2026-11-28",
       "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.26.4",
-      "lastTried": "2026-11-28",
-      "attempts": 35,
       "reason": "exited-no-error"
     },
     {
@@ -59,13 +87,6 @@
       "lastTried": "2026-11-28",
       "attempts": 3,
       "reason": "unknown"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.7.3",
-      "lastTried": "2026-11-28",
-      "attempts": 23,
-      "reason": "initialize-timeout"
     },
     {
       "id": "zhouxiaoka-autoclip",
@@ -94,13 +115,6 @@
       "lastTried": "2026-11-27",
       "attempts": 4,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "ruvnet-ruflo",
-      "version": "3.80.11",
-      "lastTried": "2026-11-27",
-      "attempts": 18,
-      "reason": "initialize-timeout"
     },
     {
       "id": "samanhappy-mcphub",
@@ -150,13 +164,6 @@
       "lastTried": "2026-11-26",
       "attempts": 3,
       "reason": "unknown"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.16.0",
-      "lastTried": "2026-11-26",
-      "attempts": 13,
-      "reason": "dependency-resolution"
     },
     {
       "id": "mirobody",
@@ -276,13 +283,6 @@
       "lastTried": "2026-11-23",
       "attempts": 3,
       "reason": "needs-credentials"
-    },
-    {
-      "id": "evalstate-fast-agent",
-      "version": "0.10.65",
-      "lastTried": "2026-11-22",
-      "attempts": 3,
-      "reason": "exited-no-error"
     },
     {
       "id": "plune-ai-cli",

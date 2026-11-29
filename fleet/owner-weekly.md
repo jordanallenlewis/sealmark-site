@@ -1,6 +1,6 @@
 # Owner notices: week of 2026-11-23
 
-Written by `fleet/notify-owners.mjs` on 2026-11-28. "Last 7 days" is 2026-11-22 to 2026-11-28.
+Written by `fleet/notify-owners.mjs` on 2026-11-29. "Last 7 days" is 2026-11-23 to 2026-11-29.
 
 | | Last 7 days | All time |
 |---|---|---|
@@ -25,7 +25,7 @@ None.
 
 None.
 
-## Where every graded server stands (2026-11-28)
+## Where every graded server stands (2026-11-29)
 
 290 graded servers: 0 sent or drafted this run, 29 held for private handling, 24 waiting, 237 skipped.
 
