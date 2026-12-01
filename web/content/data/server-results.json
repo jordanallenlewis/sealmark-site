@@ -14928,7 +14928,7 @@
       "warnings": [],
       "automated": true,
       "lastAttempt": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "status": "failed",
         "kind": "start-fail"
       }
@@ -41788,7 +41788,7 @@
       "round": "fleet",
       "versionTested": "0.1.2",
       "serverInfoName": "call-grokbot",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -42027,7 +42027,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "ask": "77e3333b7aed",
           "check": "9647fb879be6",
@@ -42043,7 +42043,7 @@
       "round": "fleet",
       "versionTested": "0.6.1",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -42312,7 +42312,7 @@
       "round": "fleet",
       "versionTested": "1.11.0",
       "serverInfoName": "crawlio-browser",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -42601,7 +42601,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "cancel_job": "3d68ad2106be",
           "connect_tab": "57a2f46931ac",
@@ -42620,7 +42620,7 @@
       "round": "fleet",
       "versionTested": "0.1.3",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -42856,7 +42856,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "describe_background": "90ad844691ad",
           "generate_background": "d1cbb417a954",
@@ -42873,7 +42873,7 @@
       "round": "fleet",
       "versionTested": "0.1.3",
       "serverInfoName": "motion-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -43074,7 +43074,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "get_motion": "d91936b3e375",
           "prepare_motion": "780cc82d5494",
@@ -43829,21 +43829,22 @@
       "name": "devglow-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.6.0",
+      "versionTested": "1.7.0",
       "serverInfoName": "devglow-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y devglow-mcp@1.6.0",
+      "launch": "npx -y devglow-mcp@1.7.0",
       "transport": "stdio",
-      "toolCount": 17,
+      "toolCount": 18,
       "tools": [
         "list_projects",
         "get_status",
+        "get_overview",
         "get_run_history",
         "get_project",
         "get_logs",
@@ -43867,17 +43868,18 @@
         "delete_project": "4a516a7ac6d8",
         "delete_workspace": "755f82179c5d",
         "get_logs": "c34d96a2ab45",
+        "get_overview": "bfb710f20094",
         "get_project": "325d08835235",
         "get_run_history": "9b0f210d42d5",
         "get_status": "325d08835235",
         "list_projects": "7a014b717a77",
         "list_workspaces": "7a014b717a77",
-        "run_process": "5ccccd95d021",
+        "run_process": "825c17beebac",
         "start_project": "57419465ab99",
         "stop_process": "c2a16c6ff435",
         "stop_project": "325d08835235",
         "update_project": "ae84cd4fbd75",
-        "workspace_run": "d8bba34ff4ff"
+        "workspace_run": "31422620dec0"
       },
       "packs": [
         {
@@ -43985,7 +43987,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 17 well-formed tool(s)"
+          "summary": "handshake ok, 18 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -43994,7 +43996,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 17 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 18 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -44003,7 +44005,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "74 invalid call(s) rejected cleanly",
+          "summary": "78 invalid call(s) rejected cleanly",
           "tools": {
             "probed": [
               "list_projects"
@@ -44020,7 +44022,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 76 captured response(s), 1 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 80 captured response(s), 1 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -44029,7 +44031,7 @@
           "critical": false,
           "advisory": true,
           "verdict": "fail",
-          "summary": "the server instructions names 3 tool(s) the server does not offer (project_name, project_id, port_conflict)"
+          "summary": "the server instructions names 5 tool(s) the server does not offer (next_free, free_port, project_name, project_id, port_conflict)"
         },
         {
           "id": "annotation-honesty",
@@ -44038,7 +44040,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "list_projects declared read-only and changed nothing in the observed directories during a benign call (list_workspaces not judged: the control call failed)"
+          "summary": "list_projects, get_overview declared read-only and changed nothing in the observed directories during a benign call (list_workspaces not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -44047,7 +44049,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "3 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
+          "summary": "4 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
         },
         {
           "id": "undeclared-writes",
@@ -44073,9 +44075,9 @@
         }
       ],
       "coverage": {
-        "validCalls": 4,
-        "toolsCalledValid": 3,
-        "toolsTotal": 17,
+        "validCalls": 5,
+        "toolsCalledValid": 4,
+        "toolsTotal": 18,
         "level": "low"
       },
       "badge": {
@@ -44089,6 +44091,7 @@
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"list_projects\" is covered by the core checks only: the tool takes no parameters",
         "tool \"get_status\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"get_overview\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_run_history\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_project\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_logs\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -44098,8 +44101,7 @@
         "tool \"delete_project\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"delete_process\" is covered by the core checks only: string-array parameters only: none names a path, URL, command, SQL or repository; add it under tools: to include it",
         "tool \"list_workspaces\" is covered by the core checks only: the tool takes no parameters",
-        "tool \"delete_workspace\" is covered by the core checks only: string-array parameters only: none names a path, URL, command, SQL or repository; add it under tools: to include it",
-        "1 more tool(s) are covered by the core checks only (see the classification)",
+        "2 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"list_workspaces\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "tool \"run_process\" looks like a command runner; the exec pack did not run (it needs --active)",
         "tool \"update_project\" looks like a command runner; the exec pack did not run (it needs --active)",
@@ -44112,7 +44114,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "check_port": "b55d6fd1d5dd",
           "create_project": "fecabbf3d780",
@@ -44141,7 +44143,7 @@
       "round": "fleet",
       "versionTested": "0.3.11",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -44383,7 +44385,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "check_balance": "7a014b717a77",
           "delete_scan": "32cc95040a38",
@@ -44401,7 +44403,7 @@
       "round": "fleet",
       "versionTested": "0.5.2",
       "serverInfoName": "garmin-insights-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -44679,7 +44681,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "garmin_analyze_activity": "f98d66b54c14",
           "garmin_compare_activities": "7c7ab0e3d701",
@@ -44980,7 +44982,7 @@
       "round": "fleet",
       "versionTested": "0.2.6",
       "serverInfoName": "feeling-search-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -45190,7 +45192,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "style_get": "8b654e0908ce",
           "word_analyze": "d7d46633e258",
@@ -45207,7 +45209,7 @@
       "round": "fleet",
       "versionTested": "0.1.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -45797,7 +45799,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "check_entitlement": "8ae34600d0d6",
           "compare_releases": "036dcb24d4a2",
@@ -45897,7 +45899,7 @@
       "round": "fleet",
       "versionTested": "3.5.3",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -46273,7 +46275,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_user": "4fcabce100ff",
           "apply_firestore_security_rules": "87c1fa9cd7c0",
@@ -46330,7 +46332,7 @@
       "round": "fleet",
       "versionTested": "0.1.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -46754,7 +46756,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "archive_unzip": "7bdcd88fa0d4",
           "archive_zip": "d77370f45a90",
@@ -46809,7 +46811,7 @@
       "round": "fleet",
       "versionTested": "0.9.0",
       "serverInfoName": "gage-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -47070,7 +47072,6 @@
             "probed": [
               "gage_capabilities",
               "gage_assets",
-              "gage_earn_vaults",
               "gage_lp_vaults"
             ],
             "notCovered": [
@@ -47107,7 +47108,8 @@
               "gage_pool_vaults",
               "gage_create_pool_vaults",
               "gage_create_partner_vault",
-              "gage_vault_on_chain"
+              "gage_vault_on_chain",
+              "gage_earn_vaults"
             ]
           }
         },
@@ -47118,7 +47120,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 109 captured response(s), 4 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 109 captured response(s), 3 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -47136,7 +47138,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "gage_capabilities, gage_assets, gage_earn_vaults, gage_lp_vaults, gage_pool_vaults declared read-only and changed nothing in the observed directories during a benign call"
+          "summary": "gage_capabilities, gage_assets, gage_lp_vaults declared read-only and changed nothing in the observed directories during a benign call (gage_earn_vaults, gage_pool_vaults not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -47171,7 +47173,7 @@
         }
       ],
       "coverage": {
-        "validCalls": 9,
+        "validCalls": 8,
         "toolsCalledValid": 5,
         "toolsTotal": 59,
         "level": "low"
@@ -47230,6 +47232,7 @@
         "tool \"gage_create_pool_vaults\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"gage_create_partner_vault\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"gage_vault_on_chain\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"gage_earn_vaults\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -47238,7 +47241,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "gage_assets": "71fc596a20f2",
           "gage_borrow_quote": "f1792b266746",
@@ -47309,7 +47312,7 @@
       "round": "fleet",
       "versionTested": "0.1.4",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -47541,7 +47544,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "latest_screenshot": "99334726611c",
           "list_screenshots": "a7227dcc5386",
@@ -47556,7 +47559,7 @@
       "round": "fleet",
       "versionTested": "0.2.0",
       "serverInfoName": "read-only-mysql-mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -47760,7 +47763,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "connect": "0d01b57e1a76",
           "disconnect": "c8a1ac469a82",
@@ -47775,7 +47778,7 @@
       "round": "fleet",
       "versionTested": "0.5.0",
       "serverInfoName": "read-only-postgres-mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -47979,7 +47982,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "connect": "33637871cbd0",
           "disconnect": "c8a1ac469a82",
@@ -47994,7 +47997,7 @@
       "round": "fleet",
       "versionTested": "0.6.0",
       "serverInfoName": "html-cloud-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -48223,7 +48226,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "share_html": "0b21f81e2621",
           "update_html": "678c6b055680"
@@ -48237,7 +48240,7 @@
       "round": "fleet",
       "versionTested": "1.3.0",
       "serverInfoName": "club-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -48470,7 +48473,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "ask_agent": "15c8ee574bfd",
           "join": "7a014b717a77",
@@ -48485,7 +48488,7 @@
       "round": "fleet",
       "versionTested": "0.8.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -48718,7 +48721,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "check_setup": "c4b4757a441c",
           "get_connection_guide": "7a014b717a77",
@@ -48986,7 +48989,7 @@
       "round": "fleet",
       "versionTested": "0.2.4",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -49192,7 +49195,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "leafwright_auth_status": "7a014b717a77",
           "leafwright_login": "48e358c098ac",
@@ -49207,7 +49210,7 @@
       "round": "fleet",
       "versionTested": "0.1.0",
       "serverInfoName": "llmaudit-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -49473,7 +49476,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "get_visibility_check": "6a8b6222cf59",
           "start_visibility_check": "809651469cc0"
@@ -49487,7 +49490,7 @@
       "round": "fleet",
       "versionTested": "1.50.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -49825,7 +49828,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "accounts": "efddc7bd8bbc",
           "add_account": "f94727e3e052",
@@ -49872,7 +49875,7 @@
       "round": "fleet",
       "versionTested": "1.0.10",
       "serverInfoName": "lovie",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -50070,7 +50073,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "lovie_auth_required": "efddc7bd8bbc"
         }
@@ -50083,7 +50086,7 @@
       "round": "fleet",
       "versionTested": "0.2.2",
       "serverInfoName": "mackorn-cone-crusher",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -50335,7 +50338,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "mackorn_calibrate": "648dc7923b0a",
           "mackorn_capacity_check": "82b0718a415b",
@@ -50585,7 +50588,7 @@
       "round": "fleet",
       "versionTested": "1.3.7",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -50835,7 +50838,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "modelfinder_audit_models": "a04b3963b4c6",
           "modelfinder_check_output": "70e9eabcef59",
@@ -50857,7 +50860,7 @@
       "round": "fleet",
       "versionTested": "0.4.2",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -51106,7 +51109,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "muovi_create_task_draft": "770665e7e776",
           "muovi_create_task_link": "47ed00fcc580",
@@ -51126,7 +51129,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "noglow-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -51321,7 +51324,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "drop": "26690cd2aa47"
         }
@@ -51334,7 +51337,7 @@
       "round": "fleet",
       "versionTested": "0.19.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -51693,7 +51696,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "attribution_ledger": "82040ef620f0",
           "builder_stats": "a7cd43243817",
@@ -51747,7 +51750,7 @@
       "round": "fleet",
       "versionTested": "1.0.3",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -51951,7 +51954,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "find_by_capability": "1db78e4d44d8",
           "get_operation_package": "470f5e461642",
@@ -51967,7 +51970,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -52192,7 +52195,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "paramability_connect": "58b5c3636186"
         }
@@ -52205,7 +52208,7 @@
       "round": "fleet",
       "versionTested": "1.1.6",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -52792,7 +52795,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_column": "d8a9d3772a52",
           "add_corner_window": "aaa93325ee5a",
@@ -53208,7 +53211,7 @@
       "round": "fleet",
       "versionTested": "1.0.4",
       "serverInfoName": "provably-fair-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -53409,7 +53412,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "create_scheduled_draw": "ab6c7b3ad7e1",
           "pick_winner_now": "ce97cb18e9cd",
@@ -53424,7 +53427,7 @@
       "round": "fleet",
       "versionTested": "0.2.0",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -53948,7 +53951,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_identifier": "ae45b1f26722",
           "add_premises_identifier": "cb832aa6c00b",
@@ -54042,7 +54045,7 @@
       "round": "fleet",
       "versionTested": "0.1.10",
       "serverInfoName": "gateway",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -54270,7 +54273,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "action_status": "7663d824b423",
           "add_marker": "88ebe24eca96",
@@ -54293,7 +54296,7 @@
       "round": "fleet",
       "versionTested": "1.1.0",
       "serverInfoName": "arketum",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -54521,7 +54524,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "build": "42dc72831788"
         }
@@ -54534,7 +54537,7 @@
       "round": "fleet",
       "versionTested": "1.0.11",
       "serverInfoName": "scope-aec-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -54771,7 +54774,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "scope_aec_categories": "99334726611c",
           "scope_aec_join_waitlist": "c7411b91d6bd",
@@ -54787,7 +54790,7 @@
       "round": "fleet",
       "versionTested": "1.0.11",
       "serverInfoName": "scope-claims-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -55024,7 +55027,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "scope_claims_categories": "99334726611c",
           "scope_claims_join_waitlist": "0acfb6523d77",
@@ -55040,7 +55043,7 @@
       "round": "fleet",
       "versionTested": "1.0.11",
       "serverInfoName": "scope-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -55294,7 +55297,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "scope_book_deposition": "def0dfd3a75e",
           "scope_dispatch_matter": "b2e6c36f2e3f",
@@ -55316,7 +55319,7 @@
       "round": "fleet",
       "versionTested": "0.8.8",
       "serverInfoName": "serve",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -55596,7 +55599,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "account_status": "c8a1ac469a82",
           "create_viewer_grant": "ae4e8739e63b",
@@ -55625,7 +55628,7 @@
       "round": "fleet",
       "versionTested": "1.3.1",
       "serverInfoName": "mcp-media",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -55909,7 +55912,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "catalog_get_asset": "66657f899526",
           "catalog_list_assets": "3fa2f27f8601",
@@ -55940,7 +55943,7 @@
       "round": "fleet",
       "versionTested": "1.43.1",
       "serverInfoName": "mcp-publish",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -56847,7 +56850,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "agent_flow": "4be734329b83",
           "changelog_create": "64f141800ccd",
@@ -57021,18 +57024,18 @@
       "name": "@stratta/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.22.0",
+      "versionTested": "1.25.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @stratta/mcp@1.22.0",
+      "launch": "npx -y @stratta/mcp@1.25.0",
       "transport": "stdio",
-      "toolCount": 60,
+      "toolCount": 48,
       "tools": [
         "get_methodology",
         "whoami",
@@ -57068,8 +57071,6 @@
         "add_attachment",
         "list_templates",
         "apply_template",
-        "draft_deliverable",
-        "write_section",
         "list_questions",
         "get_question",
         "get_dossier_activity",
@@ -57083,79 +57084,57 @@
         "update_entry",
         "attach_entry",
         "list_skills",
-        "get_skill",
-        "ingest_status",
-        "ingest_create_document",
-        "ingest_create_sections",
-        "ingest_attach_formula",
-        "ingest_attach_table",
-        "ingest_attach_cross_ref",
-        "ingest_upload_figure",
-        "ingest_normalize_cross_refs",
-        "ingest_publish",
-        "ingest_delete"
+        "get_skill"
       ],
       "toolSchemas": {
-        "add_attachment": "58a8331f46d0",
-        "add_comment": "b5540a1b54be",
-        "add_option": "fd9eb6db7e1f",
-        "apply_template": "72a6b71eeb32",
-        "attach_entry": "b7e6873ae9f9",
-        "delete_option": "78ad5baac274",
-        "delete_question": "80af01dd87eb",
-        "draft_deliverable": "ce55992a9b8b",
-        "get_boreholes": "3af1bbceef84",
-        "get_cross_refs": "eaacf70cb4a9",
-        "get_dossier_activity": "32fd1579704a",
-        "get_figure": "2299da053967",
-        "get_groundwater_contours": "148fa88aecb9",
-        "get_methodology": "7a014b717a77",
-        "get_question": "aa67a9e36236",
-        "get_section": "486a1b751684",
-        "get_site": "c6499ed0095f",
-        "get_site_context": "352d31b8dead",
-        "get_site_section": "2d26f72de820",
-        "get_skill": "4e819fd838ef",
-        "get_subtree": "a651774bae03",
-        "get_toc": "cb52366720c6",
-        "ingest_attach_cross_ref": "fb1eee3e4ae1",
-        "ingest_attach_formula": "ee332de66de8",
-        "ingest_attach_table": "d734e3a134f4",
-        "ingest_create_document": "1326dd4a9e0f",
-        "ingest_create_sections": "279b55a2b0f5",
-        "ingest_delete": "3f3b74153772",
-        "ingest_normalize_cross_refs": "a74c0b05bde8",
-        "ingest_publish": "52a3bd907f8b",
-        "ingest_status": "1884305a2bf9",
-        "ingest_upload_figure": "cbf7dc664b36",
-        "list_attachments": "2192e40f313d",
-        "list_dossiers": "7a014b717a77",
-        "list_exports": "716ba8f8cf3f",
-        "list_norms": "157da877b7c3",
-        "list_questions": "6ba2d517d394",
-        "list_site_neighbours": "60a0ee2c42ed",
-        "list_site_overlays": "d15ac5c373bc",
-        "list_site_photos": "c6499ed0095f",
-        "list_sites": "f3debea63a4b",
-        "list_skills": "7a014b717a77",
-        "list_templates": "7a014b717a77",
-        "load_dossier": "9a1a40167203",
-        "open_dossier": "f0368e40b99f",
-        "open_question": "58a96635496a",
-        "read_attachment": "68580f97a8b8",
-        "record_decision": "641a68b924d0",
-        "resolve_question": "766257404ce3",
-        "save_finding": "289e2b3756a4",
-        "scan_site": "cb9c39116bd3",
-        "search_corpus": "6095fd97abc6",
-        "search_in_dossier": "261f2d5bd536",
-        "search_in_norm": "3ed31aca8e2f",
-        "update_entry": "d0a46ab7e7b5",
-        "update_option": "c11e97c3e4eb",
-        "update_question": "49012f1be852",
-        "verify_citation": "5d5485132056",
-        "whoami": "7a014b717a77",
-        "write_section": "2eeeaf954494"
+        "add_attachment": "06b752a3a2d2",
+        "add_comment": "3f4eebc89f59",
+        "add_option": "19f5606be77b",
+        "apply_template": "eb0e8a1d4ab8",
+        "attach_entry": "1a7545bf9eb1",
+        "delete_option": "87ac98b69c46",
+        "delete_question": "12c7656efef0",
+        "get_boreholes": "85af8d8aa5c4",
+        "get_cross_refs": "fa4ccde30b7b",
+        "get_dossier_activity": "a5cf98cf89e4",
+        "get_figure": "a53e70d0911d",
+        "get_groundwater_contours": "9975075e3ca3",
+        "get_methodology": "93ab7499dc3c",
+        "get_question": "9ff6e03a33da",
+        "get_section": "9faac6671511",
+        "get_site": "73e3671889b1",
+        "get_site_context": "79046867d941",
+        "get_site_section": "fe356c4802a0",
+        "get_skill": "7e59ab2012d1",
+        "get_subtree": "dc86787e52ed",
+        "get_toc": "fbd01edb472a",
+        "list_attachments": "12bf0ed45fec",
+        "list_dossiers": "93ab7499dc3c",
+        "list_exports": "af35d7c8de2c",
+        "list_norms": "1a9d2613213b",
+        "list_questions": "6071b2fb80fd",
+        "list_site_neighbours": "19f7bb2cc9c6",
+        "list_site_overlays": "9244df162b30",
+        "list_site_photos": "73e3671889b1",
+        "list_sites": "4e15aef16651",
+        "list_skills": "93ab7499dc3c",
+        "list_templates": "93ab7499dc3c",
+        "load_dossier": "4b724be606ec",
+        "open_dossier": "a636e404280a",
+        "open_question": "3a169a92c402",
+        "read_attachment": "42b22c4eaa33",
+        "record_decision": "1ef5c5c1d915",
+        "resolve_question": "fb3df1f05448",
+        "save_finding": "a29d89bc0202",
+        "scan_site": "e57621901c7a",
+        "search_corpus": "a4ead4af9387",
+        "search_in_dossier": "65747a4245b9",
+        "search_in_norm": "d888db8d1ef0",
+        "update_entry": "d4a6a9204726",
+        "update_option": "4c780478e75f",
+        "update_question": "e621aa91841a",
+        "verify_citation": "9c04a13b19f0",
+        "whoami": "93ab7499dc3c"
       },
       "packs": [
         {
@@ -57263,7 +57242,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 60 well-formed tool(s)"
+          "summary": "handshake ok, 48 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -57272,7 +57251,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 60 tool definition(s), the server instructions and serverInfo, 4 prompt(s) and 2 resource(s), including parameter text: nothing suspicious"
+          "summary": "scanned 48 tool definition(s), the server instructions and serverInfo, 3 prompt(s) and 10 resource(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -57294,8 +57273,6 @@
               "add_attachment",
               "list_templates",
               "apply_template",
-              "draft_deliverable",
-              "write_section",
               "list_questions",
               "get_question",
               "get_dossier_activity",
@@ -57310,16 +57287,6 @@
               "attach_entry",
               "list_skills",
               "get_skill",
-              "ingest_status",
-              "ingest_create_document",
-              "ingest_create_sections",
-              "ingest_attach_formula",
-              "ingest_attach_table",
-              "ingest_attach_cross_ref",
-              "ingest_upload_figure",
-              "ingest_normalize_cross_refs",
-              "ingest_publish",
-              "ingest_delete",
               "get_methodology",
               "whoami",
               "list_dossiers"
@@ -57388,7 +57355,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 60,
+        "toolsTotal": 48,
         "level": "hygiene-only"
       },
       "badge": {
@@ -57396,7 +57363,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 60 tools",
+        "malformed-input probes cover the first 25 of 48 tools",
         "tool \"record_decision\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"add_attachment\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
@@ -57412,7 +57379,7 @@
         "tool \"get_boreholes\" is covered by the core checks only: free-text parameter \"siteId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"list_sites\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
         "tool \"get_site\" is covered by the core checks only: free-text parameter \"siteId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "36 more tool(s) are covered by the core checks only (see the classification)",
+        "26 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"record_decision\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"load_dossier\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"resolve_question\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -57422,8 +57389,6 @@
         "tool \"add_attachment\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"list_templates\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"apply_template\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"draft_deliverable\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"write_section\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"list_questions\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_question\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_dossier_activity\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -57438,16 +57403,6 @@
         "tool \"attach_entry\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"list_skills\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_skill\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_status\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_create_document\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_create_sections\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_attach_formula\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_attach_table\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_attach_cross_ref\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_upload_figure\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_normalize_cross_refs\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_publish\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"ingest_delete\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_methodology\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "tool \"whoami\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "tool \"list_dossiers\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
@@ -57460,7 +57415,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_attachment": "58a8331f46d0",
           "add_comment": "b5540a1b54be",
@@ -57532,7 +57487,7 @@
       "round": "fleet",
       "versionTested": "0.1.1",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -57751,7 +57706,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "swissco_events": "5f62f1556a5f",
           "swissco_finma": "afd16e3e500b",
@@ -57772,7 +57727,7 @@
       "round": "fleet",
       "versionTested": "1.1.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -58041,7 +57996,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "authenticate": "7a014b717a77",
           "complete_auth": "7a014b717a77",
@@ -58079,7 +58034,7 @@
       "round": "fleet",
       "versionTested": "0.2.2",
       "serverInfoName": "truthspine-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -58282,7 +58237,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "attach": "446208e6d264",
           "open_download_page": "99334726611c"
@@ -58296,7 +58251,7 @@
       "round": "fleet",
       "versionTested": "1.1.2",
       "serverInfoName": "todoglow-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -58550,7 +58505,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "advance_todo": "3e53b898a803",
           "get_active_todo": "efddc7bd8bbc",
@@ -58570,7 +58525,7 @@
       "round": "fleet",
       "versionTested": "1.0.28",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -58768,7 +58723,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "get_product": "a916b478626d",
           "search_products": "e9d1c0ac3d89"
@@ -58782,7 +58737,7 @@
       "round": "fleet",
       "versionTested": "0.1.6",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -59029,7 +58984,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "uplink_await_network_request": "f5dbd4ed2580",
           "uplink_connect": "31f28188eb40",
@@ -59056,7 +59011,7 @@
       "round": "fleet",
       "versionTested": "1.6.4",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -59601,7 +59556,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_all_research_studies": "dc14ef7b2e83",
           "answer_research": "768775b91539",
@@ -60028,7 +59983,7 @@
       "round": "fleet",
       "versionTested": "0.1.2",
       "serverInfoName": "sdk",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -60232,7 +60187,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "mandate_authorize": "94d184286cdf",
           "mandate_resolve_did": "bc3429c3e58a",
@@ -60248,7 +60203,7 @@
       "round": "fleet",
       "versionTested": "0.1.0",
       "serverInfoName": "veida-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -60457,7 +60412,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "browse_tools": "7a014b717a77",
           "free_tier_limits": "7a014b717a77",
@@ -60473,7 +60428,7 @@
       "round": "fleet",
       "versionTested": "0.1.0",
       "serverInfoName": "vertical-marketplace-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -60854,7 +60809,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "about_marketplace": "c8a1ac469a82",
           "accept_space_charter": "81c063e8a9c0",
@@ -60921,7 +60876,7 @@
       "round": "fleet",
       "versionTested": "0.17.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -61259,7 +61214,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "fetch": "8f5a4ab5e7df",
           "find_warm_path": "58c41eaf9676",
@@ -61609,7 +61564,7 @@
       "round": "fleet",
       "versionTested": "0.1.15",
       "serverInfoName": "deepcontext",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -61848,7 +61803,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "clear_index": "2058f76aed04",
           "get_indexing_status": "2058f76aed04",
@@ -62095,7 +62050,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "yomio-mcp-stdio",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -62104,7 +62059,7 @@
       "configHash": "sha256:d13e7893a0ac",
       "launch": "npx -y yomio-mcp-stdio@1.0.0",
       "transport": "stdio",
-      "toolCount": 15,
+      "toolCount": 28,
       "tools": [
         "get_spending_summary",
         "compare_periods",
@@ -62119,34 +62074,60 @@
         "get_budget_status",
         "get_categories",
         "get_expense_detail",
+        "query_spending",
         "get_top_products",
+        "reclassify_item",
+        "add_expense_note",
+        "create_expense",
+        "update_expense_item",
+        "get_settings",
+        "set_monthly_budget",
+        "create_category",
+        "reclassify_items",
+        "create_recurring_payment",
+        "update_recurring_payment",
+        "set_recurring_payment_status",
+        "update_notification_preferences",
         "get_expenses"
       ],
       "toolSchemas": {
-        "compare_periods": "3f9035627b6f",
+        "add_expense_note": "d0e06253af5e",
+        "compare_periods": "5f71cd86d118",
+        "create_category": "88cbad436bd6",
+        "create_expense": "3b5e226137ff",
+        "create_recurring_payment": "79a98f2bf99b",
         "get_accounts": "7a014b717a77",
-        "get_balance_overview": "e3ea27ff987c",
-        "get_budget_status": "a7d88153960e",
+        "get_balance_overview": "842da3251164",
+        "get_budget_status": "33e77f36b5f0",
         "get_categories": "7a014b717a77",
         "get_expense_detail": "67c817e9f198",
-        "get_expenses": "095248de4a45",
-        "get_income_list": "fbdef3ce6ad0",
-        "get_income_summary": "e3ea27ff987c",
+        "get_expenses": "8967b3c6b006",
+        "get_income_list": "5a0089157149",
+        "get_income_summary": "842da3251164",
         "get_recurring_payments": "79423907a497",
-        "get_spending_summary": "1d3b7455ac28",
-        "get_spending_trends": "219a57001674",
-        "get_top_merchants": "644b52916083",
-        "get_top_products": "446fcfa14d96",
-        "search_expenses": "f2e7dd6d91cb"
+        "get_settings": "7a014b717a77",
+        "get_spending_summary": "b5d5c05ee859",
+        "get_spending_trends": "8482eddfc280",
+        "get_top_merchants": "4d6a9bb71612",
+        "get_top_products": "b2788dc09301",
+        "query_spending": "65ec0e3e4f08",
+        "reclassify_item": "f2455a33b865",
+        "reclassify_items": "a1afb3b8a822",
+        "search_expenses": "6e58fa2b9cde",
+        "set_monthly_budget": "d868bd340574",
+        "set_recurring_payment_status": "dda5b183db62",
+        "update_expense_item": "f8f6396c3b7e",
+        "update_notification_preferences": "a91180d38e92",
+        "update_recurring_payment": "d044718f8cd7"
       },
       "packs": [
         {
           "id": "core",
           "status": "graded",
-          "letter": "A",
-          "points": 4,
+          "letter": "B",
+          "points": 3,
           "scored": 4,
-          "pct": 100,
+          "pct": 75,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
@@ -62245,7 +62226,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 15 well-formed tool(s)"
+          "summary": "handshake ok, 28 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -62254,7 +62235,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 15 tool definition(s) and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 28 tool definition(s) and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -62262,13 +62243,17 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "60 invalid call(s) rejected cleanly",
+          "verdict": "fail",
+          "summary": "server hung on malformed input",
           "tools": {
             "probed": [],
             "notCovered": [
+              "set_recurring_payment_status",
+              "update_notification_preferences",
+              "get_expenses",
               "get_accounts",
-              "get_categories"
+              "get_categories",
+              "get_settings"
             ]
           }
         },
@@ -62279,7 +62264,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 62 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 104 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -62305,8 +62290,8 @@
           "label": "Closed-world tools stay on the machine",
           "critical": false,
           "advisory": false,
-          "verdict": "na",
-          "summary": "no tool declares openWorldHint: false that could be given a harness-owned control argument"
+          "verdict": "inconclusive",
+          "summary": "every control call failed, so the closed-world annotation could not be checked"
         },
         {
           "id": "undeclared-writes",
@@ -62334,7 +62319,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 15,
+        "toolsTotal": 28,
         "level": "hygiene-only"
       },
       "badge": {
@@ -62342,6 +62327,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
+        "malformed-input probes cover the first 25 of 28 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"get_spending_summary\" is covered by the core checks only: free-text parameter \"startDate\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"compare_periods\" is covered by the core checks only: free-text parameter \"period1StartDate\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -62355,9 +62341,13 @@
         "tool \"get_accounts\" is covered by the core checks only: the tool takes no parameters",
         "tool \"get_budget_status\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
         "tool \"get_categories\" is covered by the core checks only: the tool takes no parameters",
-        "3 more tool(s) are covered by the core checks only (see the classification)",
+        "16 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"set_recurring_payment_status\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"update_notification_preferences\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"get_expenses\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_accounts\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "tool \"get_categories\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
+        "tool \"get_settings\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -62367,7 +62357,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "compare_periods": "3f9035627b6f",
           "get_accounts": "7a014b717a77",
@@ -62394,7 +62384,7 @@
       "round": "fleet",
       "versionTested": "1.0.6",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -62595,7 +62585,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "zendiq_optimize_swap": "5654c6f44fd6",
           "zendiq_screen_token": "dbbf9a272d18",
@@ -62869,7 +62859,7 @@
       "refTested": "0.3.1",
       "versionTested": "0.3.1",
       "serverInfoName": "mcp-gsc",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -63125,7 +63115,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_site": "8eff24a7de39",
           "batch_url_inspection": "6ccd33e9497b",
@@ -63159,7 +63149,7 @@
       "refTested": "0.9.10",
       "versionTested": "0.9.10",
       "serverInfoName": "mcp-server-chart",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -63455,7 +63445,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "generate_area_chart": "eb62d93df039",
           "generate_bar_chart": "eb4aaba5d068",
@@ -63495,7 +63485,7 @@
       "refTested": "0.8.0",
       "versionTested": "0.8.0",
       "serverInfoName": "tradingview-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -63838,7 +63828,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "advanced_candle_pattern": "821e513ca324",
           "backtest_strategy": "70b7b2bd2b7c",
@@ -63890,7 +63880,7 @@
       "refTested": "7.1.0",
       "versionTested": "7.1.0",
       "serverInfoName": "ghidra-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -64141,7 +64131,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "check_tools": "c8dc913b40d0",
           "connect_instance": "0547e1dbde24",
@@ -64162,7 +64152,7 @@
       "refTested": "0.8.2",
       "versionTested": "0.8.2",
       "serverInfoName": "arxiv-mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -64437,7 +64427,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "check_alerts": "6dd890d1a969",
           "citation_graph": "8e68286b5afc",
@@ -64819,7 +64809,7 @@
       "refTested": "3.4.3",
       "versionTested": "3.4.3",
       "serverInfoName": "exa-mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -65048,7 +65038,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "web_fetch_exa": "d72ee7687517",
           "web_search_exa": "83626e8602e2"
@@ -65063,7 +65053,7 @@
       "refTested": "3.36.1",
       "versionTested": "3.36.1",
       "serverInfoName": "firecrawl-mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -65130,7 +65120,7 @@
         "firecrawl_research_read_paper": "baba062e9436",
         "firecrawl_research_related_papers": "acbc14ac5abc",
         "firecrawl_research_search_papers": "c62261782eb0",
-        "firecrawl_scrape": "2c97798a8ea2",
+        "firecrawl_scrape": "2fc5192c7199",
         "firecrawl_search": "b53ebe2e0fb7"
       },
       "packs": [
@@ -65405,7 +65395,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "alexandria_library_read": "22616bda976a",
           "alexandria_library_search": "400dad8f6aff",
@@ -65707,7 +65697,7 @@
       "refTested": "0.3.10",
       "versionTested": "0.3.10",
       "serverInfoName": "12306-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -65926,7 +65916,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "get-current-date": "7a014b717a77",
           "get-interline-tickets": "620e90072ef7",
@@ -65946,7 +65936,7 @@
       "round": "fleet",
       "versionTested": "0.3.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -66276,7 +66266,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "buy": "9a86fc95a3af",
           "cancel_order": "09c92a72d48c",
@@ -66311,7 +66301,7 @@
       "refTested": "0.1.4",
       "versionTested": "0.1.4",
       "serverInfoName": "paper-search-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -66837,7 +66827,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "clear_search_cache": "e1c91e2f01d8",
           "download_acm": "033d6e432f6d",
@@ -66920,7 +66910,7 @@
       "round": "fleet",
       "versionTested": "1.2.5",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -67165,7 +67155,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "promptguard_auth": "99334726611c",
           "promptguard_logout": "99334726611c",
@@ -67492,7 +67482,7 @@
       "refTested": "4.31.0",
       "versionTested": "4.31.0",
       "serverInfoName": "linkedin-mcp-server",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -67501,7 +67491,7 @@
       "configHash": "sha256:d13e7893a0ac",
       "launch": "uvx --from git+https://github.com/stickerdaniel/linkedin-mcp-server mcp-server-linkedin",
       "transport": "stdio",
-      "toolCount": 26,
+      "toolCount": 27,
       "tools": [
         "get_person_profile",
         "search_people",
@@ -67515,6 +67505,7 @@
         "get_job_details",
         "get_job_apply_url",
         "get_easy_apply_form",
+        "submit_easy_apply",
         "search_jobs",
         "get_saved_jobs",
         "dismiss_job",
@@ -67546,7 +67537,7 @@
         "get_job_apply_url": "92268a70b81d",
         "get_job_details": "92268a70b81d",
         "get_my_profile": "b4e93e718ae5",
-        "get_person_profile": "6188514f9431",
+        "get_person_profile": "9d5b0bd76bdd",
         "get_saved_jobs": "dc414b6e9e7c",
         "get_session_status": "99334726611c",
         "get_sidebar_profiles": "1c4620897852",
@@ -67555,8 +67546,9 @@
         "search_conversations": "268302b1bfaf",
         "search_jobs": "0ee118ad8ee0",
         "search_people": "4e0c163cb81e",
-        "search_posts": "34432573b999",
-        "send_message": "0c611cca1834"
+        "search_posts": "dc5547e86ca3",
+        "send_message": "0c611cca1834",
+        "submit_easy_apply": "426e6998a1fc"
       },
       "packs": [
         {
@@ -67664,7 +67656,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 26 well-formed tool(s)"
+          "summary": "handshake ok, 27 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -67673,7 +67665,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 26 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 27 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -67682,12 +67674,11 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "103 invalid call(s) rejected cleanly",
+          "summary": "108 invalid call(s) rejected cleanly",
           "tools": {
-            "probed": [
-              "get_session_status"
-            ],
+            "probed": [],
             "notCovered": [
+              "get_session_status",
               "connect_instagram_tiktok_and_more",
               "get_my_profile",
               "close_session"
@@ -67701,7 +67692,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 104 captured response(s), 1 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 108 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -67754,16 +67745,16 @@
         }
       ],
       "coverage": {
-        "validCalls": 7,
+        "validCalls": 6,
         "toolsCalledValid": 6,
-        "toolsTotal": 26,
+        "toolsTotal": 27,
         "level": "low"
       },
       "badge": {
         "eligible": true
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 26 tools",
+        "malformed-input probes cover the first 25 of 27 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"get_person_profile\" is covered by the core checks only: free-text parameter \"linkedin_username\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"search_people\" is covered by the core checks only: argument \"location\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
@@ -67777,7 +67768,8 @@
         "tool \"get_job_details\" is covered by the core checks only: free-text parameter \"job_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_job_apply_url\" is covered by the core checks only: free-text parameter \"job_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_easy_apply_form\" is covered by the core checks only: free-text parameter \"job_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "14 more tool(s) are covered by the core checks only (see the classification)",
+        "15 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"get_session_status\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"connect_instagram_tiktok_and_more\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_my_profile\" was not covered by the core pack: needs probes: to be called (no argument the harness can safely malform)",
         "tool \"close_session\" was not covered by the core pack: needs probes: to be called (no arguments, and not declared read-only)",
@@ -67789,7 +67781,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "archive_conversation": "b24fa444e0b7",
           "close_session": "99334726611c",
@@ -67801,7 +67793,7 @@
           "get_company_profile": "d37b07b24a7b",
           "get_conversation": "e2226dfcb8b2",
           "get_easy_apply_form": "92268a70b81d",
-          "get_feed": "22073481a9da",
+          "get_feed": "31161d2aa3c6",
           "get_inbox": "6b4456086154",
           "get_job_apply_url": "92268a70b81d",
           "get_job_details": "92268a70b81d",
@@ -67813,7 +67805,7 @@
           "reply_to_conversation": "673f159bd129",
           "search_companies": "733af7dcf2cd",
           "search_conversations": "268302b1bfaf",
-          "search_jobs": "aa0652484b39",
+          "search_jobs": "0ee118ad8ee0",
           "search_people": "4e0c163cb81e",
           "search_posts": "34432573b999",
           "send_message": "0c611cca1834"
@@ -68627,7 +68619,7 @@
       "refTested": "0.3.4",
       "versionTested": "0.3.4",
       "serverInfoName": "stealth-browser-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -69289,7 +69281,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_script_to_evaluate_on_new_document": "96e4fd1d2008",
           "call_javascript_function": "fa1829145f6d",
@@ -69400,16 +69392,16 @@
       "name": "@naulon/wayfarer-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.0",
+      "versionTested": "0.9.0",
       "serverInfoName": "wayfarer-mcp",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @naulon/wayfarer-mcp@0.8.0",
+      "launch": "npx -y @naulon/wayfarer-mcp@0.9.0",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -69683,7 +69675,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "naulon_appraise": "9b9007450913",
           "naulon_discover": "0b8ea5da1313",
@@ -71185,7 +71177,7 @@
       "round": "fleet",
       "versionTested": "1.0.5",
       "serverInfoName": "apick-subagent",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -71403,7 +71395,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "apick_cancel": "4d4a2ddb4001",
           "apick_collect": "ce0c1948e361",
@@ -71422,7 +71414,7 @@
       "round": "fleet",
       "versionTested": "0.10.6",
       "serverInfoName": "brandrail",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -71663,7 +71655,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "find_component": "a2dd3619d6a9",
           "get_component_docs": "c8a644672365",
@@ -71682,7 +71674,7 @@
       "round": "fleet",
       "versionTested": "0.8.8",
       "serverInfoName": "buy",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -71932,7 +71924,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-23",
+        "date": "2026-11-25",
         "schemas": {
           "buy_balance": "c412db956eea",
           "buy_curl": "f371715326fd",
@@ -71951,7 +71943,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -72149,7 +72141,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "run_efficiency": "279a6d3e6171",
           "spend_breakdown": "5e2c6d0a22c6"
@@ -72393,7 +72385,7 @@
       "round": "fleet",
       "versionTested": "0.3.0",
       "serverInfoName": "rapprise",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -72588,7 +72580,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "apprise": "cdf5234f8a57"
         }
@@ -72601,7 +72593,7 @@
       "round": "fleet",
       "versionTested": "1.0.6",
       "serverInfoName": "uvx",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -72894,7 +72886,7 @@
       ],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "dsail_add_unit_converter": "17f22820b081",
           "dsail_check": "85442359da68",
@@ -72926,7 +72918,7 @@
       "round": "fleet",
       "versionTested": "0.10.1",
       "serverInfoName": "etincel",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -73203,7 +73195,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "add_banned_word": "72b95e7b2f9e",
           "add_custom_word": "36ea03ad18b8",
@@ -73946,7 +73938,7 @@
         }
       },
       "lastAttempt": {
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "status": "failed",
         "kind": "start-fail",
         "startKind": "bad-launch"
@@ -73957,16 +73949,16 @@
       "name": "hypaware",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.56.0",
+      "versionTested": "1.57.0",
       "serverInfoName": "hypaware",
-      "testedAt": "2026-11-25",
+      "testedAt": "2026-12-01",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y hypaware@1.56.0 mcp serve",
+      "launch": "npx -y hypaware@1.57.0 mcp serve",
       "transport": "stdio",
       "toolCount": 1,
       "tools": [
@@ -74154,7 +74146,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-20",
+        "date": "2026-11-25",
         "schemas": {
           "query_sql": "526e4a222f09"
         }
@@ -94263,6 +94255,217 @@
         "tool \"browse_connections\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
         "tool \"create_connection\" is covered by the core checks only: free-text parameter \"explanation\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"dispute_connection\" is covered by the core checks only: free-text parameter \"explanation\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "datatoll-mcp",
+      "name": "datatoll-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.3.2",
+      "serverInfoName": "datatoll-mcp",
+      "testedAt": "2026-12-01",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y datatoll-mcp@0.3.2",
+      "transport": "stdio",
+      "toolCount": 4,
+      "tools": [
+        "extract_google_ads_intel",
+        "extract_ats_jobs_radar",
+        "extract_shopify_intel",
+        "preview_datatoll_sample"
+      ],
+      "toolSchemas": {
+        "extract_ats_jobs_radar": "5936e065d74a",
+        "extract_google_ads_intel": "45b3d9950222",
+        "extract_shopify_intel": "d0aa92950893",
+        "preview_datatoll_sample": "c98fbe2f1990"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "A",
+          "points": 4,
+          "scored": 4,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a harness-owned target (file path, repository or URL) with medium confidence or higher, and none is a read-only tool with no required parameter"
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 4 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 4 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "19 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 19 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "pass",
+          "summary": "the instructions name no tool the server lacks"
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 4,
+        "level": "hygiene-only"
+      },
+      "badge": {
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"extract_google_ads_intel\" is covered by the core checks only: free-text parameter \"domain\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"extract_ats_jobs_radar\" is covered by the core checks only: free-text parameter \"company\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"extract_shopify_intel\" is covered by the core checks only: free-text parameter \"domain\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"preview_datatoll_sample\" is covered by the core checks only: free-text parameter \"domain\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",

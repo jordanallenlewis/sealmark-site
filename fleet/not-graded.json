@@ -1,10 +1,10 @@
 {
-  "count": 154,
+  "count": 156,
   "byReason": {
     "missing-runtime": 8,
-    "dependency-resolution": 26,
+    "exited-no-error": 74,
     "initialize-timeout": 14,
-    "exited-no-error": 73,
+    "dependency-resolution": 27,
     "bad-launch": 9,
     "unknown": 10,
     "needs-credentials": 11,
@@ -12,11 +12,81 @@
   },
   "servers": [
     {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.37",
-      "lastTried": "2026-11-30",
-      "attempts": 7,
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.34",
+      "lastTried": "2026-12-01",
+      "attempts": 40,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.38",
+      "lastTried": "2026-12-01",
+      "attempts": 8,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "go2fa",
+      "version": "0.1.0",
+      "lastTried": "2026-12-01",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.38.0",
+      "lastTried": "2026-12-01",
+      "attempts": 39,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "knockoutez-wigolo",
+      "version": "0.3.5",
+      "lastTried": "2026-12-01",
+      "attempts": 5,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "mobile-next-mobile-mcp",
+      "version": "1.0.21",
+      "lastTried": "2026-12-01",
+      "attempts": 6,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "nextanalytica-mcp",
+      "version": "0.1.1",
+      "lastTried": "2026-12-01",
+      "attempts": 1,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.81.0",
+      "lastTried": "2026-12-01",
+      "attempts": 20,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samanhappy-mcphub",
+      "version": "1.3.3",
+      "lastTried": "2026-12-01",
+      "attempts": 9,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.7.8",
+      "lastTried": "2026-12-01",
+      "attempts": 26,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.26.4",
+      "lastTried": "2026-12-01",
+      "attempts": 11,
+      "reason": "bad-launch"
     },
     {
       "id": "d4vinci-scrapling",
@@ -47,31 +117,10 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.37.2",
-      "lastTried": "2026-11-30",
-      "attempts": 38,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.7.6",
-      "lastTried": "2026-11-30",
-      "attempts": 25,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "supposing",
       "version": "0.6.6",
       "lastTried": "2026-11-30",
       "attempts": 1,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.26.1",
-      "lastTried": "2026-11-30",
-      "attempts": 10,
       "reason": "bad-launch"
     },
     {
@@ -87,13 +136,6 @@
       "lastTried": "2026-11-29",
       "attempts": 2,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.33",
-      "lastTried": "2026-11-29",
-      "attempts": 39,
-      "reason": "missing-runtime"
     },
     {
       "id": "getaccord-mcp",
@@ -131,13 +173,6 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.80.12",
-      "lastTried": "2026-11-29",
-      "attempts": 19,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "sparfenyuk-mcp-proxy",
       "version": "0.15.1",
       "lastTried": "2026-11-29",
@@ -164,13 +199,6 @@
       "lastTried": "2026-11-27",
       "attempts": 2,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "samanhappy-mcphub",
-      "version": "1.3.2",
-      "lastTried": "2026-11-27",
-      "attempts": 8,
-      "reason": "initialize-timeout"
     },
     {
       "id": "yusufkaraaslan-skill-seekers",
@@ -243,13 +271,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "knockoutez-wigolo",
-      "version": "0.3.4",
-      "lastTried": "2026-11-25",
-      "attempts": 4,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "perplexity-ai-mcp-server",
       "version": "1.5.0",
       "lastTried": "2026-11-25",
@@ -283,13 +304,6 @@
       "lastTried": "2026-11-24",
       "attempts": 5,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "mobile-next-mobile-mcp",
-      "version": "1.0.20",
-      "lastTried": "2026-11-24",
-      "attempts": 5,
-      "reason": "missing-runtime"
     },
     {
       "id": "zereight-gitlab-mcp",
