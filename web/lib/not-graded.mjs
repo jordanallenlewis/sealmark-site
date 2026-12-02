@@ -12,6 +12,7 @@ export const REASON_TEXT = {
   "exited-no-error": { label: "Closed without an error", meaning: "It closed the connection while starting and printed no error of its own, so the cause is not known. Re-running it by hand shows more." },
   "needs-service": { label: "Needs another program", meaning: "It looked for a local service or application (a port, a desktop program) that the default run does not provide." },
   "harness-error": { label: "Our run failed", meaning: "Sealmark's own test job broke on it. That one is ours to fix." },
+  "not-mcp-server": { label: "Shows no sign of MCP", meaning: "Its public package files and README show no MCP SDK, no command named like mcp and no mention of MCP, so it may not be an MCP server at all. Read from public files only; nothing was run, and it is not a finding about the project." },
   unknown: { label: "Not classified", meaning: "It did not finish starting under the default run, and its error is not one we classify yet." },
 };
 
