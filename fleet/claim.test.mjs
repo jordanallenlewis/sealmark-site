@@ -46,6 +46,8 @@ test("the claim file: a strict shape, every other shape is invalid", () => {
   assert.equal(why({ ...good, issues: false }), "issues");
   assert.equal(why({ ...good, retest: "2026-02-30" }), "retest");
   assert.equal(why({ ...good, retest: "tomorrow" }), "retest");
+  assert.equal(why({ ...good, retest: "2026-13-01" }), "retest", "a month that does not exist is refused, not thrown");
+  assert.equal(why({ ...good, retest: "2026-02-32" }), "retest");
   assert.equal(why({ ...good, retest: 20261125 }), "retest");
 });
 

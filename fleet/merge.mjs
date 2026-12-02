@@ -13,6 +13,8 @@ import { checkEvidence, mergeEvidence } from "./evidence.mjs";
 import { PRIVATE_RESULTS, redactResults } from "./redact-results.mjs";
 import { updateStore } from "./private-store.mjs";
 import { RUNS, appendRun, runRecord } from "./runs.mjs";
+import { claimCount, servedRequests, snapshot } from "./claim-counts.mjs";
+import { redactedChecks } from "../web/lib/disclosure.mjs";
 
 /** `{ [key]: value }`, or nothing when the value is undefined (keeps entries without the data unchanged). */
 const withKey = (key, value) => (value === undefined ? {} : { [key]: value });
@@ -45,6 +47,8 @@ const results = readJson(RESULTS) ?? { servers: [] };
 if (!Array.isArray(results.servers)) results.servers = [];
 let discovered = readJson(DISCOVERED);
 if (!Array.isArray(discovered)) discovered = [];
+// Every server as it stood before this run, for the count of re-test requests it answered (fleet/claim-counts.mjs).
+const beforeRun = snapshot(results.servers, discovered);
 // An existing file that cannot be read is left alone (and not rewritten), so one bad write never wipes every record.
 const evidenceFile = fs.existsSync(EVIDENCE) ? readJson(EVIDENCE) : { servers: {} };
 /** @type {[string, object | undefined][]} each graded server's new evidence record, or undefined to drop the old one */
@@ -221,6 +225,20 @@ for (const name of subfolders) {
 // handed to this run's private reports through a gitignored file (fleet/redact-results.mjs). An unreadable disclosure
 // file counts as no entries, so every finding is held (fail closed).
 const disclosureEntries = readJson(DISCLOSURE)?.findings ?? {};
+// Claim counts for the run log (sealmark-site#69): counts only, held servers left out (the page's own rule), read
+// before the held text is taken out. An unreadable facts file counts nothing. Counting must never cost a run its
+// grades: on any error the run's line simply carries no counts.
+let claimCounts = {};
+try {
+  const isHeld = (x) => redactedChecks(x, disclosureEntries, today).size > 0;
+  const claimFacts = readJson(path.join("fleet", "server-facts.json"))?.servers ?? {};
+  claimCounts = {
+    claims: claimCount(results.servers, claimFacts, { today, isHeld }),
+    retestServed: servedRequests(beforeRun, [...results.servers, ...discovered], claimFacts, { today, isHeld }),
+  };
+} catch (err) {
+  console.error(`claim counts skipped: ${err?.name ?? "error"}`);
+}
 const removed = redactResults(results, disclosureEntries, today);
 // With FLEET_STORE_KEY the text of every still-held server is kept between runs, encrypted (fleet/private-store.mjs).
 const handoff = updateStore({ secret: process.env.FLEET_STORE_KEY, removed, results, entries: disclosureEntries, today, log: console.error });
@@ -238,5 +256,6 @@ else {
 // The "Not graded yet" list on /results/ (fleet/not-graded.mjs), from the history and results just written.
 const notGraded = writeNotGraded();
 // The run log behind the real cadence on /status/ (fleet/runs.mjs); a run that merged no reports adds nothing.
-appendRun(RUNS, runRecord(new Date().toISOString(), { graded: merged, failed, added }, process.env.GITHUB_EVENT_NAME));
+appendRun(RUNS, runRecord(new Date().toISOString(), { graded: merged, failed, added }, process.env.GITHUB_EVENT_NAME, claimCounts));
 console.log(`merged ${merged} report(s), ${failed} failed, ${added} new, ${notGraded.count} not graded yet`);
+if (claimCounts.claims !== undefined) console.log(`claims: ${claimCounts.claims} server(s) with a results page claimed, ${claimCounts.retestServed} re-test request(s) answered`);

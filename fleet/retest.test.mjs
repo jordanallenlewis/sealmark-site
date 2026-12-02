@@ -236,6 +236,87 @@ test("merge.mjs: a successful re-test replaces the entry and clears the failed a
   }
 });
 
+test("merge.mjs: the run log counts claims and the re-test requests this run answered, ids left out", () => {
+  const dir = scratch([graded(), { ...graded(), id: "other-mcp", name: "other-mcp" }]);
+  try {
+    const day = utcDay();
+    const claim = { repo: "o/postgres-mcp", repoId: 7, checkedAt: day, issues: "on", retest: day };
+    fs.writeFileSync(path.join(dir, "fleet", "server-facts.json"), JSON.stringify({ servers: {
+      "postgres-mcp": { checkedAt: day, repo: { name: "o/postgres-mcp" }, claimable: true, claim },
+      "other-mcp": { checkedAt: day, repo: { name: "o/other-mcp" }, claimable: true, claim: { ...claim, repo: "o/other-mcp" } },
+    } }));
+    // postgres-mcp asked and was tried (its start failed: the attempt answers the request); other-mcp asked and was not run
+    report(dir, "a", { id: "postgres-mcp", version: "0.3.0", ecosystem: "pypi" }, { status: "failed", error: "Connection closed" });
+    merge(dir);
+    const runs = fs.readFileSync(path.join(dir, "fleet", "runs.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l));
+    assert.equal(runs.length, 1);
+    assert.equal(runs[0].claims, 2);
+    assert.equal(runs[0].retestServed, 1);
+    assert.ok(!JSON.stringify(runs).includes("postgres-mcp") && !JSON.stringify(runs).includes("o/"), "counts only");
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("merge.mjs: a held server (a security finding not yet public) is in neither count, before or after its re-test", () => {
+  const finding = { id: "core.example-security", verdict: "fail", critical: true };
+  // held-before: graded with a held finding; turns-held: clean before, its re-test reports a held finding
+  const dir = scratch([{ ...graded(), id: "held-before", name: "held-before", checks: [finding] }, { ...graded(), id: "turns-held", name: "turns-held", checks: [] }]);
+  try {
+    const day = utcDay();
+    const facts = (id) => ({ checkedAt: day, repo: { name: `o/${id}` }, claimable: true, claim: { repo: `o/${id}`, repoId: 7, checkedAt: day, issues: "on", retest: day } });
+    fs.writeFileSync(path.join(dir, "fleet", "server-facts.json"), JSON.stringify({ servers: { "held-before": facts("held-before"), "turns-held": facts("turns-held") } }));
+    report(dir, "a", { id: "held-before", version: "0.3.0", ecosystem: "pypi" }, { status: "failed", error: "Connection closed" });
+    report(dir, "b", { id: "turns-held", name: "turns-held", version: "0.3.1", ecosystem: "pypi", launch: "uvx turns-held==0.3.1" }, {
+      status: "ok",
+      startedAt: `${day}T05:00:00Z`,
+      sealmark: { version: "1.0.0", methodology: "0.3-draft" },
+      server: { name: "turns-held", tools: [] },
+      packs: { core: { status: "graded", grade: { letter: "F", points: 0, scored: 4, pct: 0 } } },
+      checks: [{ ...finding, pack: "core", title: "t", summary: "s" }],
+    });
+    merge(dir);
+    const [run] = fs.readFileSync(path.join(dir, "fleet", "runs.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l));
+    assert.equal(run.graded + run.failed, 2);
+    assert.equal(run.claims, 0, "no disclosure entry: both findings are held, so neither claim is counted");
+    assert.equal(run.retestServed, 0);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("merge.mjs: a facts entry with a date that names no day does not stop the run", () => {
+  const dir = scratch([graded()]);
+  try {
+    const day = utcDay();
+    fs.writeFileSync(path.join(dir, "fleet", "server-facts.json"), JSON.stringify({ servers: {
+      "postgres-mcp": { checkedAt: day, repo: { name: "o/p" }, claimable: true, claim: { repo: "o/p", repoId: 7, checkedAt: "2026-99-01", issues: "on", retest: "2026-13-01" } },
+    } }));
+    report(dir, "a", { id: "postgres-mcp", version: "0.3.0", ecosystem: "pypi" }, { status: "failed", error: "Connection closed" });
+    merge(dir);
+    const [x] = results(dir);
+    assert.equal(x.lastAttempt.kind, "start-fail", "the run's results were written");
+    const [run] = fs.readFileSync(path.join(dir, "fleet", "runs.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l));
+    assert.equal(run.failed, 1);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("merge.mjs: no facts file, the run log still records the run with zero claims", () => {
+  const dir = scratch([graded()]);
+  try {
+    report(dir, "a", { id: "postgres-mcp", version: "0.3.0", ecosystem: "pypi" }, { status: "failed", error: "Connection closed" });
+    merge(dir);
+    const [run] = fs.readFileSync(path.join(dir, "fleet", "runs.jsonl"), "utf8").trim().split("\n").map((l) => JSON.parse(l));
+    assert.equal(run.failed, 1);
+    assert.equal(run.claims, 0);
+    assert.equal(run.retestServed, 0);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test("merge.mjs: a failed try records the registry arguments it was started with, so the same try is not repeated", () => {
   const dir = scratch([]);
   try {

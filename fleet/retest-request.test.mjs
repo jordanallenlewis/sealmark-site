@@ -88,3 +88,10 @@ test("pickRequests: equal test dates fall back to the id, so the pick does not d
   const one = pickRequests([server({ id: "b" }), server({ id: "a" })], f, { today, max: 1 });
   assert.deepEqual([...one.ids], ["a"]);
 });
+
+test("a date that matches the pattern but does not exist is no request, never a throw (merge.mjs must not stop)", () => {
+  assert.equal(retestRequest(server(), facts(claim("2026-13-01")), { today }), null);
+  assert.equal(retestRequest(server(), facts(claim("2026-12-01", { checkedAt: "2026-99-01" })), { today }), null);
+  assert.equal(retestRequest(server(), facts(claim("2026-12-01"), { checkedAt: "2026-12-45" }), { today }), null);
+  assert.equal(retestRequest(server({ testedAt: "2026-14-01" }), facts(claim("2026-12-01")), { today }), "requested", "an unreadable test date reads as no test");
+});

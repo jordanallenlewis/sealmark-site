@@ -97,3 +97,19 @@ export function maintainerClaim(e, server, { held, today }) {
     file: JSON.stringify({ sealmark: "claim/1", servers: [server.id] }, null, 2),
   };
 }
+
+/**
+ * How many of `servers` show "claimed" in their Maintainer block (the rule above; a held server never does). One count
+ * per id. /status/ shows it and the fleet's run log records it (fleet/claim-counts.mjs), so both count the same way.
+ * @param {Array<{id: string}|null|undefined>} servers
+ * @param {Record<string, object>|undefined} factsById  fleet/server-facts.json `servers`
+ * @param {{today: string, isHeld: (s: {id: string}) => boolean}} o
+ */
+export function claimedCount(servers, factsById, { today, isHeld }) {
+  const ids = new Set();
+  for (const s of servers ?? []) {
+    if (!s?.id || ids.has(s.id) || !factsById || !Object.prototype.hasOwnProperty.call(factsById, s.id)) continue;
+    if (maintainerClaim(factsById[s.id], s, { held: isHeld(s), today })?.state === "claimed") ids.add(s.id);
+  }
+  return ids.size;
+}

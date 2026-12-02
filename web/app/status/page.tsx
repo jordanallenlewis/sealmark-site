@@ -8,7 +8,8 @@ import { fleetStatus } from "@/lib/fleet-status.mjs";
 import { gradeOf } from "@/lib/api-data";
 import { loadHistory } from "@/lib/history";
 import { loadCadence } from "@/lib/fleet-runs";
-import { RESULTS_PUBLIC, SERVERS_RESULTS } from "@/lib/results";
+import { RESULTS_PUBLIC, SERVERS_RESULTS, redactionsFor } from "@/lib/results";
+import { claimedCountFor } from "@/lib/server-facts-data";
 import s from "../results/results.module.css";
 
 export const metadata: Metadata = {
@@ -22,6 +23,8 @@ export default function StatusPage() {
   if (!RESULTS_PUBLIC) notFound();
   const { cadence, everyH } = loadCadence();
   const hours = (n: number) => (n === 1 ? "1 hour" : `${n} hours`);
+  // Maintainer claims (site#69): the same rule as the Maintainer block on each page, so a held server never counts.
+  const claimed = claimedCountFor(SERVERS_RESULTS, (x) => redactionsFor(x).size > 0);
   const st = fleetStatus((x) => gradeOf(x) !== null, SERVERS_RESULTS, loadHistory(), notGraded as { count: number; byReason: Record<string, number> });
   return (
     <>
@@ -49,6 +52,22 @@ export default function StatusPage() {
               Between scheduled fleet runs that recorded results, the usual gap was {hours(cadence.medianGapH)} (the median) and the longest was {hours(cadence.longestGapH)}.
               A gap can be longer than the schedule because GitHub starts scheduled runs late or skips them, and because a run that fails, or finds nothing to test, records nothing.
               The last fleet run recorded its results at {cadence.lastAt.slice(0, 16).replace("T", " ")} UTC.
+            </p>
+          </section>
+        )}
+
+        {claimed !== null && (
+          <section className={s.sec} aria-labelledby="claims-h">
+            <h2 id="claims-h">Maintainer claims</h2>
+            <p>
+              {claimed === 0
+                ? `None of the ${SERVERS_RESULTS.length} servers with a results page is claimed yet.`
+                : `${claimed} of the ${SERVERS_RESULTS.length} servers with a results page ${claimed === 1 ? "is" : "are"} claimed.`}{" "}
+              A claim is a file in the server&rsquo;s own repository that says its maintainers look after it. It changes no grade, badge or ranking.
+              {cadence && cadence.retestServed !== null && cadence.servedFrom && (
+                <> From {cadence.servedFrom} to {cadence.to}, the fleet answered {cadence.retestServed === 1 ? "1 re-test request" : `${cadence.retestServed} re-test requests`} from claim files: it tested the server, or tried to, on or after the day asked for.</>
+              )}{" "}
+              <Link href="/docs/guides/claim/">How to claim a server</Link>.
             </p>
           </section>
         )}
