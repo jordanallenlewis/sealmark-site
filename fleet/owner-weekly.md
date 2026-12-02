@@ -33,6 +33,8 @@ Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 ho
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 23 repositories are held for them. Counts only.
 
+Of 23 held repositories: 6 have private vulnerability reporting, 10 have none (look for SECURITY.md), 1 unknown, 6 no repository known. Held with no confirmed private channel: 17.
+
 ### Waiting (a later run may send)
 
 | Reason | Servers |

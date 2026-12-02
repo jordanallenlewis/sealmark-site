@@ -2,13 +2,13 @@
   "count": 162,
   "byReason": {
     "exited-no-error": 79,
-    "missing-runtime": 8,
-    "initialize-timeout": 14,
-    "bad-launch": 10,
-    "dependency-resolution": 27,
-    "unknown": 10,
-    "needs-credentials": 11,
-    "needs-service": 3
+    "missing-runtime": 9,
+    "initialize-timeout": 15,
+    "bad-launch": 12,
+    "dependency-resolution": 29,
+    "needs-credentials": 12,
+    "needs-service": 3,
+    "unknown": 3
   },
   "servers": [
     {
@@ -62,9 +62,9 @@
     },
     {
       "id": "go2fa",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "lastTried": "2026-12-02",
-      "attempts": 2,
+      "attempts": 3,
       "reason": "exited-no-error"
     },
     {
@@ -72,6 +72,13 @@
       "version": "0.1.0",
       "lastTried": "2026-12-02",
       "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "google-gemini-gemini-cli",
+      "version": "0.72.0",
+      "lastTried": "2026-12-02",
+      "attempts": 6,
       "reason": "exited-no-error"
     },
     {
@@ -118,10 +125,10 @@
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.7.11",
+      "version": "5.7.13",
       "lastTried": "2026-12-02",
-      "attempts": 27,
-      "reason": "dependency-resolution"
+      "attempts": 28,
+      "reason": "initialize-timeout"
     },
     {
       "id": "shopify-storefront-mcp",
@@ -135,14 +142,14 @@
       "version": "0.15.2",
       "lastTried": "2026-12-02",
       "attempts": 3,
-      "reason": "unknown"
+      "reason": "bad-launch"
     },
     {
       "id": "vitali87-code-graph-rag",
       "version": "0.7.180",
       "lastTried": "2026-12-02",
       "attempts": 6,
-      "reason": "unknown"
+      "reason": "dependency-resolution"
     },
     {
       "id": "whyiq-mcp",
@@ -247,7 +254,7 @@
       "version": "0.8.0",
       "lastTried": "2026-11-28",
       "attempts": 3,
-      "reason": "unknown"
+      "reason": "dependency-resolution"
     },
     {
       "id": "czlonkowski-n8n-mcp",
@@ -282,7 +289,7 @@
       "version": "2.2.2",
       "lastTried": "2026-11-26",
       "attempts": 3,
-      "reason": "unknown"
+      "reason": "dependency-resolution"
     },
     {
       "id": "mirobody",
@@ -339,13 +346,6 @@
       "lastTried": "2026-11-24",
       "attempts": 3,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "google-gemini-gemini-cli",
-      "version": "0.71.1",
-      "lastTried": "2026-11-24",
-      "attempts": 5,
-      "reason": "exited-no-error"
     },
     {
       "id": "zereight-gitlab-mcp",
@@ -415,14 +415,14 @@
       "version": "0.13.3",
       "lastTried": "2026-11-17",
       "attempts": 4,
-      "reason": "unknown"
+      "reason": "missing-runtime"
     },
     {
       "id": "paymid-mcp",
       "version": "0.1.0",
       "lastTried": "2026-11-17",
       "attempts": 1,
-      "reason": "unknown"
+      "reason": "needs-credentials"
     },
     {
       "id": "ato-mcp",
@@ -842,7 +842,7 @@
       "version": "0.8.2",
       "lastTried": "2026-11-09",
       "attempts": 1,
-      "reason": "unknown"
+      "reason": "bad-launch"
     },
     {
       "id": "hashgrid",

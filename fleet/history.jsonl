@@ -2816,3 +2816,42 @@
 {"id":"zhouxiaoka-autoclip","version":"1.6.6","testedAt":"2026-12-02","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 109 packages in 105ms | usage: autoclip [-h] [--data-dir DATA_DIR] [--version] [-v] |                 {produce,outputs,ingest,render,run,list,show,providers,doctor,mcp,export,publish} ... | autoclip: error: the following arguments are required: cmd)."}
 {"id":"zils-cli","version":"0.4.23","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"D","packs":{"core":"A","effects":"D"}}
 {"id":"zolva-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"aamio","version":"0.8.6","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"anyforge-mcp-server","version":"3.29.1","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"apick-mcp","version":"5.17.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"apiguru-mcp","version":"1.1.73","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"aquex-reasonbook","version":"4.15.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"bootpay-mcp","version":"2.21.1","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"callmcp-server","version":"0.1.5","testedAt":"2026-12-02","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"constile-mcp","version":"0.1.2","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"F","packs":{"core":"A","net":"F"}}
+{"id":"context7","version":"4.9.2","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"cresva-mcp-server","version":"2.5.2","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"datatoll-mcp","version":"0.4.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"dealmonitor-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"devglow-mcp","version":"1.8.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"dinglebear-labby","version":"2.8.1","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"ekwo-ai-mcp","version":"0.31.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"elicitly","version":"0.8.10","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"everything","version":"2.4.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"D","packs":{"core":"D","effects":"A"}}
+{"id":"fetch","version":"2026.11.27","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","net":"A"}}
+{"id":"filesystem","version":"2.4.1","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"A","fs":"B","effects":"A"}}
+{"id":"foreverlearning-conversations-mcp","version":"0.1.17","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"foreverlearning-learn-mcp","version":"0.1.17","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"git","version":"2026.11.27","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","git":"A","effects":"A"}}
+{"id":"go2fa","version":"0.4.0","testedAt":"2026-12-02","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"google-gemini-gemini-cli","version":"0.72.0","testedAt":"2026-12-02","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"haymon-ai-dbmcp","version":"0.22.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"huddoai","version":"1.0.0","testedAt":"2026-12-02","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"jgravelle-jcodemunch-mcp","version":"1.108.521","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"A","effects":"B"}}
+{"id":"kadmo-cli","version":"0.7.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"keenable-mcp","version":"0.1.4","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"D","packs":{"core":"A","net":"D","effects":"A"}}
+{"id":"kloudy","version":"1.0.8","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"memory","version":"2.2.2","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"nauro","version":"1.23.3","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"samuelgursky-davinci-resolve-mcp","version":"5.7.13","testedAt":"2026-12-02","status":"failed","error":"the server did not answer initialize within 60 s (--connect-timeout). The first start of an npx or uvx server downloads it: run the command once by hand, pin the version, or raise the limit."}
+{"id":"shiplightai-mcp","version":"0.3.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"skilltotal","version":"1.21.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"D","packs":{"core":"D","effects":"A"}}
+{"id":"talmbout-leviathan-mcp","version":"1.1.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"time","version":"2026.11.27","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"usestring-mcp","version":"1.6.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"withparallel-google-ads-audit","version":"0.1.0","sealmark":"1.0.1","testedAt":"2026-12-02","status":"ok","worst":"A","packs":{"core":"A"}}
