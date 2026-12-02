@@ -555,7 +555,19 @@ const STANDING_LABEL = { ...SKIP_LABEL, "already-notified": "already got its one
 const label = (c) => STANDING_LABEL[c] ?? c;
 
 // The "where every graded server stands" section of fleet/owner-weekly.md. Counts only, no repository names.
-export function renderStanding({ acct, room, limits, pause, stall, today, privateSent = 0, privateHeld = 0 }) {
+// Held repositories by the private channel known for them. Counts only. `pvr` maps repo -> true / false / null (unknown).
+export function channelCounts(held, pvr = {}) {
+  const c = { pvr: 0, none: 0, unknown: 0, noRepo: 0 };
+  for (const h of held) {
+    if (!h.repo) c.noRepo += 1;
+    else if (pvr[h.repo] === true) c.pvr += 1;
+    else if (pvr[h.repo] === false) c.none += 1;
+    else c.unknown += 1;
+  }
+  return c;
+}
+
+export function renderStanding({ acct, room, limits, pause, stall, today, privateSent = 0, privateHeld = 0, channels = null }) {
   const rows = (o) => Object.entries(o).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([c, n]) => `| ${label(c)} | ${n} |`).join("\n") || "| none | 0 |";
   const status = pause.paused ? `**PAUSED**: ${pause.reason}` : room.allow > 0 ? `open: up to ${room.allow} this run` : `closed for now: ${room.reason}`;
   return [
@@ -563,6 +575,7 @@ export function renderStanding({ acct, room, limits, pause, stall, today, privat
     `${acct.graded} graded servers: ${acct.sent} sent or drafted this run, ${acct.held} held for private handling, ${Object.values(acct.waiting).reduce((a, b) => a + b, 0)} waiting, ${Object.values(acct.skipped).reduce((a, b) => a + b, 0)} skipped${acct.unaccounted.length ? `, **${acct.unaccounted.length} with no outcome (a bug)**` : ""}.`,
     `Sending: ${status}. Caps: ${limits.perRun} per run, ${limits.perDay} per day (${room.day} in the last 24 hours), ${limits.perWeek} per week (${room.week} in the last 7 days), at least ${limits.gapMinutes} minutes between notices, one notice per owner per ${limits.ownerDays} days, one issue per repository ever.`,
     `Private security reports (GitHub private vulnerability reporting, never public): ${privateSent} sent in all; ${privateHeld} repositories are held for them. Counts only.`,
+    channels ? `Of ${privateHeld} held repositories: ${channels.pvr} have private vulnerability reporting, ${channels.none} have none (look for SECURITY.md), ${channels.unknown} unknown, ${channels.noRepo} no repository known. Held with no confirmed private channel: ${channels.none + channels.unknown + channels.noRepo}.` : "",
     stall ? `**Stalled**: eligible repositories existed for 2 live runs in a row and none was sent with nothing explaining it. Look at the fleet log.` : "",
     `### Waiting (a later run may send)\n\n| Reason | Servers |\n|---|---|\n${rows(acct.waiting)}`,
     `### Skipped (until something changes)\n\n| Reason | Servers |\n|---|---|\n${rows(acct.skipped)}`,
@@ -1051,7 +1064,7 @@ export async function main({ env = process.env, argv = process.argv, io = realIo
     recordRun(ledger, { date: today, ...run });
     const stall = stalled(ledger);
     writeJson(FILES.ledger, ledger);
-    const week = weeklySummary({ ledger, optout, servers, today }) + "\n" + renderStanding({ acct, room, limits, pause: pauseState(ledger, nowMs), stall, today, privateSent: (ledger.private ?? []).filter((r) => !r.failed).length, privateHeld: held.length });
+    const week = weeklySummary({ ledger, optout, servers, today }) + "\n" + renderStanding({ acct, room, limits, pause: pauseState(ledger, nowMs), stall, today, privateSent: (ledger.private ?? []).filter((r) => !r.failed).length, privateHeld: held.length, channels: channelCounts(held, pvr) });
     io.write(FILES.weekly, week);
     if (env.GITHUB_STEP_SUMMARY) {
       const news = fresh.length ? `\n## New replies this run\n\n${renderReplies(fresh, { heading: "###" })}\n` : "";
