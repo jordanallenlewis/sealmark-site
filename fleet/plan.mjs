@@ -20,6 +20,7 @@ import { canPlan, launchChanged } from "./overrides.mjs";
 import { backedOff } from "./backoff.mjs";
 import { pickRequests } from "./retest-request.mjs";
 import { redactedChecks } from "../web/lib/disclosure.mjs";
+import { readRetryIds } from "./retry-once.mjs";
 import { registryLaunch, failedKey, failedKeys, usablePackage, packageId, knownPackage } from "./registry-args.mjs";
 
 const FORCE_ALL = process.env.FORCE_ALL === "1";
@@ -205,6 +206,8 @@ const repoId = (repo) =>
 async function discover(knownIds, maxNew) {
   const found = [];
   const failed = failedBefore();
+  const again = readRetryIds(); // listed ids pass the failed skip once (fleet/retry-once.mjs)
+  const skipFailed = (id, key) => failed.has(key) && !again.has(id);
   const perPublisher = new Map();
   const roomFor = (name) => (perPublisher.get(publisher(name)) ?? 0) < PER_PUBLISHER;
   const take = (name) => perPublisher.set(publisher(name), (perPublisher.get(publisher(name)) ?? 0) + 1);
@@ -244,7 +247,7 @@ async function discover(knownIds, maxNew) {
         // Any of the entry's packages already known: one listing per server, even if another package is picked now.
         if (!id || knownIds.has(id) || knownPackage(server, knownIds)) continue;
         // A failed try is repeated at the same version only with different registry arguments.
-        if (failed.has(failedKey(id, pkg.version, args)) || !roomFor(pkg.identifier)) continue;
+        if (skipFailed(id, failedKey(id, pkg.version, args)) || !roomFor(pkg.identifier)) continue;
         knownIds.add(id);
         take(pkg.identifier);
         found.push({
@@ -270,7 +273,7 @@ async function discover(knownIds, maxNew) {
       probes++;
       const { launch, version: ghVersion } = await probe(repo, server.repository?.subfolder);
       if (!launch) continue;
-      if (failed.has(failedKey(id, ghVersion, []))) continue;
+      if (skipFailed(id, failedKey(id, ghVersion, []))) continue;
       knownIds.add(id);
       take(repo);
       found.push({
@@ -294,6 +297,8 @@ async function discover(knownIds, maxNew) {
 async function discoverTopics(knownIds, maxNew) {
   const found = [];
   const failed = failedBefore();
+  const again = readRetryIds(); // listed ids pass the failed skip once (fleet/retry-once.mjs)
+  const skipFailed = (id, key) => failed.has(key) && !again.has(id);
   const started = Date.now();
   let probes = 0;
   for (let page = 1; page <= 10 && found.length < maxNew && Date.now() - started < 240000; page++) {
@@ -318,7 +323,7 @@ async function discoverTopics(knownIds, maxNew) {
       probes++;
       const { launch, version: ghVersion } = await probe(repo, null);
       if (!launch) continue;
-      if (failed.has(failedKey(id, ghVersion, []))) continue;
+      if (skipFailed(id, failedKey(id, ghVersion, []))) continue;
       knownIds.add(id);
       found.push({ id, name: repo, ecosystem: "github", launch, version: ghVersion, isNew: true });
     }
