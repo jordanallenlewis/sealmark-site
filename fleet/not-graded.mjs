@@ -26,6 +26,14 @@ const RULES = [
   ["dependency-resolution", /\bE404\b|\bETARGET\b|No matching (?:version|distribution)|ModuleNotFoundError|No module named|Cannot find package/],
   ["missing-runtime", /\bspawn \S{1,200} ENOENT\b|: (?:command )?not found\b|command not found/],
   ["bad-launch", /(?:^|[|(:]\s?)usage: |unrecognized arguments?\b|\bunknown (?:option|argument)\b/i],
+  // the program started and said what it needs: arguments the default run does not pass
+  ["bad-launch", /\bmust be provided for stdio mode\b|Use `uvx --from [^`]+ <EXECUTABLE-NAME>`/],
+  // the call came back 401: it needs an account or a key
+  ["needs-credentials", /(?:Client|Server) error '401 Unauthorized'|\b401 Unauthorized\b/],
+  // a package that needs an extra (pip install 'x[mcp]') or fails to build on this machine
+  ["dependency-resolution", /MCP dependencies are not installed\b|Build failures usually indicate a problem with the package or the build environment/],
+  // the server names the interpreter versions it supports and this machine's is not one of them
+  ["missing-runtime", /is not yet supported\. Please use Python/],
   // uvx lists the executables a package has when the one it was asked for is not among them
   ["bad-launch", /The following executables are available:/],
   ["missing-runtime", /\bis not on PATH\b/],

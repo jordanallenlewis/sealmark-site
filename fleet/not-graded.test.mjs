@@ -80,6 +80,13 @@ test("reasonOf types the error text conservatively; anything it cannot place is 
     ["MCP error -32000: t3-watch is not reachable on port 8460. Start it with t3-watch start", "needs-service"],
     ["MCP error -32000: Failed to complete request to IDA Pro. Did you run Edit -> Plugins -> MCP (Ctrl+Alt+M) to start the server?", "needs-service"],
     ["Connection closed (server stderr:    npm error A complete log of this run can be found in: /home/runner/.npm/_logs/x-debug-0.log)", "dependency-resolution"],
+    ["Connection closed (server stderr: [E mcp_proxy.__main__] Either a command_or_url for a default server or at least one --named-server must be provided for stdio mode.)", "bad-launch"],
+    ["Connection closed (server stderr: Use `uvx --from greyridge-x402-tools <EXECUTABLE-NAME>` instead.)", "bad-launch"],
+    ["httpx.HTTPStatusError: Client error '401 Unauthorized' for url 'https://x.example/mcp'", "needs-credentials"],
+    ["MCP dependencies are not installed. Run: pip install 'semble[mcp]'", "dependency-resolution"],
+    ["hint: Build failures usually indicate a problem with the package or the build environment", "dependency-resolution"],
+    ["WARNING: Python 3.14 is not yet supported. Please use Python 3.11, 3.12, or 3.13.", "missing-runtime"],
+    ["Connection closed (server stderr: Warning: Input is not a terminal (fd=0).)", "unknown"],
     ["", "unknown"],
   ];
   for (const [text, want] of cases) assert.equal(reasonOf(text), want, text);
