@@ -13,6 +13,7 @@
 // does not start last and hold up the whole run; the set of jobs does not depend on that order.
 
 import { readFileSync, writeFileSync, appendFileSync } from "node:fs";
+import { githubBinLaunch } from "./github-launch.mjs";
 import { canPlan, launchChanged } from "./overrides.mjs";
 import { backedOff } from "./backoff.mjs";
 import { registryLaunch, failedKey, failedKeys, usablePackage, packageId, knownPackage } from "./registry-args.mjs";
@@ -115,7 +116,7 @@ async function githubLaunch(repo, sub) {
   if (pkgText) {
     try {
       const pkg = JSON.parse(pkgText);
-      if (pkg.bin && !sub) return "npx -y github:" + repo;
+      if (pkg.bin && !sub) return githubBinLaunch(repo, pkg);
     } catch {}
   }
   const py = await ghGet(base + "pyproject.toml", true);
