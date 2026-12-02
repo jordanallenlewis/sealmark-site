@@ -9,6 +9,8 @@
 //      TARGET_TOTAL (default 360: below this many tracked servers a run grows the set by GROW_NEW, default 60,
 //      instead of MAX_NEW; matrix jobs run max-parallel at a time, each in its own throwaway VM with no secrets).
 // The version checks run LOOKUPS at a time, alongside discovery; the result is the same as checking one by one.
+// A maintainer's re-test request (the `retest` date in a claim file, read into fleet/server-facts.json) makes a server
+// due that would otherwise wait: at most 10 a run, inside the backoff and MAX_JOBS (fleet/retest-request.mjs).
 // The matrix is ordered longest expected run first (last durationS in fleet/telemetry.jsonl) so one slow server
 // does not start last and hold up the whole run; the set of jobs does not depend on that order.
 
@@ -16,6 +18,8 @@ import { readFileSync, writeFileSync, appendFileSync } from "node:fs";
 import { githubBinLaunch } from "./github-launch.mjs";
 import { canPlan, launchChanged } from "./overrides.mjs";
 import { backedOff } from "./backoff.mjs";
+import { pickRequests } from "./retest-request.mjs";
+import { securityFindings } from "./security-checks.mjs";
 import { registryLaunch, failedKey, failedKeys, usablePackage, packageId, knownPackage } from "./registry-args.mjs";
 
 const FORCE_ALL = process.env.FORCE_ALL === "1";
@@ -409,6 +413,7 @@ async function main() {
   })();
 
   const tv = Date.now();
+  const today = new Date().toISOString().slice(0, 10);
   const backedOffIds = [];
   const HISTORY_LINES = (() => { try { return readFileSync("fleet/history.jsonl", "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l)); } catch { return []; } })();
   const checked = await mapLimit(plannable, LOOKUPS, async (s) => {
@@ -424,21 +429,33 @@ async function main() {
       const days = (Date.now() - Date.parse(s.testedAt)) / 86400000;
       if (Number.isFinite(days) && days >= STALE_DAYS) due = true;
     }
-    // a server that keeps failing at the same version is tried every BACKOFF_DAYS, not every run (fleet/backoff.mjs)
-    if (due && !FORCE_ALL && s.launchChanged !== true && v === tested && backedOff(HISTORY_LINES, s.id, tested, new Date().toISOString().slice(0, 10))) { backedOffIds.push(s.id); return null; }
-    if (!due) return null;
+    // a server that keeps failing at the same version is tried every BACKOFF_DAYS, not every run (fleet/backoff.mjs);
+    // a re-test request waits out the backoff too
+    const waits = !FORCE_ALL && s.launchChanged !== true && v === tested && backedOff(HISTORY_LINES, s.id, tested, today);
+    if (due && waits) { backedOffIds.push(s.id); return null; }
+    if (!due && waits) return null;
     return {
-      id: s.id,
-      name: s.name,
-      ecosystem: s.ecosystem,
-      launch: v && s.ecosystem !== "github" ? pinLaunch(launch, s.name, s.ecosystem, v) : launch,
-      version: v || s.versionTested || null,
-      isNew: false,
+      job: {
+        id: s.id,
+        name: s.name,
+        ecosystem: s.ecosystem,
+        launch: v && s.ecosystem !== "github" ? pinLaunch(launch, s.name, s.ecosystem, v) : launch,
+        version: v || s.versionTested || null,
+        isNew: false,
+      },
+      due,
     };
   });
-  const jobs = checked.filter(Boolean);
+  const jobs = checked.filter((c) => c?.due).map((c) => c.job);
   console.log("version checks: " + plannable.length + " tracked, " + jobs.length + " due in " + secs(tv));
   if (backedOffIds.length) console.log(backedOffIds.length + " tracked server(s) wait: failed " + 2 + "+ times at the same version in the last 3 days (" + backedOffIds.join(", ") + ")");
+
+  // Re-test requests from claim files: only servers that are not due and not waiting out a backoff can be picked.
+  // The log carries counts only (servers with a held security finding are never served and never counted).
+  const idle = new Map(checked.filter((c) => c && !c.due).map((c) => [c.job.id, c.job]));
+  const facts = readJson("fleet/server-facts.json", { servers: {} }).servers ?? {};
+  const requests = pickRequests(plannable, facts, { today, isDue: (s) => !idle.has(s.id), isHeld: (s) => securityFindings(s).length > 0 });
+  for (const id of requests.ids) jobs.push(idle.get(id));
 
   // Oldest results first; keep room for MAX_NEW new servers so a Sealmark release cannot crowd them out.
   const age = new Map(tracked.map((s) => [s.id, Date.parse(s.testedAt ?? "") || 0]));
@@ -446,6 +463,9 @@ async function main() {
   const room = Math.max(0, MAX_JOBS - newTries);
   if (jobs.length > room) console.log(jobs.length - room + " due server(s) wait for a later run (MAX_JOBS " + MAX_JOBS + ")");
   jobs.length = Math.min(jobs.length, room);
+  const rc = requests.counts;
+  const served = jobs.filter((j) => requests.ids.has(j.id)).length; // a request past MAX_JOBS room waits like any due server
+  console.log("re-test requests: " + rc.requested + " asked, " + served + " served by request, " + rc.alreadyDue + " already due or waiting out a backoff, " + (rc.overCap + rc.served - served) + " wait for a later run");
   jobs.push(...(await discovery));
   jobs.length = Math.min(jobs.length, MAX_JOBS);
   orderLongestFirst(jobs);
