@@ -20,7 +20,7 @@ Commit this file as `.github/sealmark-claim.json` on the repository's default br
 
 - `sealmark` must be exactly `claim/1`.
 - `servers` lists 1 to 20 ids, so one repository can claim several servers. In a monorepo, list only the servers that live there.
-- Any other key makes the file invalid, apart from two keys kept for settings that are not built yet (planned): `issues` (`"on"` or `"off"`) and `retest` (a date, `YYYY-MM-DD`). They have no effect today, but a wrong value (such as `"OFF"` or `"tomorrow"`) still makes the whole file invalid.
+- Two optional keys: `retest`, a date (`YYYY-MM-DD`) to ask for a re-test (see below), and `issues` (`"on"` or `"off"`), kept for a setting that is not built yet (planned) and has no effect today. Any other key makes the file invalid, and so does a wrong value (such as `"OFF"` or `"tomorrow"`).
 - The file must be valid JSON of at most 2,048 bytes, with no byte order mark.
 
 The results page of a server that can be claimed shows this file with its id already filled in, ready to copy.
@@ -42,6 +42,26 @@ Sealmark remembers the repository's GitHub id the first time it finds the reposi
 Sealmark's re-test runs read the file once a day per server. A new or changed file usually shows within a day or two. Deleting the file, or removing the id from it, ends the claim at the next read. A claim that could not be read for 30 days is no longer shown.
 
 A server whose page has a security finding under private report shows no maintainer block and no repository until the report is published.
+
+## Ask for a re-test
+
+Sealmark re-tests every graded server on its own every few days, and on the next run after a new version is published. To ask for a re-test sooner, put today's date (UTC) in the claim file and commit it:
+
+```json
+{
+  "sealmark": "claim/1",
+  "servers": ["<id>"],
+  "retest": "2026-12-02"
+}
+```
+
+- The request counts when the date is later than the day of the last test and of the last failed attempt shown on the page, is not in the future, and is at most 7 days old. A date on the same day as the last test asks for nothing: if the server was already tested today, write tomorrow's date, which counts from tomorrow.
+- The file is read once a day and the next run plans the re-test, so a request is usually served within one to two days. Up to 10 requests are served per run, the oldest grade first, in the room the scheduled re-tests leave; the rest wait for a later run.
+- A server whose re-test failed twice in the last 3 days at the same version waits out that pause first, request or not.
+- A server pinned to a version is tested again at the same version, so its grade should stay the same unless its behaviour depends on something outside the package. A server started from its GitHub repository runs the latest commit of its default branch, so a re-test there tests new code.
+- A server whose page has a security finding under private report keeps its usual re-test schedule: the request is not used.
+
+You can leave an old date in the file: once the server has been tested after it, it asks for nothing.
 
 ## What a claim does not do
 
