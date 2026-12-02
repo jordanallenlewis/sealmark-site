@@ -56,6 +56,8 @@ import registry from "../web/content/generated/checks.json" with { type: "json" 
 import { failedSince } from "../web/lib/retest.mjs";
 import { ownerStatus, statusFile } from "./owner-status.mjs";
 import { FILE as FACTS_FILE, collect as collectFacts, githubGetter } from "./server-facts.mjs";
+import { FILE as SIGNS_FILE, refresh as refreshSigns } from "./mcp-signals.mjs";
+import { writeNotGraded } from "./not-graded.mjs";
 import { parseRepo, repoFromLaunch } from "./repo-url.mjs";
 export { parseRepo, repoFromLaunch }; // moved to repo-url.mjs (the claim check reads them too); kept here for callers
 import { LIMIT_DEFAULTS, account, activity, applyNegative, backoffFor, budget, byPriority, limitsFrom, negativeSignals, ownersBusy, pauseState, priority, recordRun, setPause, stability, stalled } from "./owner-limits.mjs";
@@ -814,6 +816,19 @@ export async function main({ env = process.env, argv = process.argv, io = realIo
     const factsApi = githubGetter(fetchFn, env.GITHUB_TOKEN || "");
     writeJson(FACTS_FILE, await collectFacts({ servers, repos: cache, previous: readJson(FACTS_FILE, { servers: {} }), today, fetchFn, api: factsApi, sleep: (ms) => sleep(Math.min(ms, 100)), log }));
   } catch (e) { log(`::warning::server facts not refreshed: ${String(e.message ?? e).slice(0, 120)}`); }
+
+  // 1c. public MCP signs of the never-graded servers (fleet/mcp-signals.mjs), then the list is typed again. Its own try:
+  // a failure keeps the last file and never stops the owner handling below. Public GETs only.
+  try {
+    const notGraded = readJson("fleet/not-graded.json", { servers: [] }).servers.map((s) => ({ id: s.id, version: s.version ?? null }));
+    const names = new Map();
+    for (const line of (io.read("fleet/telemetry.jsonl") ?? "").split("\n")) {
+      if (!line.trim()) continue;
+      try { const t = JSON.parse(line); if (typeof t.name === "string" && t.name && ["npm", "pypi", "github"].includes(t.ecosystem)) names.set(t.id, { ecosystem: t.ecosystem, name: t.name }); } catch { /* skip a bad line */ }
+    }
+    writeJson(SIGNS_FILE, await refreshSigns({ servers: notGraded, names, previous: readJson(SIGNS_FILE, { servers: {} }), today, fetchFn, sleep: (ms) => sleep(Math.min(ms, 100)), log }));
+    if (io === realIo) writeNotGraded(); // reads and writes the committed files itself, so never under a test's io
+  } catch (e) { log(`::warning::mcp signs not refreshed: ${String(e.message ?? e).slice(0, 120)}`); }
 
   // 2. replies on the issues the bot opened: recorded, opt-outs honoured, listed for Jordan
   ledger.replies ??= [];

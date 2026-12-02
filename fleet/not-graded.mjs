@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { FILE as SIGNALS, notMcpServer } from "./mcp-signals.mjs";
 
 export const OUT = path.join("fleet", "not-graded.json");
 const HISTORY = path.join("fleet", "history.jsonl");
@@ -12,8 +13,9 @@ const TELEMETRY = path.join("fleet", "telemetry.jsonl");
 const RESULTS = path.join("web", "content", "data", "server-results.json");
 
 // The CLI's typed start kinds (cli/src/start-failure.ts), plus harness-error: our own job failed, not the server.
-export const REASONS = ["dependency-resolution", "needs-credentials", "missing-runtime", "bad-launch", "initialize-timeout", "exited-no-error", "needs-service", "harness-error", "unknown"];
-const CLI_KINDS = new Set(REASONS.filter((r) => r !== "harness-error"));
+export const REASONS = ["dependency-resolution", "needs-credentials", "missing-runtime", "bad-launch", "initialize-timeout", "exited-no-error", "needs-service", "harness-error", "not-mcp-server", "unknown"];
+// not-mcp-server is ours (fleet/mcp-signals.mjs, public files only), never a start kind the CLI types
+const CLI_KINDS = new Set(REASONS.filter((r) => r !== "harness-error" && r !== "not-mcp-server"));
 
 // Read only for records the CLI did not type (older runs). The first rule that matches wins; anything else is unknown.
 // npm's update notice is skipped on purpose: it is printed at exit and pushes the real error out of the saved stderr.
@@ -64,10 +66,12 @@ export function reasonOf(error) {
 const isRecord = (r) => r && typeof r === "object" && typeof r.id === "string" && r.id;
 
 /**
- * history: history.jsonl records; telemetry: telemetry.jsonl records (for the CLI's startKind); graded: ids on the results page.
+ * history: history.jsonl records; telemetry: telemetry.jsonl records (for the CLI's startKind); graded: ids on the results page;
+ * signals: { id: entry } from fleet/mcp-signals.json. An entry that was fully read and shows no MCP sign retypes the
+ * server as not-mcp-server (our own harness-error stays ours); an entry with any file unread never does.
  * Returns { count, byReason, servers: [{ id, version, lastTried, attempts, reason }] }, newest attempt first.
  */
-export function buildNotGraded({ history = [], telemetry = [], graded = [] }) {
+export function buildNotGraded({ history = [], telemetry = [], graded = [], signals = {} }) {
   const skip = new Set(graded);
   const everOk = new Set();
   const last = new Map();
@@ -87,12 +91,13 @@ export function buildNotGraded({ history = [], telemetry = [], graded = [] }) {
   const servers = [];
   for (const [id, r] of last) {
     if (skip.has(id) || everOk.has(id)) continue;
+    const typed = kind.get(id + "@" + r.testedAt) ?? reasonOf(r.error);
     servers.push({
       id,
       version: typeof r.version === "string" ? r.version : null,
       lastTried: String(r.testedAt ?? ""),
       attempts: attempts.get(id),
-      reason: kind.get(id + "@" + r.testedAt) ?? reasonOf(r.error),
+      reason: typed !== "harness-error" && notMcpServer(signals[id]) ? "not-mcp-server" : typed,
     });
   }
   servers.sort((a, b) => b.lastTried.localeCompare(a.lastTried) || a.id.localeCompare(b.id));
@@ -128,7 +133,13 @@ export function writeNotGraded() {
   } catch {
     // no results file: list against nothing graded
   }
-  const data = buildNotGraded({ history: readLines(HISTORY), telemetry: readLines(TELEMETRY), graded });
+  let signals = {};
+  try {
+    signals = JSON.parse(fs.readFileSync(SIGNALS, "utf8")).servers ?? {};
+  } catch {
+    // no signs file: nothing is retyped
+  }
+  const data = buildNotGraded({ history: readLines(HISTORY), telemetry: readLines(TELEMETRY), graded, signals });
   fs.writeFileSync(OUT, JSON.stringify(data, null, 2) + "\n");
   return data;
 }
