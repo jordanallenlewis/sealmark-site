@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-<!-- Sources: jordanallenlewis/sealmark-site origin/main 04e850e and jordanallenlewis/sealmark origin/main 550a716 (fetched 2026-11-14), the founding docs in Desktop\sealmark-private\internal-docs\docs, Hannah's (hq-sealmark) CLAUDE.md, and Jordan's answers on 2026-11-14. -->
+<!-- Sources: jordanallenlewis/sealmark-site origin/main 04e850e and jordanallenlewis/sealmark origin/main 550a716 (fetched 2026-11-14), the founding docs in Desktop\sealmark-private\internal-docs\docs, the maintainer's working notes, and Jordan's answers on 2026-11-14. -->
 
 ## Platform
 
@@ -21,7 +21,7 @@ Sealmark is an open-source (Apache-2.0) behavioral conformance test harness for 
 
 Why it exists (decisions D5 to D7, 2026-10-08): verification gets scarcer as generation gets cheaper, and a public, reproducible scorecard justifies a website, builds Jordan's reputation, and is hard for a platform to absorb. Revenue is secondary (`business.md`).
 
-Success: the north star, first written by Maya on 2026-11-05 and matching Jordan's builders-first answer (2026-11-14), is "become the trusted conformance check MCP server authors run and cite": more servers graded and current, maintainers acting on their grades, more installs, and a site that always matches the CLI on npm. "A grade is only worth something if it is right: correctness beats volume." Hannah's metrics: servers graded, share graded within 10 days, npm weekly downloads, owner replies to notices (counts only). The founding kill criterion: within 90 days of publishing, no maintainer engages and no one cites the methodology.
+Success: the north star, first written on 2026-11-05 and matching Jordan's builders-first answer (2026-11-14), is "become the trusted conformance check MCP server authors run and cite": more servers graded and current, maintainers acting on their grades, more installs, and a site that always matches the CLI on npm. "A grade is only worth something if it is right: correctness beats volume." The maintainer's metrics: servers graded, share graded within 10 days, npm weekly downloads, owner replies to notices (counts only). The founding kill criterion: within 90 days of publishing, no maintainer engages and no one cites the methodology.
 
 ## Positioning
 
@@ -36,7 +36,7 @@ Against neighbours (from `/compare/`): the MCP project's Inspector explores a se
 - **Fleet** (`fleet/`, `.github/workflows/fleet.yml`): every 6 hours it picks servers to re-test (new versions, stale results, a few new ones from the MCP Registry), merges the reports into `web/content/data/server-results.json` and `fleet/history.jsonl`, commits and deploys. `release-sync.yml` follows each CLI release: pins it, regenerates the docs, deploys and checks the live site.
 - **Owner notices**: grade-change email alerts (double opt-in, on, from `grades@notify.sealmark.dev`); one GitHub issue per repository from `sealmark-bot` on a first grade, never naming a security finding (first batches chosen by hand in `fleet/owner-pick.json`; `OWNER_ISSUES_LIVE` not set yet); owner replies collected in `fleet/owner-weekly.md`.
 - **Disclosure**: security findings go privately to the maintainer first (14 days to reply, one reminder, publication at a fix or day 90). Until then the results page keeps the grade but hides the evidence, tools and start command (`web/content/data/disclosure.json`, `web/lib/disclosure.mjs`). Contact `disclosure@sealmark.dev`.
-- **Who works on it**: Hannah Voss (`hq-sealmark`, a Trinity agent on ax1) owns the CLI, site and fleet end to end through `hannah/*` PRs, reporting to Maya (`hq-builder`). High-risk changes (money, monetization, security/settings, public releases and Sealmark results, direction) need Jordan's yes. Jordan's PC checkouts are often behind GitHub; read `origin/main`.
+- **Who works on it**: The maintainer owns the CLI, site and fleet end to end through pull requests on a feature branch each. High-risk changes (money, monetization, security/settings, public releases and Sealmark results, direction) need Jordan's yes. Jordan's PC checkouts are often behind GitHub; read `origin/main`.
 
 ## Capabilities and Constraints
 
@@ -49,10 +49,10 @@ Against neighbours (from `/compare/`): the MCP project's Inspector explores a se
 - **Privacy**: page-view counting only (page, time, referring host, UTM); no cookies, no IP, no third-party analytics or ads; GPC/DNT honoured. CLI telemetry off unless `SEALMARK_TELEMETRY=1`.
 - **Not done, by design**: no model in the loop, so prompt injection carried in tool output is out of scope; no source, dependency or supply-chain checks; no interactive UI; no machine-wide scan.
 - **Open decisions** (not to be decided by design work):
-  - Methodology 1.0: Jordan said yes, now (2026-11-13, resent by Telegram 2026-11-14); the `hannah/methodology-1-0` branch in the CLI repo was not merged as of 2026-11-14.
+  - Methodology 1.0: Jordan said yes, now (2026-11-13, resent by Telegram 2026-11-14); the methodology 1.0 branch in the CLI repo was not merged as of 2026-11-14.
   - D25: which mutating-SQL cases are core (grades show `critical part: <id>` until decided).
   - Owner GitHub issues: drafts first, then a hand-approved batch; going automatic (`OWNER_ISSUES_LIVE`) waits on Jordan's "go live".
-  - Held security findings: Jordan decided the repo owner is emailed privately (2026-11-14). Hannah's branch `hannah/private-owner-notices` was not merged as of 2026-11-14; the first batch goes to Jordan as drafts.
+  - Held security findings: Jordan decided the repo owner is emailed privately (2026-11-14). the private owner notices branch was not merged as of 2026-11-14; the first batch goes to Jordan as drafts.
   - Paid plans, decided for now (Jordan, 2026-11-14): free and open source only, with no paid mention on the site. The placeholder tiers in `business.md` stay internal.
   - A hosted badge service, DuckDB, MySQL and Marketplace listing of the Action are "planned" on the roadmap, not built.
 
