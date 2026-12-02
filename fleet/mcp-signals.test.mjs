@@ -157,3 +157,35 @@ test("registryTargets reads the package type from the registry's listing, never 
   assert.equal(found.has("o-mono"), false); // a subfolder of a repository is not the repository
   assert.equal(found.has("absent"), false);
 });
+
+test("pyproject dependencies keep extras: mcp[cli] is read, comments and later arrays too", () => {
+  assert.deepEqual(pythonDependencyNames({ pyproject: 'dependencies = [\n "mcp[cli]>=1.2",\n "httpx"\n]' }).sort(), ["httpx", "mcp"]);
+  assert.deepEqual(pythonDependencyNames({ pyproject: "dependencies = [\n  # \"nope]\"\n  'fastmcp[a,b]'\n]\n[x]\ndependencies = [\"requests\"]" }).sort(), ["fastmcp", "requests"]);
+});
+
+test("a pyproject on mcp[cli] with a FastMCP README is not typed not-mcp-server", async () => {
+  const files = {
+    [raw("a/forecast", "pyproject.toml")]: 'dependencies = [\n "mcp[cli]>=1.2",\n "httpx"\n]',
+    [raw("a/forecast", "README.md")]: "A FastMCP server for forecasts.",
+  };
+  const s = await readSigns({ ecosystem: "github", name: "a/forecast" }, fakeFetch(files));
+  assert.equal(s.read, true);
+  assert.equal(s.sdk, true);
+  assert.equal(notMcpServer(s), false);
+});
+
+test("README signs cover FastMCP, MCPServer, mcp_server, modelcontextprotocol and Model-Context-Protocol", () => {
+  for (const readme of ["A FastMCP server", "class MCPServer", "run mcp_server.py", "npm i @modelcontextprotocol/sdk", "see modelcontextprotocol.io", "the Model-Context-Protocol", "Model Context Protocol"]) {
+    assert.equal(mcpSignals({ readme }).readme, true, readme);
+  }
+  assert.equal(mcpSignals({ readme: "Convert markdown to a WeChat article." }).readme, false);
+});
+
+test("an empty npm readme, or npm's no-README placeholder, is unread so the package is never retyped", async () => {
+  for (const readme of ["", "  \n", "ERROR: No README data found!"]) {
+    const files = { "https://registry.npmjs.org/pkg-x": { "dist-tags": { latest: "1.0.0" }, readme, versions: { "1.0.0": { name: "pkg-x", dependencies: {} } } } };
+    const s = await readSigns({ ecosystem: "npm", name: "pkg-x" }, fakeFetch(files));
+    assert.equal(s.read, false, JSON.stringify(readme));
+    assert.equal(notMcpServer(s), false);
+  }
+});
