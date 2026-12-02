@@ -6,7 +6,7 @@ name: fleet
 # job sees the Cloudflare token. fleet/plan.mjs picks the jobs, fleet/merge.mjs folds the reports in.
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '23 */6 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
