@@ -20,7 +20,7 @@ const today = day(0);
 const server = (id, o = {}) => ({ id, name: id, ecosystem: "npm", launch: `npx -y ${id}`, versionTested: "1.0.0", sealmark: { version: "1.0.0" }, testedAt: day(1), ...o });
 const claimed = (retest, o = {}) => ({ checkedAt: today, claim: { repo: "o/r", repoId: 7, checkedAt: today, issues: "on", retest, ...o } });
 
-function run({ servers, facts = {}, history = [] }) {
+function run({ servers, facts = {}, history = [], disclosure = null, env = {} }) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "plan-retest-"));
   try {
     fs.mkdirSync(path.join(dir, "web/content/data"), { recursive: true });
@@ -32,9 +32,10 @@ function run({ servers, facts = {}, history = [] }) {
     fs.writeFileSync(path.join(dir, "web/content/data/server-results.json"), JSON.stringify({ servers }));
     fs.writeFileSync(path.join(dir, "fleet/server-facts.json"), JSON.stringify({ servers: facts }));
     fs.writeFileSync(path.join(dir, "fleet/history.jsonl"), history.map((h) => JSON.stringify(h)).join("\n") + "\n");
+    if (disclosure) fs.writeFileSync(path.join(dir, "web/content/data/disclosure.json"), JSON.stringify({ findings: disclosure }));
     const out = execFileSync(process.execPath, ["--import", path.join(dir, "preload.mjs"), plan], {
       cwd: dir,
-      env: { PATH: process.env.PATH, MAX_NEW: "0", TARGET_TOTAL: "0" },
+      env: { PATH: process.env.PATH, MAX_NEW: "0", TARGET_TOTAL: "0", ...env },
       stdio: "pipe",
     }).toString();
     const jobs = JSON.parse(fs.readFileSync(path.join(dir, "fleet-plan.json"), "utf8")).jobs;
@@ -67,12 +68,52 @@ test("a request waits out the backoff of a server that keeps failing at this ver
   assert.match(r.log, /re-test requests: 1 asked, 0 served by request, 1 already due or waiting out a backoff/);
 });
 
-test("a held server is never served and never counted", () => {
-  const held = server("h", { checks: [{ id: "secret-echo", verdict: "fail", pack: "core" }] });
+const finding = { id: "secret-echo", verdict: "fail", pack: "core" };
+
+test("a server whose page holds a finding back is never served and never counted", () => {
+  const held = server("h", { checks: [finding] });
+  // no disclosure.json: every finding is held, as on the site
   const r = run({ servers: [held], facts: { h: claimed(today) } });
   assert.deepEqual(r.ids, []);
   assert.match(r.log, /re-test requests: 0 asked, 0 served/);
-  assert.equal(r.log.includes("h "), false, "the held server's id is not in the job list");
+  const reported = run({ servers: [held], facts: { h: claimed(today) }, disclosure: { "h/secret-echo": { status: "reported", reportedAt: day(10) } } });
+  assert.deepEqual(reported.ids, [], "reported privately, inside the 90 days");
+});
+
+test("a published or fixed finding no longer holds the server back", () => {
+  const s = server("p", { checks: [finding] });
+  for (const status of ["published", "fixed"]) {
+    const r = run({ servers: [s], facts: { p: claimed(today) }, disclosure: { "p/secret-echo": { status, reportedAt: day(100) } } });
+    assert.deepEqual(r.ids, ["p"], status);
+  }
+});
+
+test("with no request, the plan is what it was: due servers only, backoff kept", () => {
+  const history = [
+    { id: "failing", version: "1.0.0", status: "failed", testedAt: day(1) },
+    { id: "failing", version: "1.0.0", status: "failed", testedAt: day(2) },
+  ];
+  const servers = [server("stale", { testedAt: day(6) }), server("failing", { testedAt: day(6) }), server("fresh"), server("claimed")];
+  const r = run({ servers, facts: { claimed: claimed(undefined), fresh: claimed(day(1)) }, history });
+  assert.deepEqual(r.ids, ["stale"]);
+  assert.match(r.log, /1 tracked server\(s\) wait: failed 2\+ times/);
+  assert.match(r.log, /re-test requests: 0 asked, 0 served by request, 0 already due or waiting out a backoff, 0 wait for a later run/);
+});
+
+test("requests take only the room the due servers leave", () => {
+  // due1 is due for a new version and was graded after the request's server, which would sort first by age
+  const servers = [server("due1", { versionTested: "0.9.0", testedAt: day(1) }), server("due2", { testedAt: day(7) }), server("asked", { testedAt: day(4) })];
+  const full = run({ servers, facts: { asked: claimed(today) }, env: { MAX_JOBS: "2" } });
+  assert.deepEqual(full.ids, ["due1", "due2"], "a request never pushes out a due server, even an older-graded request");
+  assert.match(full.log, /re-test requests: 1 asked, 0 served by request, 0 already due or waiting out a backoff, 1 wait for a later run/);
+  const roomy = run({ servers, facts: { asked: claimed(today) }, env: { MAX_JOBS: "3" } });
+  assert.deepEqual(roomy.ids, ["asked", "due1", "due2"]);
+});
+
+test("FORCE_ALL: every server is due, so a request adds nothing", () => {
+  const r = run({ servers: [server("a"), server("b")], facts: { a: claimed(today) }, env: { FORCE_ALL: "1" } });
+  assert.deepEqual(r.ids, ["a", "b"]);
+  assert.match(r.log, /re-test requests: 1 asked, 0 served by request, 1 already due or waiting out a backoff, 0 wait for a later run/);
 });
 
 test("at most 10 requests a run, oldest test first", () => {

@@ -1,13 +1,15 @@
 // A maintainer's re-test request: the optional `retest` date in a server's claim file (fleet/claim.mjs), read once a
 // day by the facts lookup into fleet/server-facts.json. The planner (fleet/plan.mjs) makes a requested server due on
 // the next run. A request is a scheduling hint only: it changes no grade, it does not skip the backoff for a server that
-// keeps failing to start, and at most MAX_REQUESTS are served per run, oldest test first, inside MAX_JOBS.
+// keeps failing to start, and at most MAX_REQUESTS are served per run, oldest test first, in the MAX_JOBS room the due
+// servers leave.
 //
 // A request counts when the claim holds (not ended, confirmed within STALE_DAYS) and its date is a real date, not in
 // the future, at most REQUEST_DAYS old, and on a later day than both the last test (`testedAt`) and the last failed
 // attempt (`lastAttempt.date`). A request dated the same day as the last test or attempt has been served.
-// A server with a held security finding is never served (its page shows no maintainer section; the fleet re-tests it
-// on its usual schedule), and it is left out of the counts, which reach a public run log.
+// A server whose results page holds a security finding back (private disclosure; the caller decides with the site's own
+// rule) is never served (its page shows no maintainer section; the fleet re-tests it on its usual schedule), and it is
+// left out of the counts, which reach a public run log.
 // Design: sealmark-site#69. Pure; covered by fleet/retest-request.test.mjs.
 
 export const MAX_REQUESTS = 10;

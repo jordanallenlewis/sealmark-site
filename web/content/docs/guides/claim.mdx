@@ -55,8 +55,8 @@ Sealmark re-tests every graded server on its own every few days, and on the next
 }
 ```
 
-- The request counts when the date is later than the day of the last test and of the last failed attempt shown on the page, is not in the future, and is at most 7 days old. A date on the same day as the last test asks for nothing.
-- The file is read once a day and the next run plans the re-test, so a request is usually served within one to two days. Up to 10 requests are served per run, the oldest grade first; the rest wait for a later run.
+- The request counts when the date is later than the day of the last test and of the last failed attempt shown on the page, is not in the future, and is at most 7 days old. A date on the same day as the last test asks for nothing: if the server was already tested today, write tomorrow's date, which counts from tomorrow.
+- The file is read once a day and the next run plans the re-test, so a request is usually served within one to two days. Up to 10 requests are served per run, the oldest grade first, in the room the scheduled re-tests leave; the rest wait for a later run.
 - A server whose re-test failed twice in the last 3 days at the same version waits out that pause first, request or not.
 - A server pinned to a version is tested again at the same version, so its grade should stay the same unless its behaviour depends on something outside the package. A server started from its GitHub repository runs the latest commit of its default branch, so a re-test there tests new code.
 - A server whose page has a security finding under private report keeps its usual re-test schedule: the request is not used.

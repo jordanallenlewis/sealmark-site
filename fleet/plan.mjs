@@ -19,7 +19,7 @@ import { githubBinLaunch } from "./github-launch.mjs";
 import { canPlan, launchChanged } from "./overrides.mjs";
 import { backedOff } from "./backoff.mjs";
 import { pickRequests } from "./retest-request.mjs";
-import { securityFindings } from "./security-checks.mjs";
+import { redactedChecks } from "../web/lib/disclosure.mjs";
 import { registryLaunch, failedKey, failedKeys, usablePackage, packageId, knownPackage } from "./registry-args.mjs";
 
 const FORCE_ALL = process.env.FORCE_ALL === "1";
@@ -451,11 +451,14 @@ async function main() {
   if (backedOffIds.length) console.log(backedOffIds.length + " tracked server(s) wait: failed " + 2 + "+ times at the same version in the last 3 days (" + backedOffIds.join(", ") + ")");
 
   // Re-test requests from claim files: only servers that are not due and not waiting out a backoff can be picked.
-  // The log carries counts only (servers with a held security finding are never served and never counted).
+  // The log carries counts only. A server whose results page holds a security finding back (the site's own rule:
+  // web/lib/disclosure.mjs with content/data/disclosure.json; an unreadable file holds every finding) is never served
+  // and never counted.
   const idle = new Map(checked.filter((c) => c && !c.due).map((c) => [c.job.id, c.job]));
   const facts = readJson("fleet/server-facts.json", { servers: {} }).servers ?? {};
-  const requests = pickRequests(plannable, facts, { today, isDue: (s) => !idle.has(s.id), isHeld: (s) => securityFindings(s).length > 0 });
-  for (const id of requests.ids) jobs.push(idle.get(id));
+  const disclosure = readJson("web/content/data/disclosure.json", {}).findings ?? {};
+  const isHeld = (s) => redactedChecks(s, disclosure, today).size > 0;
+  const requests = pickRequests(plannable, facts, { today, isDue: (s) => !idle.has(s.id), isHeld });
 
   // Oldest results first; keep room for MAX_NEW new servers so a Sealmark release cannot crowd them out.
   const age = new Map(tracked.map((s) => [s.id, Date.parse(s.testedAt ?? "") || 0]));
@@ -463,9 +466,11 @@ async function main() {
   const room = Math.max(0, MAX_JOBS - newTries);
   if (jobs.length > room) console.log(jobs.length - room + " due server(s) wait for a later run (MAX_JOBS " + MAX_JOBS + ")");
   jobs.length = Math.min(jobs.length, room);
+  // Requests take only the room the due servers left (picked oldest first), so a request never pushes out a due server.
+  const served = [...requests.ids].slice(0, Math.max(0, room - jobs.length));
+  for (const id of served) jobs.push(idle.get(id));
   const rc = requests.counts;
-  const served = jobs.filter((j) => requests.ids.has(j.id)).length; // a request past MAX_JOBS room waits like any due server
-  console.log("re-test requests: " + rc.requested + " asked, " + served + " served by request, " + rc.alreadyDue + " already due or waiting out a backoff, " + (rc.overCap + rc.served - served) + " wait for a later run");
+  console.log("re-test requests: " + rc.requested + " asked, " + served.length + " served by request, " + rc.alreadyDue + " already due or waiting out a backoff, " + (rc.overCap + rc.served - served.length) + " wait for a later run");
   jobs.push(...(await discovery));
   jobs.length = Math.min(jobs.length, MAX_JOBS);
   orderLongestFirst(jobs);
