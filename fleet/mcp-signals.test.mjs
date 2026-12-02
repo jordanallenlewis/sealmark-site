@@ -189,3 +189,36 @@ test("an empty npm readme, or npm's no-README placeholder, is unread so the pack
     assert.equal(notMcpServer(s), false);
   }
 });
+
+test("README signs cover the common MCP wordings (config keys, plurals, suffixes), and keep mcpherson out", () => {
+  for (const readme of ['"mcpServers": {', "MCPServers", "mcp_servers", "a set of MCPs", "FastMCP2", "MCPClient", "mcp_client"]) {
+    assert.equal(mcpSignals({ readme }).readme, true, readme);
+  }
+  assert.equal(mcpSignals({ readme: "thanks to Ann Mcpherson" }).readme, false);
+  assert.equal(mcpSignals({ readme: "Convert markdown to a WeChat article." }).readme, false);
+});
+
+test("an empty, blank or placeholder PyPI description (and summary) is unread", async () => {
+  const pyproject = "[project]\nname = 'x'\n";
+  for (const [description, summary] of [["", ""], ["  \n", "  "], ["UNKNOWN", "UNKNOWN"]]) {
+    const files = {
+      "https://pypi.org/pypi/pkg-y/json": { info: { description, summary, requires_dist: [], project_urls: { Source: "https://github.com/a/pkg-y" } } },
+      "https://raw.githubusercontent.com/a/pkg-y/HEAD/pyproject.toml": pyproject,
+    };
+    const s = await readSigns({ ecosystem: "pypi", name: "pkg-y" }, fakeFetch(files));
+    assert.equal(s.read, false, JSON.stringify([description, summary]));
+    assert.equal(notMcpServer(s), false);
+  }
+});
+
+test("an empty, blank or placeholder GitHub README is unread", async () => {
+  for (const readme of ["", "  \n", "UNKNOWN"]) {
+    const files = {
+      "https://raw.githubusercontent.com/a/b/HEAD/package.json": JSON.stringify({ name: "b", dependencies: {} }),
+      "https://raw.githubusercontent.com/a/b/HEAD/README.md": readme,
+    };
+    const s = await readSigns({ ecosystem: "github", name: "a/b" }, fakeFetch(files));
+    assert.equal(s.read, false, JSON.stringify(readme));
+    assert.equal(notMcpServer(s), false);
+  }
+});

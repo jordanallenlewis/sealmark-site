@@ -75,12 +75,15 @@ export function pythonScriptNames(pyproject = "") {
   return out;
 }
 
-/** The three signs. readme is the README text (any MCP wording counts, FastMCP, MCPServer, mcp_server and modelcontextprotocol included: the widest reading, so the fewest moves). */
+/** README or description text that counts as read: not empty, not whitespace, not a registry placeholder. */
+export const isRealText = (t) => typeof t === "string" && t.trim() !== "" && !/^(?:UNKNOWN|ERROR: No README data found!?)$/i.test(t.trim());
+
+/** The three signs. readme is the README text (any MCP wording counts, any word that contains "mcp" (FastMCP2, MCPServers, mcp_client, a set of MCPs, \"mcpServers\") plus modelcontextprotocol, except the surname family "mcpherson"; the widest reading, so the fewest moves, and a stray match only keeps a server under its current reason). */
 export function mcpSignals({ dependencies = [], bins = [], readme = "" } = {}) {
   return {
     sdk: dependencies.some((d) => SDK_NAMES.has(String(d).toLowerCase())),
     mcpBin: bins.some((b) => /mcp/i.test(String(b))),
-    readme: /\b(?:fast)?mcp(?:[_-]?server)?\b|modelcontextprotocol|model[\s_-]*context[\s_-]*protocol/i.test(String(readme ?? "")),
+    readme: /mcp(?!herson)|modelcontextprotocol|model[\s_-]*context[\s_-]*protocol/i.test(String(readme ?? "")),
   };
 }
 
@@ -115,14 +118,14 @@ export async function readSigns(target, fetchFn) {
       const doc = await getJson(fetchFn, npmUrl(target.name));
       const latest = doc?.["dist-tags"]?.latest;
       const meta = latest ? doc.versions?.[latest] : null;
-      const readme = [doc?.readme, meta?.readme].find((r) => typeof r === "string" && r.trim() && !/^ERROR: No README data found!?$/i.test(r.trim())) ?? null;
+      const readme = [doc?.readme, meta?.readme].find(isRealText) ?? null;
       if (!meta || readme == null) return unread;
       return { read: true, ...mcpSignals({ dependencies: npmDependencyNames(meta), bins: npmBinNames(meta), readme }) };
     }
     if (target.ecosystem === "pypi") {
       const doc = await getJson(fetchFn, pypiUrl(target.name));
       const info = doc?.info;
-      const readme = typeof info?.description === "string" ? info.description : null;
+      const readme = isRealText(info?.description) ? info.description : isRealText(info?.summary) ? "" : null;
       if (!info || readme == null) return unread;
       // PyPI does not list console scripts: they come from the repository's pyproject.toml, so a package whose
       // repository cannot be found on GitHub stays unread.
@@ -133,7 +136,7 @@ export async function readSigns(target, fetchFn) {
       const py = await getText(fetchFn, rawUrl(repo, "pyproject.toml"), "text/plain");
       if (py == null) return unread;
       const dependencies = [...pythonDependencyNames({ requiresDist: info.requires_dist ?? [] }), ...pythonDependencyNames({ pyproject: py })];
-      return { read: true, ...mcpSignals({ dependencies, bins: pythonScriptNames(py), readme: `${info.summary ?? ""}\n${readme}` }) };
+      return { read: true, ...mcpSignals({ dependencies, bins: pythonScriptNames(py), readme: `${isRealText(info.summary) ? info.summary : ""}\n${readme}` }) };
     }
     if (target.ecosystem === "github" && /^[\w.-]+\/[\w.-]+$/.test(target.name)) {
       const [pkgT, pyT, readme] = await Promise.all([
@@ -141,7 +144,7 @@ export async function readSigns(target, fetchFn) {
         getText(fetchFn, rawUrl(target.name, "pyproject.toml"), "text/plain"),
         getText(fetchFn, rawUrl(target.name, "README.md"), "text/plain"),
       ]);
-      if ((pkgT == null && pyT == null) || readme == null) return unread;
+      if ((pkgT == null && pyT == null) || !isRealText(readme)) return unread;
       let dependencies = [];
       let bins = [];
       if (pkgT != null) { const pkg = JSON.parse(pkgT); dependencies = npmDependencyNames(pkg); bins = npmBinNames(pkg); }
