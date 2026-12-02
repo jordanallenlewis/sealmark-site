@@ -78,7 +78,7 @@ export function pythonScriptNames(pyproject = "") {
 /** README or description text that counts as read: not empty, not whitespace, not a registry placeholder. */
 export const isRealText = (t) => typeof t === "string" && t.trim() !== "" && !/^(?:UNKNOWN|ERROR: No README data found!?)$/i.test(t.trim());
 
-/** The three signs. readme is the README text (any MCP wording counts, any word that contains "mcp" (FastMCP2, MCPServers, mcp_client, a set of MCPs, \"mcpServers\") plus modelcontextprotocol, except the surname family "mcpherson"; the widest reading, so the fewest moves, and a stray match only keeps a server under its current reason). */
+/** The three signs. readme is the README text (any MCP wording counts, any word that contains "mcp" (FastMCP2, MCPServers, mcp_client, a set of MCPs, \"mcpServers\") plus modelcontextprotocol, except the surname "mcpherson" (other words that merely contain "mcp", such as McPhee, also match); the widest reading, so the fewest moves, and a stray match only keeps a server under its current reason). */
 export function mcpSignals({ dependencies = [], bins = [], readme = "" } = {}) {
   return {
     sdk: dependencies.some((d) => SDK_NAMES.has(String(d).toLowerCase())),
@@ -125,8 +125,8 @@ export async function readSigns(target, fetchFn) {
     if (target.ecosystem === "pypi") {
       const doc = await getJson(fetchFn, pypiUrl(target.name));
       const info = doc?.info;
-      const readme = isRealText(info?.description) ? info.description : isRealText(info?.summary) ? "" : null;
-      if (!info || readme == null) return unread;
+      if (!info || !isRealText(info.description)) return unread; // the README is a file to read: a real summary never stands in for a missing description
+      const readme = info.description;
       // PyPI does not list console scripts: they come from the repository's pyproject.toml, so a package whose
       // repository cannot be found on GitHub stays unread.
       const urls = Object.values(info.project_urls ?? {}).concat(info.home_page ?? "").join(" ");

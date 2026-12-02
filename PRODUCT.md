@@ -52,7 +52,7 @@ Against neighbours (from `/compare/`): the MCP project's Inspector explores a se
   - Methodology 1.0: Jordan said yes, now (2026-11-13, resent by Telegram 2026-11-14); the methodology 1.0 branch in the CLI repo was not merged as of 2026-11-14.
   - D25: which mutating-SQL cases are core (grades show `critical part: <id>` until decided).
   - Owner GitHub issues: drafts first, then a hand-approved batch; going automatic (`OWNER_ISSUES_LIVE`) waits on Jordan's "go live".
-  - Held security findings: Jordan decided the repo owner is emailed privately (2026-11-14). the private owner notices branch was not merged as of 2026-11-14; the first batch goes to Jordan as drafts.
+  - Held security findings: Jordan decided the repo owner is emailed privately (2026-11-14). The private owner notices branch was not merged as of 2026-11-14; the first batch goes to Jordan as drafts.
   - Paid plans, decided for now (Jordan, 2026-11-14): free and open source only, with no paid mention on the site. The placeholder tiers in `business.md` stay internal.
   - A hosted badge service, DuckDB, MySQL and Marketplace listing of the Action are "planned" on the roadmap, not built.
 

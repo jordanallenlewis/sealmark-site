@@ -198,9 +198,9 @@ test("README signs cover the common MCP wordings (config keys, plurals, suffixes
   assert.equal(mcpSignals({ readme: "Convert markdown to a WeChat article." }).readme, false);
 });
 
-test("an empty, blank or placeholder PyPI description (and summary) is unread", async () => {
+test("an empty, blank or placeholder PyPI description is unread, whatever the summary says", async () => {
   const pyproject = "[project]\nname = 'x'\n";
-  for (const [description, summary] of [["", ""], ["  \n", "  "], ["UNKNOWN", "UNKNOWN"]]) {
+  for (const [description, summary] of [["", ""], ["  \n", "  "], ["UNKNOWN", "UNKNOWN"], ["", "Weather data for your assistant"], ["  \n", "Weather data for your assistant"], ["UNKNOWN", "Weather data for your assistant"]]) {
     const files = {
       "https://pypi.org/pypi/pkg-y/json": { info: { description, summary, requires_dist: [], project_urls: { Source: "https://github.com/a/pkg-y" } } },
       "https://raw.githubusercontent.com/a/pkg-y/HEAD/pyproject.toml": pyproject,
