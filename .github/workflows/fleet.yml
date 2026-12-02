@@ -162,12 +162,12 @@ jobs:
           node fleet/triage.mjs
           node fleet/trends.mjs
           { cat fleet/triage-summary.md; echo; cat fleet/trends-summary.md; } >> "$GITHUB_STEP_SUMMARY"
-      - name: file Sealmark issues (needs SEALMARK_ISSUES_TOKEN; otherwise Maya files them from triage.json)
+      - name: file Sealmark issues (needs SEALMARK_ISSUES_TOKEN; otherwise they are filed from triage.json)
         if: env.DRY_RUN != '1'
         env:
           GH_TOKEN: ${{ secrets.SEALMARK_ISSUES_TOKEN }}
         run: |
-          if [ -z "$GH_TOKEN" ]; then echo "SEALMARK_ISSUES_TOKEN not set: triage.json is committed, issues are filed by hq-builder."; exit 0; fi
+          if [ -z "$GH_TOKEN" ]; then echo "SEALMARK_ISSUES_TOKEN not set: triage.json is committed, issues are filed from triage.json."; exit 0; fi
           node fleet/file-issues.mjs
       # Posted by the bot account (OWNER_ISSUES_TOKEN), never a personal one. Live when the OWNER_ISSUES_LIVE variable
       # is "1", or for one run started by hand with file_owner_issues ticked (how the first batches are approved: that
