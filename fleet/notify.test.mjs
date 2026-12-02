@@ -4,7 +4,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { badgeEligible, changeEmail, confirmEmail, failingChecks, gradeChange, gradeRow, issueDraft, letterOf, ISSUE_MARKER } from "../web/worker/notify-core.mjs";
 import {
-  DEFAULT_MAX_ISSUES, FILES, fixFor, FRESH_DAYS, MAX_REPO_FAILURES, PACE_MS, TRACKING_TITLE, classifyGhError, dirFromUrl, draftFor, gate, isNewer, isOptOut, main, maxIssues,
+  DEFAULT_MAX_ISSUES, FILES, claimIssuesOff, claimOffFor, fixFor, FRESH_DAYS, MAX_REPO_FAILURES, PACE_MS, TRACKING_TITLE, classifyGhError, dirFromUrl, draftFor, gate, isNewer, isOptOut, main, maxIssues,
   parseDrafts, parseRepo, plan, postIssues, privateEntry, recordFailure, renderDrafts, renderPrivate, replyKind, repoFromLaunch, repoFromNpm, repoFromPypi, staleReason,
   trackingBody, weekStart, weeklySummary,
 } from "./notify-owners.mjs";
@@ -192,6 +192,82 @@ test("plan: one issue per repo, the repo-level skips, opt-out forever, cap per r
   assert.match(md, /Not filed: test/);
   assert.match(md, /## o1\/one\n\n\*\*Title:\*\* Automated Sealmark test of/);
   assert.match(md, /Skipped 9: /);
+});
+
+// A claim entry as fleet/server-facts.mjs stores it (fleet/claim.mjs checkClaim).
+const claimed = (repo, repoId, issues, extra = {}) => ({ checkedAt: TODAY, claim: { repo, repoId, checkedAt: TODAY, issues }, claimPin: repoId, ...extra });
+
+test("claimIssuesOff: only live claims that say off, by exact name and repository id", () => {
+  const off = claimIssuesOff({
+    a: claimed("O1/Off", 11, "off"),
+    b: claimed("o2/on", 12, "on"),
+    c: { checkedAt: TODAY, claim: { ended: "repository-changed", repoId: 13, checkedAt: TODAY }, claimPin: 13 },
+    d: { checkedAt: TODAY, claimable: true },
+    e: claimed("o5/no-id", "x", "off"),
+    f: null,
+    g: { claim: "off" },
+  });
+  assert.deepEqual([...off.repos.keys()].sort(), ["o1/off", "o5/no-id"]);
+  assert.deepEqual([...off.ids], [11], "a non-integer id is never matched");
+  assert.deepEqual([...off.repos.get("o5/no-id")], [null]);
+  assert.deepEqual(claimIssuesOff(undefined), { repos: new Map(), ids: new Set() });
+});
+
+test("claimOffFor: by id when both sides have one, by name only when one side has none", () => {
+  const off = claimIssuesOff({ a: claimed("o1/r", 11, "off"), b: claimed("o2/no-id", "x", "off") });
+  assert.equal(claimOffFor(off, "o1/r", { full_name: "o1/r", id: 11 }), true);
+  assert.equal(claimOffFor(off, "o1/old", { full_name: "o1/renamed", id: 11 }), true, "renamed: the id follows it");
+  assert.equal(claimOffFor(off, "o1/r", { full_name: "o1/r", id: 99 }), false, "the name now belongs to another repository");
+  assert.equal(claimOffFor(off, "O1/R", { full_name: "O1/R" }), true, "no id from GitHub: the name decides, any case");
+  assert.equal(claimOffFor(off, "o2/no-id", { full_name: "o2/no-id", id: 5 }), true, "no id on the claim: the name decides");
+  assert.equal(claimOffFor(off, "o1/sibling", { full_name: "o1/sibling", id: 12 }), false, "never the owner's other repositories");
+  assert.equal(claimOffFor(off, "o3/x", undefined), false);
+});
+
+test("plan: a claim file with issues off skips that exact repository only, never its owner's others", () => {
+  const servers = [at("a", "o1/claimed"), at("a2", "o1/claimed"), at("b", "o1/sibling"), at("c", "o2/turned-on")];
+  const w = world(servers);
+  Object.assign(w.meta, { "o1/claimed": { full_name: "o1/claimed", id: 101, has_issues: true }, "o1/sibling": { full_name: "o1/sibling", id: 103, has_issues: true } });
+  const out = plan({ ...w, siteFacts: { a: claimed("o1/claimed", 101, "off"), c: claimed("o2/turned-on", 102, "on") } });
+  assert.deepEqual(out.send.map((e) => e.repo).sort(), ["o1/sibling", "o2/turned-on"]);
+  const why = Object.fromEntries(out.skipped.map((x) => [x.id, x.code]));
+  assert.deepEqual(why, { a: "claim-issues-off", a2: "claim-issues-off" }, "every server of the repository, also ones the file does not name");
+  assert.match(renderDrafts({ drafts: [], skipped: out.skipped, reason: "test", today: TODAY }), /Skipped 2: 2 issues off in the maintainer's claim file\./);
+});
+
+test("plan: issues off follows the repository id when the stored name is an old one", () => {
+  const servers = [at("a", "o1/old-name")];
+  const w = world(servers);
+  w.meta["o1/old-name"] = { full_name: "o1/new-name", id: 201, has_issues: true };
+  const out = plan({ ...w, siteFacts: { a: claimed("o1/new-name", 201, "off") } });
+  assert.deepEqual(out.send, []);
+  assert.equal(out.skipped[0].code, "claim-issues-off");
+  // GitHub gives no id: the stored name decides (o1/old-name is not the claimed name, the full name is)
+  w.meta["o1/old-name"] = { full_name: "o1/new-name", has_issues: true };
+  assert.deepEqual(plan({ ...w, siteFacts: { a: claimed("o1/new-name", 201, "off") } }).send, []);
+  // another repository with another id is not touched by that claim
+  w.meta["o1/old-name"] = { full_name: "o1/old-name", id: 202, has_issues: true };
+  assert.deepEqual(plan({ ...w, siteFacts: { a: claimed("o1/new-name", 201, "off") } }).send.map((e) => e.repo), ["o1/old-name"]);
+});
+
+test("plan: issues on never lifts an opt-out made by reply; an ended claim turns nothing off", () => {
+  const servers = [at("a", "o1/replied"), at("b", "o2/ended")];
+  const w = world(servers);
+  const ended = { checkedAt: TODAY, claim: { ended: "repository-changed", repoId: 301, checkedAt: TODAY }, claimPin: 301 };
+  const out = plan({ ...w, optout: { repos: ["o1/replied"] }, siteFacts: { a: claimed("o1/replied", 300, "on"), b: ended } });
+  assert.deepEqual(out.send.map((e) => e.repo), ["o2/ended"]);
+  assert.equal(out.skipped.find((x) => x.id === "a").code, "opted-out");
+});
+
+test("plan: issues off changes nothing for a held repository (private reports are not public issues)", () => {
+  const finding = check("tool-poisoning", "fail", { critical: true });
+  const servers = [{ ...at("h", "o1/held"), checks: [finding] }];
+  const w = world(servers);
+  const withClaim = plan({ ...w, siteFacts: { h: claimed("o1/held", 401, "off") } });
+  const without = plan(w);
+  assert.equal(without.held.length, 1, "the fixture is held");
+  assert.deepEqual(withClaim.held, without.held);
+  assert.deepEqual(withClaim.skipped, without.skipped);
 });
 
 test("plan: candidates the network has not checked wait as unchecked, never sent", () => {
@@ -442,7 +518,7 @@ test("postIssues: a hand-approved batch posts only what the draft shows, byte fo
 // ---- main(), on fakes ----
 
 const json = (v, status = 200) => new Response(JSON.stringify(v), { status, headers: { "content-type": "application/json" } });
-function fakeWorld({ user = { login: "sealmark-bot" }, userStatus = 200, servers, ledger = { issues: [], emails: [] }, draft = null, comments = {}, issues = {}, pushed = {}, search = null } = {}) {
+function fakeWorld({ user = { login: "sealmark-bot" }, userStatus = 200, servers, ledger = { issues: [], emails: [] }, draft = null, comments = {}, issues = {}, pushed = {}, search = null, claims = null } = {}) {
   const files = new Map([
     [FILES.results, JSON.stringify({ servers })],
     [FILES.repos, JSON.stringify(Object.fromEntries(servers.map((x) => [x.id, { repo: x._repo, source: "npm", resolvedAt: TODAY }])))],
@@ -468,7 +544,10 @@ function fakeWorld({ user = { login: "sealmark-bot" }, userStatus = 200, servers
       return json({ total_count: Date.parse("2026-11-12T10:00:00Z") - since < 2 * 864e5 ? search.day : search.week });
     }
     const m = u.pathname.match(/^\/repos\/([^/]+\/[^/]+)(\/.*)?$/);
-    if (m && !m[2]) return json({ full_name: m[1], has_issues: true, ...(pushed[m[1]] ? { pushed_at: pushed[m[1]] } : {}) });
+    // with `claims` (repo -> claim file object), repositories carry an id so the claim check can pin them
+    if (m && !m[2]) return json({ full_name: m[1], has_issues: true, ...(claims ? { id: 1000 + servers.findIndex((x) => x._repo === m[1]) } : {}), ...(pushed[m[1]] ? { pushed_at: pushed[m[1]] } : {}) });
+    if (m && m[2] === "/contents/.github/sealmark-claim.json" && claims?.[m[1]] === "error") return json({ message: "boom" }, 500);
+    if (m && m[2] === "/contents/.github/sealmark-claim.json" && claims?.[m[1]]) { const raw = Buffer.from(JSON.stringify(claims[m[1]])); return json({ type: "file", size: raw.length, encoding: "base64", content: raw.toString("base64") }); }
     if (m && m[2] === "/contents/package.json") { const x = servers.find((s) => s._repo === m[1]); return new Response(JSON.stringify({ name: x.name, version: x.versionTested }), { status: 200 }); }
     if (m && /\/issues\/\d+\/comments$/.test(m[2])) return json(comments[m[1]] ?? []);
     if (m && /^\/issues\/\d+$/.test(m[2]) && issues[m[1]]) return json(issues[m[1]]);
@@ -491,6 +570,32 @@ test("main: a scheduled run with no OWNER_ISSUES_LIVE writes drafts only, even w
   assert.equal(gate({ OWNER_ISSUES_TOKEN: "t", OWNER_ISSUES_LIVE: "" }, []).live, false);
   assert.equal(gate({ OWNER_ISSUES_TOKEN: "t", OWNER_ISSUES_LIVE: "1" }, ["--dry"]).live, false);
   assert.equal(gate({ OWNER_ISSUES_TOKEN: "", OWNER_ISSUES_LIVE: "1" }, []).live, false);
+});
+
+test("main: a claim file read in this run with issues off keeps that repository out of the drafts", async () => {
+  const servers = [at("a", "o1/a"), at("b", "o2/b"), at("c", "o3/c")];
+  const w = fakeWorld({ servers, claims: { "o1/a": { sealmark: "claim/1", servers: ["a"], issues: "off" }, "o2/b": { sealmark: "claim/1", servers: ["b"], issues: "on" } } });
+  await main({ env: { OWNER_ISSUES_TOKEN: "tok", GITHUB_TOKEN: "gt" }, argv: [], io: w.io, fetchFn: w.fetchFn, gh: fakeGh(), sleep: async () => {}, now: clock, log: () => {} });
+  const facts = JSON.parse(w.files.get(FACTS_FILE)).servers;
+  assert.equal(facts.a.claim?.issues, "off", "the fixture's claim holds");
+  const md = w.files.get(FILES.draft);
+  assert.deepEqual([...parseDrafts(md).keys()], ["o2/b", "o3/c"]);
+  assert.match(md, /- `a` \(o1\/a\): the repository's claim file turns Sealmark issues off/);
+  assert.equal(JSON.parse(w.files.get(FILES.optout)).repos.length, 0, "never written to owner-optout.json");
+});
+
+test("main: a failed claim read keeps issues off; an invalid file or a dropped id lifts it at the next read", async () => {
+  const servers = [at("a", "o1/a"), at("b", "o2/b")];
+  const run = async (claims) => {
+    const w = fakeWorld({ servers, claims });
+    // yesterday's facts: o1/a's claim said off (an older day, so today's lookup reads the file again)
+    w.files.set(FACTS_FILE, JSON.stringify({ servers: { a: { ...claimed("o1/a", 1000, "off"), checkedAt: "2026-11-11", claim: { repo: "o1/a", repoId: 1000, checkedAt: "2026-11-11", issues: "off" } } } }));
+    await main({ env: { OWNER_ISSUES_TOKEN: "tok", GITHUB_TOKEN: "gt" }, argv: [], io: w.io, fetchFn: w.fetchFn, gh: fakeGh(), sleep: async () => {}, now: clock, log: () => {} });
+    return [...parseDrafts(w.files.get(FILES.draft)).keys()];
+  };
+  assert.deepEqual(await run({ "o1/a": "error" }), ["o2/b"], "a read that fails keeps yesterday's setting");
+  assert.deepEqual(await run({ "o1/a": { sealmark: "claim/1", servers: ["a"], issues: "off", note: "x" } }), ["o1/a", "o2/b"], "an invalid file ends the claim and the setting");
+  assert.deepEqual(await run({ "o1/a": { sealmark: "claim/1", servers: ["other"], issues: "off" } }), ["o1/a", "o2/b"], "a file that no longer names the server");
 });
 
 test("main: refuses a token that belongs to a SELF account", async () => {

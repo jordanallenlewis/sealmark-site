@@ -84,7 +84,8 @@ export function maintainerClaim(e, server, { held, today }) {
   if (held || !e || typeof e !== "object" || !fresh(e.checkedAt, today)) return null;
   const c = e.claim;
   if (c && typeof c === "object" && !c.ended && REPO.test(String(c.repo ?? "")) && fresh(c.checkedAt, today)) {
-    return { state: "claimed", repo: c.repo, url: `https://github.com/${c.repo}`, checked: dayWords(c.checkedAt) };
+    // issuesOff: the file turns Sealmark's public issue off for this repository (fleet/notify-owners.mjs claimIssuesOff)
+    return { state: "claimed", repo: c.repo, url: `https://github.com/${c.repo}`, checked: dayWords(c.checkedAt), issuesOff: c.issues === "off" };
   }
   const name = String(e.repo?.name ?? "");
   if (e.claimable !== true || !REPO.test(name) || !ID.test(String(server.id ?? ""))) return null;

@@ -17,6 +17,9 @@ export function Maintainer({ id, held }: { id: string; held: boolean }) {
           <a href={m.url} rel="noopener noreferrer" data-third-party="">{m.repo}</a>, the repository linked to this server, says in its
           claim file that it maintains this server. Last checked {m.checked}.
         </p>
+        {m.issuesOff && (
+          <p data-maintainer-issues="off">The claim file asks Sealmark not to open a GitHub issue on this repository.</p>
+        )}
         <p>A claim changes no grade. <Link href="/docs/guides/claim/">How claims work</Link>.</p>
       </section>
     );

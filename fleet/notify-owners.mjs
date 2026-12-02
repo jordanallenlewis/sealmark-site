@@ -25,7 +25,8 @@
 //     fleet/owner-private-queue.json and fleet/owner-private-draft.md, never sent by this script; the public files and
 //     the log give only their count;
 //   - skipped for good or for now (listed under "Skipped" with the reason): no GitHub repository, opted out, our own,
-//     3 failed posts, missing, archived, fork, issues off; a stale grade or a failed latest re-test; no tools declared;
+//     3 failed posts, missing, archived, fork, issues off, issues off in the maintainer's claim file (that exact
+//     repository only, claimIssuesOff()); a stale grade or a failed latest re-test; no tools declared;
 //     no tool reached with a valid call (hygiene-only coverage) unless the grade is an A; a launch line that cannot be
 //     reproduced as written ({dsn} placeholders, quotes); a grade below A that only weak signals explain; a newer
 //     release than the one tested (waits for its re-test); a package that lives in a subfolder of a larger repository,
@@ -239,6 +240,42 @@ export function factsGate(server, facts) {
 
 // ---- the plan ----
 
+// Repositories whose maintainers turned Sealmark's public issue off in their claim file (fleet/claim.mjs,
+// `"issues": "off"`, sealmark-site#69). siteFacts: fleet/server-facts.json `servers`, where a failed read keeps the last
+// claim, so the setting holds until the file says "on" or the claim ends. It covers only the public issue on that exact
+// repository (by name, or by GitHub id after a rename): never the owner's other repositories, and never private
+// security reports or email (fleet/private-reports.mjs, fleet/email-notices.mjs), which is why it is not kept in
+// owner-optout.json. Writing "on" never lifts an opt-out made by reply. An ended claim (repository-changed) turns
+// nothing off: that name belongs to another repository now.
+export function claimIssuesOff(siteFacts) {
+  const repos = new Map(); // lowercased name -> the claim's repository ids (null when a claim has none)
+  const ids = new Set();
+  for (const e of Object.values(siteFacts ?? {})) {
+    const c = e && typeof e === "object" ? e.claim : null;
+    if (!c || typeof c !== "object" || c.ended || c.issues !== "off" || typeof c.repo !== "string" || !c.repo) continue;
+    const id = Number.isInteger(c.repoId) ? c.repoId : null;
+    const k = c.repo.toLowerCase();
+    if (!repos.has(k)) repos.set(k, new Set());
+    repos.get(k).add(id);
+    if (id !== null) ids.add(id);
+  }
+  return { repos, ids };
+}
+
+// Whether the repository GitHub answered for (meta: its object; key: the name the fleet stored) is one a claim turned
+// off. By id when both sides have one, so a name reused by another repository after a rename is not caught; by name
+// only when one side has no id.
+export function claimOffFor(off, key, m) {
+  const id = Number.isInteger(m?.id) ? m.id : null;
+  if (id !== null && off.ids.has(id)) return true;
+  for (const name of [key, m?.full_name]) {
+    const want = typeof name === "string" ? off.repos.get(name.toLowerCase()) : undefined;
+    if (want && [...want].some((x) => x === null || id === null)) return true;
+  }
+  return false;
+}
+const CLAIM_OFF = { code: "claim-issues-off", reason: "the repository's claim file turns Sealmark issues off (.github/sealmark-claim.json)" };
+
 // Which graded servers get an issue this run, which repositories are held for a private report, and why the others
 // get neither. Pure: callers pass what the network said.
 //   cache: id -> {repo}; ledger: {issues, failures}; optout: {repos}; meta: repo -> GitHub repo object, {missing} or
@@ -252,6 +289,7 @@ export function plan({ servers, cache, ledger, optout, meta = {}, facts = {}, ma
   for (const c of Object.values(cache)) if (c.movedFrom && notified.has(c.movedFrom.toLowerCase()) && c.repo) notified.add(c.repo.toLowerCase());
   const opted = new Set((optout.repos ?? []).map((r) => r.toLowerCase()));
   const optedOwners = new Set([...opted].map((r) => r.split("/")[0])); // an opt-out speaks for every repository of that owner
+  const claimOff = claimIssuesOff(siteFacts); // a claim speaks only for its own repository
   const failures = new Map((ledger.failures ?? []).map((f) => [f.repo.toLowerCase(), f]));
   const sorted = [...servers].sort((a, b) => String(a.testedAt).localeCompare(String(b.testedAt)) || a.id.localeCompare(b.id));
   const skipped = [];
@@ -310,6 +348,7 @@ export function plan({ servers, cache, ledger, optout, meta = {}, facts = {}, ma
       : m.error ? { code: "check-failed", reason: `repository check failed (${m.error}); waits` }
       : m.archived ? { code: "archived", reason: "archived" }
       : m.fork ? { code: "fork", reason: "fork" }
+      : claimOffFor(claimOff, repo, m) ? CLAIM_OFF // after the lookup: a repository is never sent without one
       : m.has_issues === false ? { code: "issues-off", reason: "issues disabled" }
       : (m.pushed_at && activity(m.pushed_at, today, limits.activeDays).ok === false) ? activity(m.pushed_at, today, limits.activeDays)
       : null;
@@ -365,6 +404,7 @@ const SKIP_LABEL = {
   "hygiene-only": "no tool reached (hygiene-only)", launch: "launch line not reproducible as written", "weak-signals": "weak signals only",
   "check-failed": "network check failed", "newer-version": "newer version than tested", monorepo: "package in a subfolder of a larger repository",
   "not-source": "root package is not the one tested", "owner-limit": "owner already told within 7 days",
+  "claim-issues-off": "issues off in the maintainer's claim file",
 };
 
 export function skipCounts(skipped) {

@@ -2,8 +2,9 @@
 // release and its date, and the repository's last push, open issue count and archived flag. Read from npm, PyPI and the
 // GitHub API; written to fleet/server-facts.json, which the site reads at build time (web/lib/server-facts.mjs).
 //
-// Facts only, never a score: nothing here feeds a grade, a badge or an owner notice. The same lookup reads a maintainer's
-// claim file (fleet/claim.mjs): `claim` is the claim that holds, `claimable` says the repository may hold one. fleet/notify-owners.mjs runs it
+// Facts only, never a score: nothing here feeds a grade or a badge. The same lookup reads a maintainer's
+// claim file (fleet/claim.mjs): `claim` is the claim that holds, `claimable` says the repository may hold one. A claim
+// can only reduce contact: `"issues": "off"` keeps the public owner issue off that repository (notify-owners claimIssuesOff). fleet/notify-owners.mjs runs it
 // after resolving repositories (fleet/owner-repos.json), with the workflow's own read-only token. A failed lookup keeps
 // the server's last entry, dated, so the page says when it was true; the page hides an entry older than STALE_DAYS.
 // Every string is someone else's data: control and format characters are removed and over-long values dropped.

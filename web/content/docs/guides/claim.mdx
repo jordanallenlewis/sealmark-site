@@ -20,7 +20,7 @@ Commit this file as `.github/sealmark-claim.json` on the repository's default br
 
 - `sealmark` must be exactly `claim/1`.
 - `servers` lists 1 to 20 ids, so one repository can claim several servers. In a monorepo, list only the servers that live there.
-- Two optional keys: `retest`, a date (`YYYY-MM-DD`) to ask for a re-test (see below), and `issues` (`"on"` or `"off"`), kept for a setting that is not built yet (planned) and has no effect today. Any other key makes the file invalid, and so does a wrong value (such as `"OFF"` or `"tomorrow"`).
+- Two optional keys: `retest`, a date (`YYYY-MM-DD`) to ask for a re-test (see below), and `issues` (`"on"` or `"off"`, see [Turn Sealmark's issue off](#turn-sealmarks-issue-off)). Any other key makes the file invalid, and so does a wrong value (such as `"OFF"` or `"tomorrow"`).
 - The file must be valid JSON of at most 2,048 bytes, with no byte order mark.
 
 The results page of a server that can be claimed shows this file with its id already filled in, ready to copy.
@@ -63,10 +63,29 @@ Sealmark re-tests every graded server on its own every few days, and on the next
 
 You can leave an old date in the file: once the server has been tested after it, it asks for nothing.
 
+## Turn Sealmark's issue off
+
+Sealmark may open one GitHub issue on a server's repository to say what its test found. To stop that for your repository, add `"issues": "off"`:
+
+```json
+{
+  "sealmark": "claim/1",
+  "servers": ["<id>"],
+  "issues": "off"
+}
+```
+
+- It covers only this repository: by its GitHub id, so it follows a rename or transfer, or by name when there is no id to compare. Other repositories of the same owner or organisation are not affected.
+- It does not stop a private security report, which follows the [disclosure policy](/disclosure/).
+- It takes effect at the next daily read of the file, so an issue already due that day can still go out.
+- It lasts as long as the claim does. A day the file cannot be read keeps the last setting. Writing `"on"` lifts it at the next read, and so does anything that ends the claim: deleting the file, a file that is no longer valid, a file that no longer names the server, or a package that no longer names this repository. In a repository with several servers, list every one of them in `servers`.
+- It does not close or edit an issue Sealmark already opened. Close that one yourself.
+- Replying "opt out" on a Sealmark issue stops all Sealmark issues to that owner for good, and `"on"` in a claim file does not undo it.
+
 ## What a claim does not do
 
 - It changes no grade, badge or ranking, and it is not an endorsement by Sealmark. The page says only that the repository says it maintains the server.
-- It sends nothing to anyone, and nothing is posted to your repository.
-- The file holds no names, emails or other personal details, and the page shows nothing from it except the matched id.
+- It sends nothing to anyone, and nothing is posted to your repository. The only setting that changes what Sealmark sends is `"issues": "off"`, and it can only reduce it.
+- The file holds no names, emails or other personal details, and the page shows nothing from it except the matched id and the `issues` setting.
 
 To hear when a grade changes, use the email alert form on the server's results page. To dispute a result or ask for a server to be removed, reply on the GitHub issue Sealmark opened (if there is one) or email [disclosure@sealmark.dev](mailto:disclosure@sealmark.dev).
