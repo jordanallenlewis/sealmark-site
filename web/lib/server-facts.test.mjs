@@ -100,7 +100,13 @@ test("maintainer: the site and the fleet name the same claim file", () => {
 });
 
 test("maintainer: a claim that holds", () => {
-  assert.deepEqual(mc(claimed()), { state: "claimed", repo: "o/r", url: "https://github.com/o/r", checked: "16 Nov 2026" });
+  assert.deepEqual(mc(claimed()), { state: "claimed", repo: "o/r", url: "https://github.com/o/r", checked: "16 Nov 2026", issuesOff: false });
+});
+
+test("maintainer: the claim's issues setting, only the exact value \"off\" reads as off", () => {
+  const withIssues = (issues) => mc(claimed({ claim: { repo: "o/r", repoId: 7, checkedAt: "2026-11-16", issues } }));
+  assert.equal(withIssues("off").issuesOff, true);
+  for (const v of ["on", undefined, "OFF", true, null]) assert.equal(withIssues(v).issuesOff, false, String(v));
 });
 
 test("maintainer: a repository that may claim gets the file to commit, with this server's id", () => {
