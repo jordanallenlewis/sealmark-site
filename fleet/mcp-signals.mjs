@@ -1,7 +1,7 @@
 // Public signs that a package is an MCP server, for the "not-mcp-server" reason in fleet/not-graded.mjs.
 // Read only from public files (the package manifest, the bin names, the README). Nothing is run and nothing is graded.
 //
-// The rule (Owen, 2026-12-02, site#127): a never-graded server is typed not-mcp-server only when ALL files were read and
+// The rule (site#127): a never-graded server is typed not-mcp-server only when ALL files were read and
 // NONE of three signs shows: an MCP SDK dependency, a bin named like mcp, any MCP text in the README. One sign keeps it
 // under its current reason. A sign is never weakened: a client that depends on the SDK (google-gemini-gemini-cli) stays
 // counted under its current reason, a known client-side miss. An entry with any file unread is never reclassified.
@@ -37,14 +37,31 @@ export function npmBinNames(pkg) {
   return bin && typeof bin === "object" ? Object.keys(bin) : [];
 }
 
+/** The strings of a TOML array whose "[" ends just before `from`: stops at the "]" outside a string, so "mcp[cli]" stays whole. */
+function tomlArrayStrings(text, from) {
+  const items = [];
+  for (let i = from; i < text.length; i++) {
+    const c = text[i];
+    if (c === "]") break;
+    if (c === "#") { while (i < text.length && text[i] !== "\n") i++; continue; }
+    if (c === '"' || c === "'") {
+      const end = text.indexOf(c, i + 1);
+      if (end < 0) break;
+      items.push(text.slice(i + 1, end));
+      i = end;
+    }
+  }
+  return items;
+}
+
 /** Dependency names from PyPI's requires_dist list and/or a pyproject.toml text (read as text, no TOML parser). */
 export function pythonDependencyNames({ requiresDist = [], pyproject = "" } = {}) {
   const out = new Set();
   for (const r of requiresDist) { const n = requirementName(r); if (n) out.add(n); }
   const text = String(pyproject ?? "");
   // every quoted string that starts like a requirement, inside any dependencies = [ ... ] list
-  for (const block of text.matchAll(/\bdependencies\s*=\s*\[([^\]]*)\]/g)) {
-    for (const q of block[1].matchAll(/["']([^"']+)["']/g)) { const n = requirementName(q[1]); if (n) out.add(n); }
+  for (const start of text.matchAll(/\bdependencies\s*=\s*\[/g)) {
+    for (const item of tomlArrayStrings(text, start.index + start[0].length)) { const n = requirementName(item); if (n) out.add(n); }
   }
   return [...out];
 }
@@ -58,12 +75,12 @@ export function pythonScriptNames(pyproject = "") {
   return out;
 }
 
-/** The three signs. readme is the README text (any MCP wording counts: the widest reading, so the fewest moves). */
+/** The three signs. readme is the README text (any MCP wording counts, FastMCP, MCPServer, mcp_server and modelcontextprotocol included: the widest reading, so the fewest moves). */
 export function mcpSignals({ dependencies = [], bins = [], readme = "" } = {}) {
   return {
     sdk: dependencies.some((d) => SDK_NAMES.has(String(d).toLowerCase())),
     mcpBin: bins.some((b) => /mcp/i.test(String(b))),
-    readme: /\bmcp\b|model context protocol/i.test(String(readme ?? "")),
+    readme: /\b(?:fast)?mcp(?:[_-]?server)?\b|modelcontextprotocol|model[\s_-]*context[\s_-]*protocol/i.test(String(readme ?? "")),
   };
 }
 
@@ -98,7 +115,7 @@ export async function readSigns(target, fetchFn) {
       const doc = await getJson(fetchFn, npmUrl(target.name));
       const latest = doc?.["dist-tags"]?.latest;
       const meta = latest ? doc.versions?.[latest] : null;
-      const readme = typeof doc?.readme === "string" ? doc.readme : typeof meta?.readme === "string" ? meta.readme : null;
+      const readme = [doc?.readme, meta?.readme].find((r) => typeof r === "string" && r.trim() && !/^ERROR: No README data found!?$/i.test(r.trim())) ?? null;
       if (!meta || readme == null) return unread;
       return { read: true, ...mcpSignals({ dependencies: npmDependencyNames(meta), bins: npmBinNames(meta), readme }) };
     }
@@ -138,7 +155,7 @@ export async function readSigns(target, fetchFn) {
 }
 
 const REGISTRY = "https://registry.modelcontextprotocol.io/v0/servers";
-export const REGISTRY_PAGES = 150; // at 100 servers a page; the walk stops at the last page
+export const REGISTRY_PAGES = 150; // at 100 servers a page; the walk stops at the last page or here, whichever comes first: the live listing can be longer, and an id past this cap stays unlisted (never read)
 const repoId = (r) => r.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 /**
