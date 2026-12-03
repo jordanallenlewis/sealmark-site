@@ -1,13 +1,13 @@
 ## Grade trends by Sealmark version
 
-Graded now: 293 servers; never graded: 162.
+Graded now: 301 servers; never graded: 158.
 
 | Sealmark | servers | graded | failed to start | A | B | C | D | F |
 |---|---|---|---|---|---|---|---|---|
-| pre-1.0 (unrecorded) | 239 | 214 | 740 | 106 | 33 | 0 | 26 | 49 |
+| pre-1.0 (unrecorded) | 240 | 214 | 784 | 106 | 33 | 0 | 26 | 49 |
 | 0.3.0 | 10 | 10 | 0 | 5 | 5 | 0 | 0 | 0 |
 | 1.0.0 | 212 | 303 | 0 | 175 | 93 | 2 | 21 | 12 |
-| 1.0.1 | 292 | 1590 | 0 | 938 | 441 | 17 | 128 | 66 |
+| 1.0.1 | 300 | 1625 | 0 | 963 | 447 | 17 | 130 | 68 |
 
 | from | to | improved | regressed | unchanged |
 |---|---|---|---|---|

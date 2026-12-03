@@ -1,0 +1,652 @@
+{
+  "servers": {
+    "54yyyu-zotero-mcp": {
+      "version": "0.17.5",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentdomain-mcp": {
+      "version": "1.0.1",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "agentutility-mcp-agentops": {
+      "version": "0.1.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-bestiary": {
+      "version": "0.1.3",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-browser-workflow": {
+      "version": "0.1.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-compose": {
+      "version": "0.13.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-compose"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-edge-finance": {
+      "version": "0.18.8",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-edge-finance"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-edge-market": {
+      "version": "0.15.6",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-edge-market"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-locale": {
+      "version": "0.8.7",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-locale"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-matchpoint": {
+      "version": "0.1.4",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-matchpoint"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-mediakit": {
+      "version": "0.11.9",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-mediakit"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-model-router": {
+      "version": "0.1.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-model-router"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-prooflayer": {
+      "version": "0.2.4",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-prooflayer"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-retail": {
+      "version": "0.2.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-retail"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-rollforge": {
+      "version": "0.1.5",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-rollforge"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-statline": {
+      "version": "0.1.3",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-statline"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-synthforge": {
+      "version": "0.8.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-synthforge"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-web-probe": {
+      "version": "0.32.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-web-probe"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "agentutility-mcp-wordmint": {
+      "version": "0.16.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@agentutility/mcp-wordmint"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "ankimcp-anki-mcp-server": {
+      "version": "0.28.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    },
+    "annsa": {
+      "version": "1.0.8",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "apify-apify-mcp-server": {
+      "version": "0.23.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "apprise-rmcp": {
+      "version": "0.1.3",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "arxhr007-aliens-eye": {
+      "version": "2.12.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "ato-mcp": {
+      "version": "2.3.1",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "atomicstrata-llm-wiki-compiler": {
+      "version": "1.5.0",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "bolthub-mcp-registry": {
+      "version": "0.1.6",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "borealhost-mcp": {
+      "version": "0.4.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "pypi",
+      "target": {
+        "ecosystem": "pypi",
+        "name": "borealhost-mcp"
+      },
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "bourdon": {
+      "version": "0.32.3",
+      "readAt": "2026-12-03",
+      "ecosystem": "pypi",
+      "target": {
+        "ecosystem": "pypi",
+        "name": "bourdon"
+      },
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "brightdata-brightdata-mcp": {
+      "version": "4.12.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "businys-mcp-server": {
+      "version": "1.0.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@businys/mcp-server"
+      },
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "buywhere-buywhere-mcp": {
+      "version": "0.4.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "target": {
+        "ecosystem": "github",
+        "name": "BuyWhere/buywhere-mcp"
+      },
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "chrisryugj-kordoc": {
+      "version": "4.25.40",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "chrisryugj-korean-law-mcp": {
+      "version": "4.15.40",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "chromedevtools-chrome-devtools-mcp": {
+      "version": "chrome-devtools-mcp-v1.15.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    },
+    "cjo4m06-mcp-shrimp-task-manager": {
+      "version": "1.0.21",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "clevertech-mcp-server": {
+      "version": "0.3.2",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "clize-clize": {
+      "version": "0.52.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "clize-domains": {
+      "version": "0.35.5",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@clize/domains"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "clize-inbox": {
+      "version": "0.35.5",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@clize/inbox"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "clize-sites": {
+      "version": "0.35.5",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@clize/sites"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "clize-storefront": {
+      "version": "0.35.5",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@clize/storefront"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "contextlayer-mcp": {
+      "version": "0.0.3",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@contextlayer/mcp"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "cortex-rmcp": {
+      "version": "3.9.1",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "counterparts": {
+      "version": "0.3.47",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    },
+    "ctxl": {
+      "version": "0.0.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "ctxl"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": false
+    },
+    "ctxl-mcp": {
+      "version": "0.0.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "ctxl-mcp"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "cuvo-health": {
+      "version": "1.0.0",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "czlonkowski-n8n-mcp": {
+      "version": "2.104.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "d4vinci-scrapling": {
+      "version": "0.5.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    },
+    "datarunner": {
+      "version": "0.3.1",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "datum-mcp-server": {
+      "version": "1.7.2",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "deedy5-ddgs": {
+      "version": "9.16.1",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "dinglebear-cortex": {
+      "version": "3.13.2",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@dinglebear/cortex"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    },
+    "dinglebear-soma": {
+      "version": "0.10.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    },
+    "dosco-deeporg": {
+      "version": "3.28.4",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "easylabs-mcp-server": {
+      "version": "0.5.0",
+      "readAt": "2026-12-03",
+      "ecosystem": null,
+      "read": false,
+      "sdk": null,
+      "mcpBin": null,
+      "readme": null
+    },
+    "evalstate-fast-agent": {
+      "version": "0.10.72",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
+    "evil0ctal-douyin-tiktok-download-api": {
+      "version": "5.1.13",
+      "readAt": "2026-12-03",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
+      "mcpBin": false,
+      "readme": true
+    },
+    "firmary-mcp": {
+      "version": "0.1.0",
+      "readAt": "2026-12-03",
+      "ecosystem": "npm",
+      "target": {
+        "ecosystem": "npm",
+        "name": "@firmary/mcp"
+      },
+      "read": true,
+      "sdk": false,
+      "mcpBin": true,
+      "readme": true
+    }
+  }
+}

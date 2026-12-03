@@ -1576,5 +1576,53 @@
     "name": "atilaahmettaner/tradingmcp",
     "ecosystem": "github",
     "launch": "uvx --from git+https://github.com/atilaahmettaner/tradingmcp tradingview-mcp"
+  },
+  {
+    "id": "app-store-reviews-mcp",
+    "name": "app-store-reviews-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y app-store-reviews-mcp@0.2.0"
+  },
+  {
+    "id": "ats-job-boards-mcp",
+    "name": "ats-job-boards-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y ats-job-boards-mcp@0.2.0"
+  },
+  {
+    "id": "google-ads-transparency-mcp",
+    "name": "google-ads-transparency-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y google-ads-transparency-mcp@0.2.0"
+  },
+  {
+    "id": "mcp-youtube-transcripts",
+    "name": "mcp-youtube-transcripts",
+    "ecosystem": "npm",
+    "launch": "npx -y mcp-youtube-transcripts@0.2.0"
+  },
+  {
+    "id": "piccreator",
+    "name": "piccreator",
+    "ecosystem": "npm",
+    "launch": "npx -y piccreator@0.2.7 mcp"
+  },
+  {
+    "id": "rightmark-local-custody-mcp",
+    "name": "@rightmark/local-custody-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @rightmark/local-custody-mcp@1.0.0"
+  },
+  {
+    "id": "shopify-storefront-mcp",
+    "name": "shopify-storefront-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y shopify-storefront-mcp@0.2.0"
+  },
+  {
+    "id": "ttpt-ai-ttpt",
+    "name": "@ttpt-ai/ttpt",
+    "ecosystem": "npm",
+    "launch": "npx -y @ttpt-ai/ttpt@0.1.2 mcp"
   }
 ]

@@ -1,50 +1,310 @@
 {
-  "count": 162,
+  "count": 158,
   "byReason": {
-    "exited-no-error": 79,
-    "missing-runtime": 9,
-    "initialize-timeout": 15,
-    "bad-launch": 12,
-    "dependency-resolution": 29,
-    "needs-credentials": 12,
+    "exited-no-error": 66,
+    "needs-credentials": 15,
+    "missing-runtime": 11,
+    "initialize-timeout": 16,
+    "bad-launch": 13,
+    "dependency-resolution": 30,
     "needs-service": 3,
-    "unknown": 3
+    "unknown": 3,
+    "not-mcp-server": 1
   },
   "servers": [
     {
-      "id": "app-store-reviews-mcp",
-      "version": "0.1.0",
-      "lastTried": "2026-12-02",
-      "attempts": 1,
+      "id": "54yyyu-zotero-mcp",
+      "version": "0.17.5",
+      "lastTried": "2026-12-03",
+      "attempts": 8,
       "reason": "exited-no-error"
     },
     {
-      "id": "ats-job-boards-mcp",
-      "version": "0.1.0",
-      "lastTried": "2026-12-02",
-      "attempts": 1,
+      "id": "agentutility-mcp-agentops",
+      "version": "0.1.1",
+      "lastTried": "2026-12-03",
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "agentutility-mcp-bestiary",
+      "version": "0.1.3",
+      "lastTried": "2026-12-03",
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "agentutility-mcp-browser-workflow",
+      "version": "0.1.1",
+      "lastTried": "2026-12-03",
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "annsa",
+      "version": "1.0.8",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "needs-credentials"
+    },
+    {
+      "id": "apify-apify-mcp-server",
+      "version": "0.23.1",
+      "lastTried": "2026-12-03",
+      "attempts": 11,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "bolthub-mcp-registry",
+      "version": "0.1.6",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
       "reason": "exited-no-error"
     },
     {
       "id": "brightdata-brightdata-mcp",
-      "version": "4.11.0",
-      "lastTried": "2026-12-02",
-      "attempts": 5,
+      "version": "4.12.0",
+      "lastTried": "2026-12-03",
+      "attempts": 6,
       "reason": "exited-no-error"
     },
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.39",
-      "lastTried": "2026-12-02",
-      "attempts": 41,
+      "version": "4.25.40",
+      "lastTried": "2026-12-03",
+      "attempts": 42,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.39",
-      "lastTried": "2026-12-02",
-      "attempts": 9,
+      "version": "4.15.40",
+      "lastTried": "2026-12-03",
+      "attempts": 10,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "chromedevtools-chrome-devtools-mcp",
+      "version": "chrome-devtools-mcp-v1.15.0",
+      "lastTried": "2026-12-03",
+      "attempts": 4,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "clize-clize",
+      "version": "0.52.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "counterparts",
+      "version": "0.3.47",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "datarunner",
+      "version": "0.3.1",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "dinglebear-soma",
+      "version": "0.10.0",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "evil0ctal-douyin-tiktok-download-api",
+      "version": "5.1.13",
+      "lastTried": "2026-12-03",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "gary23w-f-ck-data-brokers",
+      "version": null,
+      "lastTried": "2026-12-03",
+      "attempts": 1,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "getsentry-mobilebuildmcp",
+      "version": "2.7.1",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "hashgrid",
+      "version": "1.3.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "hermitsh-texts-mcp",
+      "version": "0.5.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "llmsresearch-paperbanana",
+      "version": "0.3.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "manavarya09-design-extract",
+      "version": "13.3.2",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "marker-inc-korea-autorag",
+      "version": "2.16.2",
+      "lastTried": "2026-12-03",
+      "attempts": 15,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "mocopo",
+      "version": "0.8.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "modelcontextprotocol-python-sdk",
+      "version": "2.3.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "octapi-mcp",
+      "version": "0.1.1",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "oobe-protocol-labs-sap-mcp-server",
+      "version": "0.7.1",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "replylayer-mcp",
+      "version": "0.15.1",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "needs-credentials"
+    },
+    {
+      "id": "samanhappy-mcphub",
+      "version": "1.3.5",
+      "lastTried": "2026-12-03",
+      "attempts": 11,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.7.14",
+      "lastTried": "2026-12-03",
+      "attempts": 29,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "sanctuary-framework-mcp-server",
+      "version": "1.8.4",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "sciground-mcp",
+      "version": "0.1.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "smartmemory-stratum",
+      "version": "0.7.3",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "speedyapply-jobspy",
+      "version": "1.5.0",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "takara-ai-miru-code",
+      "version": "1.10.1",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "toolprint-hypertool-mcp",
+      "version": "0.0.42",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "unpaper-cli",
+      "version": "0.3.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "vargai-mcp",
+      "version": "0.9.0",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "needs-credentials"
+    },
+    {
+      "id": "veyora",
+      "version": "0.2.2",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.27.1",
+      "lastTried": "2026-12-03",
+      "attempts": 13,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "zhizhuodemao-js-reverse-mcp",
+      "version": "4.0.5",
+      "lastTried": "2026-12-03",
+      "attempts": 2,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.6.7",
+      "lastTried": "2026-12-03",
+      "attempts": 6,
+      "reason": "bad-launch"
     },
     {
       "id": "dosco-deeporg",
@@ -65,13 +325,6 @@
       "version": "0.4.0",
       "lastTried": "2026-12-02",
       "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "google-ads-transparency-mcp",
-      "version": "0.1.0",
-      "lastTried": "2026-12-02",
-      "attempts": 1,
       "reason": "exited-no-error"
     },
     {
@@ -103,39 +356,11 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "mcp-youtube-transcripts",
-      "version": "0.1.0",
-      "lastTried": "2026-12-02",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "ruvnet-ruflo",
       "version": "3.82.0",
       "lastTried": "2026-12-02",
       "attempts": 21,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "samanhappy-mcphub",
-      "version": "1.3.4",
-      "lastTried": "2026-12-02",
-      "attempts": 10,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.7.13",
-      "lastTried": "2026-12-02",
-      "attempts": 28,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "shopify-storefront-mcp",
-      "version": "0.1.0",
-      "lastTried": "2026-12-02",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "sparfenyuk-mcp-proxy",
@@ -157,20 +382,6 @@
       "lastTried": "2026-12-02",
       "attempts": 1,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.27.0",
-      "lastTried": "2026-12-02",
-      "attempts": 12,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.6.6",
-      "lastTried": "2026-12-02",
-      "attempts": 5,
-      "reason": "bad-launch"
     },
     {
       "id": "knockoutez-wigolo",
@@ -226,13 +437,6 @@
       "version": "0.28.0",
       "lastTried": "2026-11-29",
       "attempts": 2,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.16.1",
-      "lastTried": "2026-11-29",
-      "attempts": 14,
       "reason": "initialize-timeout"
     },
     {
@@ -327,27 +531,6 @@
       "reason": "needs-credentials"
     },
     {
-      "id": "54yyyu-zotero-mcp",
-      "version": "0.17.4",
-      "lastTried": "2026-11-24",
-      "attempts": 7,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "apify-apify-mcp-server",
-      "version": "0.23.0",
-      "lastTried": "2026-11-24",
-      "attempts": 10,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "chromedevtools-chrome-devtools-mcp",
-      "version": "chrome-devtools-mcp-v1.14.0",
-      "lastTried": "2026-11-24",
-      "attempts": 3,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "zereight-gitlab-mcp",
       "version": "3.0.0",
       "lastTried": "2026-11-24",
@@ -383,25 +566,11 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "evil0ctal-douyin-tiktok-download-api",
-      "version": "5.1.13",
-      "lastTried": "2026-11-20",
-      "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "funai-mcp",
       "version": "1.1.0",
       "lastTried": "2026-11-20",
       "attempts": 1,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "speedyapply-jobspy",
-      "version": "1.5.0",
-      "lastTried": "2026-11-20",
-      "attempts": 2,
-      "reason": "exited-no-error"
     },
     {
       "id": "thenextrace-tnr",
@@ -432,13 +601,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "dinglebear-soma",
-      "version": "0.10.0",
-      "lastTried": "2026-11-16",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "vmoranv-jshookmcp",
       "version": "release-0.4.6",
       "lastTried": "2026-11-16",
@@ -465,13 +627,6 @@
       "lastTried": "2026-11-15",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "datarunner",
-      "version": "0.3.1",
-      "lastTried": "2026-11-15",
-      "attempts": 2,
-      "reason": "exited-no-error"
     },
     {
       "id": "dinglebear-cortex",
@@ -523,20 +678,6 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "takara-ai-miru-code",
-      "version": "1.10.1",
-      "lastTried": "2026-11-15",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "veyora",
-      "version": "0.2.2",
-      "lastTried": "2026-11-15",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "yarr-mcp",
       "version": "1.1.1",
       "lastTried": "2026-11-15",
@@ -544,46 +685,11 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "annsa",
-      "version": "1.0.8",
-      "lastTried": "2026-11-13",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "sciground-mcp",
-      "version": "0.1.0",
-      "lastTried": "2026-11-12",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "agentdomain-mcp",
       "version": "1.0.1",
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "agentutility-mcp-agentops",
-      "version": "0.1.1",
-      "lastTried": "2026-11-09",
-      "attempts": 6,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "agentutility-mcp-bestiary",
-      "version": "0.1.3",
-      "lastTried": "2026-11-09",
-      "attempts": 6,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "agentutility-mcp-browser-workflow",
-      "version": "0.1.1",
-      "lastTried": "2026-11-09",
-      "attempts": 6,
-      "reason": "exited-no-error"
     },
     {
       "id": "agentutility-mcp-compose",
@@ -691,13 +797,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "bolthub-mcp-registry",
-      "version": "0.1.6",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "borealhost-mcp",
       "version": "0.4.2",
       "lastTried": "2026-11-09",
@@ -731,13 +830,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "clize-clize",
-      "version": "0.52.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "clize-domains",
@@ -775,18 +867,11 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "counterparts",
-      "version": "0.3.47",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "ctxl",
       "version": "0.0.2",
       "lastTried": "2026-11-09",
       "attempts": 1,
-      "reason": "dependency-resolution"
+      "reason": "not-mcp-server"
     },
     {
       "id": "ctxl-mcp",
@@ -831,32 +916,11 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "getsentry-mobilebuildmcp",
-      "version": "2.7.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "greyridge-x402-tools",
       "version": "0.8.2",
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "bad-launch"
-    },
-    {
-      "id": "hashgrid",
-      "version": "1.3.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "hermitsh-texts-mcp",
-      "version": "0.5.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "icemoon-mcp",
@@ -880,25 +944,11 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "llmsresearch-paperbanana",
-      "version": "0.3.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "machins",
       "version": "0.1.0",
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "manavarya09-design-extract",
-      "version": "13.3.2",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "marketintell",
@@ -920,20 +970,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "mocopo",
-      "version": "0.8.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "modelcontextprotocol-python-sdk",
-      "version": "2.3.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "mrexodia-ida-pro-mcp",
@@ -964,20 +1000,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "octapi-mcp",
-      "version": "0.1.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "oobe-protocol-labs-sap-mcp-server",
-      "version": "0.7.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "openwebhook",
       "version": "1.2.1",
       "lastTried": "2026-11-09",
@@ -997,27 +1019,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "replylayer-mcp",
-      "version": "0.15.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "sanctuary-framework-mcp-server",
-      "version": "1.8.4",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "smartmemory-stratum",
-      "version": "0.7.3",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "spark-apps-quickpeek",
@@ -1043,13 +1044,6 @@
     {
       "id": "timescale-pg-aiguide",
       "version": "0.6.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "toolprint-hypertool-mcp",
-      "version": "0.0.42",
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "exited-no-error"
@@ -1111,20 +1105,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "unpaper-cli",
-      "version": "0.3.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "vargai-mcp",
-      "version": "0.9.0",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "windsock-mcp",
       "version": "0.1.2",
       "lastTried": "2026-11-09",
@@ -1137,13 +1117,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "zhizhuodemao-js-reverse-mcp",
-      "version": "4.0.5",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     }
   ]
 }
