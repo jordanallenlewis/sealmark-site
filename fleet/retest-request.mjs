@@ -17,7 +17,8 @@ export const REQUEST_DAYS = 7;
 const STALE_DAYS = 30; // same as web/lib/server-facts.mjs: a claim not confirmed for this long is not shown, nor served
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
-const realDate = (s) => typeof s === "string" && DATE.test(s) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
+// Date.parse first: a string that matches the pattern but names no day ("2026-13-01") would make toISOString throw.
+const realDate = (s) => typeof s === "string" && DATE.test(s) && Number.isFinite(Date.parse(`${s}T00:00:00Z`)) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
 const day = (s) => (typeof s === "string" && realDate(s.slice(0, 10)) ? s.slice(0, 10) : null);
 const daysBetween = (a, b) => (Date.parse(b) - Date.parse(a)) / 864e5;
 

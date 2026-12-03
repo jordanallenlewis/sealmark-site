@@ -26,3 +26,8 @@ export function maintainerClaim(
   server: { id: string },
   o: { held: boolean; today: string },
 ): MaintainerClaim | null;
+export function claimedCount<S extends { id: string }>(
+  servers: ReadonlyArray<S | null | undefined>,
+  factsById: Record<string, object> | undefined,
+  o: { today: string; isHeld: (s: S) => boolean },
+): number;

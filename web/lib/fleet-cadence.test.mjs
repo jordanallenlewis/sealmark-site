@@ -57,6 +57,24 @@ test("cadence: silent when there is too little to say", () => {
   assert.equal(one.longestGapH, null);
 });
 
+test("cadence: re-test requests answered, summed over the window from the lines that carry the count", () => {
+  const text = [
+    line("2026-11-01T00:00:00Z", { event: "schedule", retestServed: 5 }), // outside the window
+    line("2026-11-17T00:00:00Z"), // an older line without the count
+    line("2026-11-17T06:00:00Z", { event: "schedule", retestServed: 2 }),
+    line("2026-11-17T06:00:00Z", { event: "schedule", retestServed: 2 }), // duplicate time: counted once
+    line("2026-11-18T12:00:00Z", { event: "workflow_dispatch", retestServed: 0 }),
+    line("2026-11-18T13:00:00Z", { event: "schedule", retestServed: -1 }), // not a count
+  ].join("\n");
+  assert.equal(fleetCadence(text).retestServed, 2);
+  assert.equal(fleetCadence(text).servedFrom, "2026-11-17", "the day of the first line in the window that carries the count");
+  assert.equal(fleetCadence(text).from, "2026-11-17");
+  assert.equal(fleetCadence([line("2026-11-10T00:00:00Z"), line("2026-11-18T00:00:00Z", { event: "schedule", retestServed: 1 })].join("\n")).servedFrom, "2026-11-18", "older lines without the count do not stretch the range");
+  assert.equal(fleetCadence([line("2026-11-17T00:00:00Z"), line("2026-11-18T00:00:00Z")].join("\n")).retestServed, null, "no line carries it: say nothing");
+  assert.equal(fleetCadence([line("2026-11-17T00:00:00Z"), line("2026-11-18T00:00:00Z")].join("\n")).servedFrom, null);
+  assert.equal(fleetCadence(line("2026-11-18T00:00:00Z", { event: "schedule", retestServed: 0 })).retestServed, 0, "zero is a count");
+});
+
 test("scheduled hours: only a plain every-N-hours cron line, else null", () => {
   assert.equal(scheduledHours("on:\n  schedule:\n    - cron: '0 */6 * * *'\n"), 6);
   assert.equal(scheduledHours('    - cron: "15 */12 * * *"'), 12);

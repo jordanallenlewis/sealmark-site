@@ -89,7 +89,7 @@ test("review fixes: npm's words only for npm, plain ASCII licenses only", () => 
 });
 
 // ---- the Maintainer block (sealmark-site#69) ----
-import { CLAIM_PATH, maintainerClaim } from "./server-facts.mjs";
+import { CLAIM_PATH, claimedCount, maintainerClaim } from "./server-facts.mjs";
 import { CLAIM_PATH as FLEET_CLAIM_PATH } from "../../fleet/claim.mjs";
 
 const claimed = (over = {}) => entry({ claim: { repo: "o/r", repoId: 7, checkedAt: "2026-11-16", issues: "on" }, claimable: true, ...over });
@@ -129,4 +129,15 @@ test("maintainer: nothing for a held server, a stale entry or claim, an ended cl
   assert.equal(mc(claimed({ claim: { repo: "o/r/../x", checkedAt: "2026-11-16" }, claimable: false })), null);
   assert.equal(maintainerClaim(entry({ claimable: true }), { id: "A Bad id" }, { held: false, today: "2026-11-16" }), null);
   assert.equal(mc(undefined), null);
+});
+
+test("claimed count: servers whose Maintainer block says claimed, once each, held servers left out", () => {
+  const today = "2026-12-02";
+  const c = { repo: "o/r", checkedAt: "2026-12-01" };
+  const e = (claim) => ({ checkedAt: "2026-12-01", repo: { name: "o/r" }, claimable: true, ...(claim ? { claim } : {}) });
+  const byId = { a: e(c), b: e(c), c: e(null), d: e({ ...c, ended: "2026-11-30" }), h: e(c) };
+  const servers = [{ id: "a" }, { id: "a" }, { id: "b" }, { id: "c" }, { id: "d" }, { id: "h" }, { id: "zzz" }, null];
+  assert.equal(claimedCount(servers, byId, { today, isHeld: (s) => s.id === "h" }), 2);
+  assert.equal(claimedCount(servers, undefined, { today, isHeld: () => false }), 0);
+  assert.equal(claimedCount(servers, byId, { today: "2027-02-01", isHeld: () => false }), 0, "stale claims are not shown, so not counted");
 });

@@ -14,6 +14,15 @@ test("run record: time plus counts, nothing for a run that merged no reports", (
   assert.equal(runRecord("2026-11-18T15:20:00.000Z", { graded: -1, failed: 0, added: 0 }), null);
 });
 
+test("run record: claim counts are kept when they are whole counts, left out otherwise", () => {
+  const at = "2026-12-02T08:20:00.000Z";
+  assert.deepEqual(runRecord(at, { graded: 3, failed: 1, added: 0 }, "schedule", { claims: 2, retestServed: 1 }), { at, event: "schedule", graded: 3, failed: 1, new: 0, claims: 2, retestServed: 1 });
+  assert.deepEqual(runRecord(at, { graded: 3, failed: 1, added: 0 }, undefined, { claims: 0, retestServed: 0 }), { at, graded: 3, failed: 1, new: 0, claims: 0, retestServed: 0 }, "zero is a count");
+  assert.deepEqual(runRecord(at, { graded: 3, failed: 1, added: 0 }, undefined, { claims: -1, retestServed: 1.5 }), { at, graded: 3, failed: 1, new: 0 }, "not a whole count: left out");
+  assert.deepEqual(runRecord(at, { graded: 3, failed: 1, added: 0 }, undefined, { claims: 4 }), { at, graded: 3, failed: 1, new: 0, claims: 4 });
+  assert.equal(runRecord(at, { graded: 0, failed: 0, added: 0 }, undefined, { claims: 4, retestServed: 1 }), null, "still nothing for a run with no reports");
+});
+
 test("append run: one JSON line, file created when missing, null writes nothing", () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "runs-"));
   const file = path.join(dir, "runs.jsonl");
