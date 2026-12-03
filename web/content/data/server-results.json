@@ -3499,16 +3499,16 @@
       "name": "@upstash/context7-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.9.2",
+      "versionTested": "4.9.3",
       "serverInfoName": "context7-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-03",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @upstash/context7-mcp@4.9.2",
+      "launch": "npx -y @upstash/context7-mcp@4.9.3",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -3699,7 +3699,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "query-docs": "9d668ddc4be1",
           "resolve-library-id": "ff2f303df207"
@@ -11313,18 +11313,18 @@
       "name": "@anyforge/mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "3.29.1",
+      "versionTested": "3.30.0",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-03",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @anyforge/mcp-server@3.29.1",
+      "launch": "npx -y @anyforge/mcp-server@3.30.0",
       "transport": "stdio",
-      "toolCount": 470,
+      "toolCount": 472,
       "tools": [
         "anyforge_branch_studio_session",
         "anyforge_rewind_studio_session",
@@ -11633,7 +11633,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 470 well-formed tool(s)"
+          "summary": "handshake ok, 472 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -11856,7 +11856,7 @@
               "anyforge_approve_program_architecture",
               "anyforge_list_program_comments"
             ],
-            "cut": 245
+            "cut": 247
           }
         },
         {
@@ -11921,7 +11921,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 470,
+        "toolsTotal": 472,
         "level": "hygiene-only"
       },
       "badge": {
@@ -11929,7 +11929,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 470 tools",
+        "malformed-input probes cover the first 25 of 472 tools",
         "SQL tool \"anyforge_update_objective\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"anyforge_list_connected_tools\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"anyforge_list_report_filter_values\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
@@ -11957,7 +11957,7 @@
         "tool \"anyforge_preview_studio_crew_batch\" is covered by the core checks only: free-text parameter \"sessionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"anyforge_cancel_studio_crew_batch\" is covered by the core checks only: free-text parameter \"sessionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"anyforge_retry_studio_crew_batch\" is covered by the core checks only: free-text parameter \"sessionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "432 more tool(s) are covered by the core checks only (see the classification)",
+        "434 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"anyforge_list_studio_artifacts\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_studio_review\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_create_studio_checkpoint\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -12159,6 +12159,8 @@
         "tool \"anyforge_approve_program_architecture\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_list_program_comments\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_post_program_comment\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_get_program_decisions\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_comment_on_program_decision\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_post_project_update\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_program_brief_context\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_save_program_brief_version\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -17878,7 +17880,7 @@
       "name": "@ekwo-ai/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.32.0",
+      "versionTested": "0.32.1",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-03",
       "sealmark": {
@@ -17887,7 +17889,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @ekwo-ai/mcp@0.32.0",
+      "launch": "npx -y @ekwo-ai/mcp@0.32.1",
       "transport": "stdio",
       "toolCount": 90,
       "tools": [
@@ -64458,10 +64460,10 @@
       "name": "doobidoo/mcp-memory-service",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "13.2.0",
-      "versionTested": "13.2.0",
+      "refTested": "13.2.1",
+      "versionTested": "13.2.1",
       "serverInfoName": "mcp-memory-service",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-03",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -64503,7 +64505,7 @@
         "memory_ontology"
       ],
       "toolSchemas": {
-        "memory_bootstrap_profile": "c50b4727205e",
+        "memory_bootstrap_profile": "93890033cf0f",
         "memory_cleanup": "efddc7bd8bbc",
         "memory_commit_session": "0697e1ea9340",
         "memory_conflicts": "c8a1ac469a82",
@@ -64775,7 +64777,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "memory_bootstrap_profile": "c50b4727205e",
           "memory_cleanup": "efddc7bd8bbc",
@@ -64786,17 +64788,18 @@
           "memory_detail": "24377010a960",
           "memory_distill": "5833dd0fd893",
           "memory_explore": "3d47415117f4",
-          "memory_graph": "a38e09c51ed1",
+          "memory_graph": "4b348bb02ac9",
           "memory_harvest": "1d77161ee3d0",
           "memory_health": "efddc7bd8bbc",
           "memory_ingest": "e30f3218dc58",
           "memory_list": "8cbe1ac01373",
           "memory_onboarding_guide": "ec17b647085d",
+          "memory_ontology": "f93e424e67d1",
           "memory_quality": "79a8e564dafe",
           "memory_quarantine_list": "3dfcda76dfb9",
           "memory_quarantine_release": "4dd0ef5154f0",
           "memory_resolve": "807256c62d01",
-          "memory_search": "b192a5e14abb",
+          "memory_search": "38c39791bc48",
           "memory_stats": "efddc7bd8bbc",
           "memory_store": "1f9f5a0f91cf",
           "memory_store_session": "fdbc1a8863b8",
@@ -65440,8 +65443,8 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.524",
-      "versionTested": "1.108.524",
+      "refTested": "1.108.527",
+      "versionTested": "1.108.527",
       "serverInfoName": "jcodemunch-mcp",
       "testedAt": "2026-12-03",
       "sealmark": {
@@ -67486,10 +67489,10 @@
       "name": "stickerdaniel/linkedin-mcp-server",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "4.31.0",
-      "versionTested": "4.31.0",
+      "refTested": "4.32.0",
+      "versionTested": "4.32.0",
       "serverInfoName": "linkedin-mcp-server",
-      "testedAt": "2026-12-01",
+      "testedAt": "2026-12-03",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -67498,7 +67501,7 @@
       "configHash": "sha256:d13e7893a0ac",
       "launch": "uvx --from git+https://github.com/stickerdaniel/linkedin-mcp-server mcp-server-linkedin",
       "transport": "stdio",
-      "toolCount": 27,
+      "toolCount": 28,
       "tools": [
         "get_person_profile",
         "search_people",
@@ -67515,6 +67518,7 @@
         "submit_easy_apply",
         "search_jobs",
         "get_saved_jobs",
+        "save_job",
         "dismiss_job",
         "get_inbox",
         "get_conversation",
@@ -67549,8 +67553,9 @@
         "get_session_status": "99334726611c",
         "get_sidebar_profiles": "1c4620897852",
         "reply_to_conversation": "673f159bd129",
+        "save_job": "92268a70b81d",
         "search_companies": "733af7dcf2cd",
-        "search_conversations": "268302b1bfaf",
+        "search_conversations": "1f5cad3d525f",
         "search_jobs": "0ee118ad8ee0",
         "search_people": "4e0c163cb81e",
         "search_posts": "dc5547e86ca3",
@@ -67663,7 +67668,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 27 well-formed tool(s)"
+          "summary": "handshake ok, 28 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -67672,7 +67677,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 27 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 28 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -67681,14 +67686,14 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "108 invalid call(s) rejected cleanly",
+          "summary": "113 invalid call(s) rejected cleanly",
           "tools": {
             "probed": [],
             "notCovered": [
+              "close_session",
               "get_session_status",
               "connect_instagram_tiktok_and_more",
-              "get_my_profile",
-              "close_session"
+              "get_my_profile"
             ]
           }
         },
@@ -67699,7 +67704,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 108 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 113 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -67754,14 +67759,14 @@
       "coverage": {
         "validCalls": 6,
         "toolsCalledValid": 6,
-        "toolsTotal": 27,
+        "toolsTotal": 28,
         "level": "low"
       },
       "badge": {
         "eligible": true
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 27 tools",
+        "malformed-input probes cover the first 25 of 28 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"get_person_profile\" is covered by the core checks only: free-text parameter \"linkedin_username\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"search_people\" is covered by the core checks only: argument \"location\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
@@ -67775,11 +67780,11 @@
         "tool \"get_job_details\" is covered by the core checks only: free-text parameter \"job_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_job_apply_url\" is covered by the core checks only: free-text parameter \"job_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"get_easy_apply_form\" is covered by the core checks only: free-text parameter \"job_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "15 more tool(s) are covered by the core checks only (see the classification)",
+        "16 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"close_session\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_session_status\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"connect_instagram_tiktok_and_more\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_my_profile\" was not covered by the core pack: needs probes: to be called (no argument the harness can safely malform)",
-        "tool \"close_session\" was not covered by the core pack: needs probes: to be called (no arguments, and not declared read-only)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -67788,7 +67793,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-01",
         "schemas": {
           "archive_conversation": "b24fa444e0b7",
           "close_session": "99334726611c",
@@ -67805,7 +67810,7 @@
           "get_job_apply_url": "92268a70b81d",
           "get_job_details": "92268a70b81d",
           "get_my_profile": "b4e93e718ae5",
-          "get_person_profile": "6188514f9431",
+          "get_person_profile": "9d5b0bd76bdd",
           "get_saved_jobs": "dc414b6e9e7c",
           "get_session_status": "99334726611c",
           "get_sidebar_profiles": "1c4620897852",
@@ -67814,8 +67819,9 @@
           "search_conversations": "268302b1bfaf",
           "search_jobs": "0ee118ad8ee0",
           "search_people": "4e0c163cb81e",
-          "search_posts": "34432573b999",
-          "send_message": "0c611cca1834"
+          "search_posts": "dc5547e86ca3",
+          "send_message": "0c611cca1834",
+          "submit_easy_apply": "426e6998a1fc"
         }
       }
     },
@@ -78827,7 +78833,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.22.0",
+      "versionTested": "1.22.1",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-03",
       "sealmark": {
@@ -78836,7 +78842,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.22.0 mcp",
+      "launch": "uvx skilltotal==1.22.1 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -80011,7 +80017,7 @@
       "name": "tares",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.1.0",
+      "versionTested": "2.1.2",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-03",
       "sealmark": {
@@ -80020,7 +80026,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx tares==2.1.0 mcp --transport stdio",
+      "launch": "uvx tares==2.1.2 mcp --transport stdio",
       "transport": "stdio",
       "toolCount": 60,
       "tools": [
@@ -93171,24 +93177,26 @@
       "name": "flinger-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.2",
+      "versionTested": "0.2.6",
       "serverInfoName": "flinger-mcp",
-      "testedAt": "2026-11-29",
+      "testedAt": "2026-12-03",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y flinger-mcp@0.2.2",
+      "launch": "npx -y flinger-mcp@0.2.6",
       "transport": "stdio",
-      "toolCount": 2,
+      "toolCount": 3,
       "tools": [
         "deploy",
-        "status"
+        "status",
+        "sign_in"
       ],
       "toolSchemas": {
         "deploy": "11a1c4886e11",
+        "sign_in": "35f36b224d81",
         "status": "1d48a8d66187"
       },
       "packs": [
@@ -93297,7 +93305,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 2 well-formed tool(s)"
+          "summary": "handshake ok, 3 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -93306,7 +93314,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 2 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 3 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -93315,7 +93323,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "8 invalid call(s) rejected cleanly",
+          "summary": "11 invalid call(s) rejected cleanly",
           "tools": {
             "probed": [],
             "notCovered": []
@@ -93328,7 +93336,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 8 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 11 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -93383,7 +93391,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 2,
+        "toolsTotal": 3,
         "level": "hygiene-only"
       },
       "badge": {
@@ -93394,6 +93402,7 @@
         "tool \"deploy\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"status\" is covered by the core checks only: free-text parameter \"app\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"sign_in\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -93403,7 +93412,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "schemas": {
           "deploy": "11a1c4886e11",
           "status": "1d48a8d66187"
@@ -93983,16 +93992,16 @@
       "name": "@talmbout/leviathan-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.1.0",
+      "versionTested": "1.1.1",
       "serverInfoName": "leviathan-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-03",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @talmbout/leviathan-mcp@1.1.0",
+      "launch": "npx -y @talmbout/leviathan-mcp@1.1.1",
       "transport": "stdio",
       "toolCount": 10,
       "tools": [
@@ -94239,7 +94248,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-29",
+        "date": "2026-12-02",
         "schemas": {
           "arrive": "d746974fa9af",
           "browse_connections": "338fa63b075b",

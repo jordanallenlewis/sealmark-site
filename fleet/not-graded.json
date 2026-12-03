@@ -1,5 +1,5 @@
 {
-  "count": 158,
+  "count": 159,
   "byReason": {
     "exited-no-error": 66,
     "needs-credentials": 15,
@@ -7,9 +7,9 @@
     "initialize-timeout": 16,
     "bad-launch": 13,
     "dependency-resolution": 30,
+    "not-mcp-server": 2,
     "needs-service": 3,
-    "unknown": 3,
-    "not-mcp-server": 1
+    "unknown": 3
   },
   "servers": [
     {
@@ -41,6 +41,27 @@
       "reason": "exited-no-error"
     },
     {
+      "id": "agentutility-mcp-compose",
+      "version": "0.13.0",
+      "lastTried": "2026-12-03",
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "agentutility-mcp-edge-finance",
+      "version": "0.18.8",
+      "lastTried": "2026-12-03",
+      "attempts": 5,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "agentutility-mcp-edge-market",
+      "version": "0.15.6",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "annsa",
       "version": "1.0.8",
       "lastTried": "2026-12-03",
@@ -49,9 +70,9 @@
     },
     {
       "id": "apify-apify-mcp-server",
-      "version": "0.23.1",
+      "version": "0.23.3",
       "lastTried": "2026-12-03",
-      "attempts": 11,
+      "attempts": 12,
       "reason": "missing-runtime"
     },
     {
@@ -70,16 +91,16 @@
     },
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.40",
+      "version": "4.25.41",
       "lastTried": "2026-12-03",
-      "attempts": 42,
+      "attempts": 43,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.40",
+      "version": "4.15.42",
       "lastTried": "2026-12-03",
-      "attempts": 10,
+      "attempts": 11,
       "reason": "missing-runtime"
     },
     {
@@ -102,6 +123,13 @@
       "lastTried": "2026-12-03",
       "attempts": 2,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "czlonkowski-n8n-mcp",
+      "version": "2.106.0",
+      "lastTried": "2026-12-03",
+      "attempts": 7,
+      "reason": "initialize-timeout"
     },
     {
       "id": "datarunner",
@@ -139,6 +167,20 @@
       "reason": "missing-runtime"
     },
     {
+      "id": "goodnight000-api-anything",
+      "version": "0.6.0",
+      "lastTried": "2026-12-03",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.3.9",
+      "lastTried": "2026-12-03",
+      "attempts": 11,
+      "reason": "bad-launch"
+    },
+    {
       "id": "hashgrid",
       "version": "1.3.0",
       "lastTried": "2026-12-03",
@@ -150,6 +192,20 @@
       "version": "0.5.0",
       "lastTried": "2026-12-03",
       "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "jnmetacode-agency-orchestrator",
+      "version": "desktop-v0.4.16",
+      "lastTried": "2026-12-03",
+      "attempts": 3,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.0",
+      "lastTried": "2026-12-03",
+      "attempts": 41,
       "reason": "exited-no-error"
     },
     {
@@ -335,24 +391,10 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.3.8",
-      "lastTried": "2026-12-02",
-      "attempts": 10,
-      "reason": "bad-launch"
-    },
-    {
       "id": "ink-q-agy-fast",
       "version": "0.3.4",
       "lastTried": "2026-12-02",
       "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.39.0",
-      "lastTried": "2026-12-02",
-      "attempts": 40,
       "reason": "exited-no-error"
     },
     {
@@ -461,18 +503,11 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "czlonkowski-n8n-mcp",
-      "version": "2.104.2",
-      "lastTried": "2026-11-27",
-      "attempts": 6,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "geekjourneyx-md2wechat-skill",
       "version": "3.9.0",
       "lastTried": "2026-11-27",
       "attempts": 2,
-      "reason": "exited-no-error"
+      "reason": "not-mcp-server"
     },
     {
       "id": "yusufkaraaslan-skill-seekers",
@@ -536,13 +571,6 @@
       "lastTried": "2026-11-24",
       "attempts": 10,
       "reason": "bad-launch"
-    },
-    {
-      "id": "jnmetacode-agency-orchestrator",
-      "version": "desktop-v0.4.15",
-      "lastTried": "2026-11-23",
-      "attempts": 2,
-      "reason": "missing-runtime"
     },
     {
       "id": "tokonomix-council-mcp",
@@ -690,27 +718,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "agentutility-mcp-compose",
-      "version": "0.13.0",
-      "lastTried": "2026-11-09",
-      "attempts": 6,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "agentutility-mcp-edge-finance",
-      "version": "0.18.8",
-      "lastTried": "2026-11-09",
-      "attempts": 4,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "agentutility-mcp-edge-market",
-      "version": "0.15.6",
-      "lastTried": "2026-11-09",
-      "attempts": 2,
-      "reason": "exited-no-error"
     },
     {
       "id": "agentutility-mcp-locale",
