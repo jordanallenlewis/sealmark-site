@@ -1630,5 +1630,23 @@
     "name": "@mercuriolabs/app-shots-mcp",
     "ecosystem": "npm",
     "launch": "npx -y @mercuriolabs/app-shots-mcp@1.2.2"
+  },
+  {
+    "id": "google-patents-mcp",
+    "name": "google-patents-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y google-patents-mcp@0.1.0"
+  },
+  {
+    "id": "telegram-public-channel-mcp",
+    "name": "telegram-public-channel-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y telegram-public-channel-mcp@0.1.0"
+  },
+  {
+    "id": "uk-companies-house-mcp",
+    "name": "uk-companies-house-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y uk-companies-house-mcp@0.1.0"
   }
 ]

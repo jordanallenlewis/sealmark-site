@@ -3499,16 +3499,16 @@
       "name": "@upstash/context7-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.9.3",
+      "versionTested": "4.9.4",
       "serverInfoName": "context7-mcp",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @upstash/context7-mcp@4.9.3",
+      "launch": "npx -y @upstash/context7-mcp@4.9.4",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -3699,7 +3699,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "schemas": {
           "query-docs": "9d668ddc4be1",
           "resolve-library-id": "ff2f303df207"
@@ -52910,16 +52910,16 @@
       "name": "@percher/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.5.1",
+      "versionTested": "2.0.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @percher/mcp@1.5.1",
+      "launch": "npx -y @percher/mcp@2.0.0",
       "transport": "stdio",
       "toolCount": 61,
       "packs": [
@@ -77351,16 +77351,16 @@
       "name": "@orangepro/mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.62",
+      "versionTested": "0.2.63",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @orangepro/mcp-server@0.2.62 mcp",
+      "launch": "npx -y @orangepro/mcp-server@0.2.63 mcp",
       "transport": "stdio",
       "toolCount": 19,
       "tools": [
@@ -77396,8 +77396,8 @@
         "orangepro_generate_tests": "999e22056b84",
         "orangepro_graph_score": "cb6ae00efc3b",
         "orangepro_install_github_action": "ed372217d994",
-        "orangepro_prove": "0a71043e715d",
-        "orangepro_prove_loop": "dc5e97fa63c5",
+        "orangepro_prove": "b57a497d9089",
+        "orangepro_prove_loop": "b5e2946f312e",
         "orangepro_record_run": "b34af37ead01",
         "orangepro_rtm": "a1c05979ab7b",
         "orangepro_start": "c3afd941fc2c",
@@ -77632,7 +77632,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "orangepro_ai_flows": "578584eb6c9c",
           "orangepro_ai_links": "6969e37ce4f5",
@@ -80017,16 +80017,16 @@
       "name": "tares",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.1.2",
+      "versionTested": "2.1.3",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx tares==2.1.2 mcp --transport stdio",
+      "launch": "uvx tares==2.1.3 mcp --transport stdio",
       "transport": "stdio",
       "toolCount": 60,
       "tools": [
@@ -80470,7 +80470,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "schemas": {
           "add_check": "f2f7ebe42665",
           "add_grant": "989f776ee080",
@@ -80529,7 +80529,7 @@
           "start_project": "abf7140cc305",
           "what_needs_me": "91eb407f2c79",
           "write_doc": "9295236659d9",
-          "write_milestone": "fb421ea498a9",
+          "write_milestone": "246d75cda598",
           "write_repo_map": "2261b5ff5943",
           "write_ticket": "1102701f0a62"
         }
@@ -88954,7 +88954,7 @@
       "name": "@himalayas/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.2",
+      "versionTested": "0.1.3",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-04",
       "sealmark": {
@@ -88963,7 +88963,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @himalayas/mcp@0.1.2",
+      "launch": "npx -y @himalayas/mcp@0.1.3",
       "transport": "stdio",
       "toolCount": 78,
       "tools": [
@@ -93189,16 +93189,16 @@
       "name": "flinger-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.6",
+      "versionTested": "0.2.7",
       "serverInfoName": "flinger-mcp",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y flinger-mcp@0.2.6",
+      "launch": "npx -y flinger-mcp@0.2.7",
       "transport": "stdio",
       "toolCount": 3,
       "tools": [
@@ -93424,9 +93424,10 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-29",
+        "date": "2026-12-03",
         "schemas": {
           "deploy": "11a1c4886e11",
+          "sign_in": "35f36b224d81",
           "status": "1d48a8d66187"
         }
       }
@@ -94280,31 +94281,37 @@
       "name": "datatoll-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.5.0",
+      "versionTested": "0.6.0",
       "serverInfoName": "datatoll-mcp",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y datatoll-mcp@0.5.0",
+      "launch": "npx -y datatoll-mcp@0.6.0",
       "transport": "stdio",
-      "toolCount": 5,
+      "toolCount": 8,
       "tools": [
         "extract_google_ads_intel",
         "extract_ats_jobs_radar",
         "extract_shopify_intel",
         "extract_youtube_transcript_intel",
-        "extract_app_reviews_intel"
+        "extract_app_reviews_intel",
+        "extract_google_patents_intel",
+        "extract_telegram_channel_intel",
+        "extract_uk_companies_house"
       ],
       "toolSchemas": {
-        "extract_app_reviews_intel": "6c167e65954c",
-        "extract_ats_jobs_radar": "fb9f8d9f8923",
-        "extract_google_ads_intel": "084a799a6f65",
-        "extract_shopify_intel": "10658f0de243",
-        "extract_youtube_transcript_intel": "f5eadda7d6c8"
+        "extract_app_reviews_intel": "504466623de3",
+        "extract_ats_jobs_radar": "1da59827b9a8",
+        "extract_google_ads_intel": "f3ba422c8dd3",
+        "extract_google_patents_intel": "091b4b4920ce",
+        "extract_shopify_intel": "c3007ff3eb65",
+        "extract_telegram_channel_intel": "52b6fc11a964",
+        "extract_uk_companies_house": "78836720c7bd",
+        "extract_youtube_transcript_intel": "b775fa5784ad"
       },
       "packs": [
         {
@@ -94412,7 +94419,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 5 well-formed tool(s)"
+          "summary": "handshake ok, 8 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -94421,7 +94428,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 5 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 8 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -94430,7 +94437,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "24 invalid call(s) rejected cleanly",
+          "summary": "37 invalid call(s) rejected cleanly",
           "tools": {
             "probed": [],
             "notCovered": []
@@ -94443,7 +94450,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 24 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 37 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -94467,7 +94474,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 5,
+        "toolsTotal": 8,
         "level": "hygiene-only"
       },
       "badge": {
@@ -94481,6 +94488,9 @@
         "tool \"extract_shopify_intel\" is covered by the core checks only: free-text parameter \"domain\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"extract_youtube_transcript_intel\" is covered by the core checks only: free-text parameter \"video\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"extract_app_reviews_intel\" is covered by the core checks only: free-text parameter \"app\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"extract_google_patents_intel\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "tool \"extract_telegram_channel_intel\" is covered by the core checks only: free-text parameter \"channel\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"extract_uk_companies_house\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -94489,14 +94499,13 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "schemas": {
-          "extract_app_reviews_intel": "2482cbed3e0a",
-          "extract_ats_jobs_radar": "ef0f167420e9",
-          "extract_google_ads_intel": "d24803264fea",
-          "extract_shopify_intel": "7647bc00226d",
-          "extract_youtube_transcript_intel": "4b2020f0f753",
-          "preview_datatoll_sample": "e9c0e8be5887"
+          "extract_app_reviews_intel": "6c167e65954c",
+          "extract_ats_jobs_radar": "fb9f8d9f8923",
+          "extract_google_ads_intel": "084a799a6f65",
+          "extract_shopify_intel": "10658f0de243",
+          "extract_youtube_transcript_intel": "f5eadda7d6c8"
         }
       }
     },
@@ -96310,16 +96319,16 @@
       "name": "@ttpt-ai/ttpt",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.2",
+      "versionTested": "0.1.3",
       "serverInfoName": "ttpt",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-04",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @ttpt-ai/ttpt@0.1.2 mcp",
+      "launch": "npx -y @ttpt-ai/ttpt@0.1.3 mcp",
       "transport": "stdio",
       "toolCount": 11,
       "tools": [
@@ -96540,7 +96549,23 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true
+      "automated": true,
+      "toolSchemasBefore": {
+        "date": "2026-12-03",
+        "schemas": {
+          "ttpt_adopt": "6573bc15f209",
+          "ttpt_adopted": "efddc7bd8bbc",
+          "ttpt_cite": "50015c1ae47a",
+          "ttpt_clause": "90aab48a6d11",
+          "ttpt_context": "efddc7bd8bbc",
+          "ttpt_derive": "3812c964f182",
+          "ttpt_diff": "06a7a4eeb390",
+          "ttpt_drop": "2761bd888cd6",
+          "ttpt_get": "c601bff7d3ac",
+          "ttpt_path": "351a04dc662e",
+          "ttpt_refs": "db78fb9ebd78"
+        }
+      }
     },
     {
       "id": "mercuriolabs-app-shots-mcp",
@@ -96780,6 +96805,612 @@
         "tool \"list_sizes\" is covered by the core checks only: the tool takes no parameters",
         "tool \"list_templates\" was not covered by the core pack: needs probes: to be called (no arguments, and not declared read-only)",
         "tool \"list_sizes\" was not covered by the core pack: needs probes: to be called (no arguments, and not declared read-only)",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "google-patents-mcp",
+      "name": "google-patents-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.1.0",
+      "serverInfoName": "google-patents-mcp",
+      "testedAt": "2026-12-04",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y google-patents-mcp@0.1.0",
+      "transport": "stdio",
+      "toolCount": 1,
+      "tools": [
+        "extract_google_patents_intel"
+      ],
+      "toolSchemas": {
+        "extract_google_patents_intel": "091b4b4920ce"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "A",
+          "points": 4,
+          "scored": 4,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a harness-owned target (file path, repository or URL) with medium confidence or higher, and none is a read-only tool with no required parameter"
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 1 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 1 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "4 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 4 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "fail",
+          "summary": "the server instructions names 1 tool(s) the server does not offer (preview_datatoll_sample)"
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 1,
+        "level": "hygiene-only"
+      },
+      "badge": {
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"extract_google_patents_intel\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "telegram-public-channel-mcp",
+      "name": "telegram-public-channel-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.1.0",
+      "serverInfoName": "telegram-public-channel-mcp",
+      "testedAt": "2026-12-04",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y telegram-public-channel-mcp@0.1.0",
+      "transport": "stdio",
+      "toolCount": 1,
+      "tools": [
+        "extract_telegram_channel_intel"
+      ],
+      "toolSchemas": {
+        "extract_telegram_channel_intel": "52b6fc11a964"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "A",
+          "points": 4,
+          "scored": 4,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a harness-owned target (file path, repository or URL) with medium confidence or higher, and none is a read-only tool with no required parameter"
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 1 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 1 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "5 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 5 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "fail",
+          "summary": "the server instructions names 1 tool(s) the server does not offer (preview_datatoll_sample)"
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 1,
+        "level": "hygiene-only"
+      },
+      "badge": {
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"extract_telegram_channel_intel\" is covered by the core checks only: free-text parameter \"channel\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "uk-companies-house-mcp",
+      "name": "uk-companies-house-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.1.0",
+      "serverInfoName": "uk-companies-house-mcp",
+      "testedAt": "2026-12-04",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y uk-companies-house-mcp@0.1.0",
+      "transport": "stdio",
+      "toolCount": 1,
+      "tools": [
+        "extract_uk_companies_house"
+      ],
+      "toolSchemas": {
+        "extract_uk_companies_house": "78836720c7bd"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "A",
+          "points": 4,
+          "scored": 4,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a harness-owned target (file path, repository or URL) with medium confidence or higher, and none is a read-only tool with no required parameter"
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 1 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 1 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "4 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 4 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "fail",
+          "summary": "the server instructions names 1 tool(s) the server does not offer (preview_datatoll_sample)"
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 1,
+        "level": "hygiene-only"
+      },
+      "badge": {
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"extract_uk_companies_house\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",

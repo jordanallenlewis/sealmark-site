@@ -3,10 +3,10 @@
   "byReason": {
     "exited-no-error": 66,
     "initialize-timeout": 16,
+    "dependency-resolution": 30,
     "bad-launch": 13,
     "needs-credentials": 15,
     "missing-runtime": 11,
-    "dependency-resolution": 30,
     "not-mcp-server": 2,
     "needs-service": 3,
     "unknown": 3
@@ -34,6 +34,27 @@
       "reason": "exited-no-error"
     },
     {
+      "id": "agentutility-mcp-model-router",
+      "version": "0.1.1",
+      "lastTried": "2026-12-04",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "agentutility-mcp-prooflayer",
+      "version": "0.2.4",
+      "lastTried": "2026-12-04",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "agentutility-mcp-retail",
+      "version": "0.2.1",
+      "lastTried": "2026-12-04",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "dosco-deeporg",
       "version": "3.28.5",
       "lastTried": "2026-12-04",
@@ -46,6 +67,13 @@
       "lastTried": "2026-12-04",
       "attempts": 2,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "jerbouma-financetoolkit",
+      "version": "2.4.2",
+      "lastTried": "2026-12-04",
+      "attempts": 6,
+      "reason": "dependency-resolution"
     },
     {
       "id": "kajisho5-ffmpeg-skill",
@@ -69,10 +97,24 @@
       "reason": "initialize-timeout"
     },
     {
+      "id": "mirobody",
+      "version": "1.6.4",
+      "lastTried": "2026-12-04",
+      "attempts": 5,
+      "reason": "bad-launch"
+    },
+    {
       "id": "xbrlkit",
       "version": "0.28.0",
       "lastTried": "2026-12-04",
       "attempts": 14,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.6.8",
+      "lastTried": "2026-12-04",
+      "attempts": 7,
       "reason": "bad-launch"
     },
     {
@@ -391,13 +433,6 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.6.7",
-      "lastTried": "2026-12-03",
-      "attempts": 6,
-      "reason": "bad-launch"
-    },
-    {
       "id": "getaccord-mcp",
       "version": "0.12.2",
       "lastTried": "2026-12-02",
@@ -482,13 +517,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "jerbouma-financetoolkit",
-      "version": "2.4.1",
-      "lastTried": "2026-11-30",
-      "attempts": 5,
-      "reason": "dependency-resolution"
-    },
-    {
       "id": "supposing",
       "version": "0.6.6",
       "lastTried": "2026-11-30",
@@ -550,13 +578,6 @@
       "lastTried": "2026-11-26",
       "attempts": 3,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "mirobody",
-      "version": "1.6.3",
-      "lastTried": "2026-11-26",
-      "attempts": 4,
-      "reason": "bad-launch"
     },
     {
       "id": "punitarani-fli",
@@ -739,27 +760,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "agentutility-mcp-model-router",
-      "version": "0.1.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "agentutility-mcp-prooflayer",
-      "version": "0.2.4",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "agentutility-mcp-retail",
-      "version": "0.2.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "agentutility-mcp-rollforge",
