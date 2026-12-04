@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T19:16:27.174Z",
+  "generatedAt": "2026-12-04T08:17:30.750Z",
   "window": 600,
-  "graded": 420,
-  "failed": 180,
+  "graded": 423,
+  "failed": 177,
   "clusters": [
     {
       "servers": [
-        "smartclip-mcp",
         "himalayas-mcp",
+        "smartclip-mcp",
         "vaaya-mcp"
       ],
       "key": "slow:run",
@@ -17,44 +17,7 @@
       ],
       "title": "Slow runs: 4 servers took over 5 min or timed out",
       "count": 4,
-      "detail": "Longest: 420 s. Find which probe or pack dominates and add a per-probe budget."
-    },
-    {
-      "servers": [
-        "dosco-deeporg",
-        "haris-musa-excel-mcp-server",
-        "huangjunsen0406-py-xiaozhi",
-        "huddoai",
-        "kajisho5-ffmpeg-skill",
-        "marker-inc-korea-autorag",
-        "ruvnet-ruflo",
-        "samuelgursky-davinci-resolve-mcp",
-        "tabrunner-mcp",
-        "vitali87-code-graph-rag",
-        "zhouxiaoka-autoclip",
-        "zhuyansen-new-term-radar",
-        "callmcp-server",
-        "chrisryugj-kordoc",
-        "geekjourneyx-md2wechat-skill",
-        "jerbouma-financetoolkit",
-        "chrisryugj-korean-law-mcp",
-        "czlonkowski-n8n-mcp",
-        "samanhappy-mcphub",
-        "xbrlkit",
-        "yusufkaraaslan-skill-seekers",
-        "getaccord-mcp",
-        "ink-q-agy-fast",
-        "minishlab-semble",
-        "evalstate-fast-agent"
-      ],
-      "key": "hardening:start-fail",
-      "kind": "hardening",
-      "labels": [
-        "hardening"
-      ],
-      "title": "30% of servers never start under the fleet harness",
-      "count": 180,
-      "detail": "Most are servers that need credentials or a runtime Sealmark's launch inference does not provide. The CLI types each start failure (sealmark 1.0.1); by kind:\n- unknown: 82\n- initialize-timeout: 32\n- bad-launch: 31\n- missing-runtime: 24\n- dependency-resolution: 8\n- needs-credentials: 3\nTop signatures:\n- 148x `could not start or talk to the server: MCP error -#: Connection closed (server s`\n- 32x `the server did not answer initialize within # s (--connect-timeout). The first s`"
+      "detail": "Longest: 421 s. Find which probe or pack dominates and add a per-probe budget."
     }
   ],
   "surfaceChanged": []
