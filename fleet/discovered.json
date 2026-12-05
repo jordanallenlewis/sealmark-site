@@ -1648,5 +1648,11 @@
     "name": "uk-companies-house-mcp",
     "ecosystem": "npm",
     "launch": "npx -y uk-companies-house-mcp@0.1.0"
+  },
+  {
+    "id": "arsguard",
+    "name": "arsguard",
+    "ecosystem": "pypi",
+    "launch": "uvx arsguard==1.1.0 mcp"
   }
 ]

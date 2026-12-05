@@ -1,6 +1,6 @@
 # Owner-notice impact
 
-Written 2026-12-04 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-04.
+Written 2026-12-05 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-05.
 
 | | Notified | Base rate (never notified) |
 |---|---|---|
