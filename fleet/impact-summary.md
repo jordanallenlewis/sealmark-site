@@ -7,7 +7,7 @@ Written 2026-12-05 by `fleet/impact.mjs`. Internal: not published on sealmark.de
 | Servers | 7 | 208 |
 | Released a new version since | 0 (0%) | 61 (29%) |
 | Improved after notice (better letter on a new version) | 0 (0%; n/a of releasers) | 3 (1%; 5% of releasers) |
-| Regressed (worse letter on a new version) | 0 | 2 |
+| Regressed (worse letter on a new version) | 0 | 3 |
 | Median days to first improvement | n/a | 7 |
 | Acted on Sealmark (direct evidence) | 1 | not measured |
 | Improved, with direct evidence | 0 | not measured |

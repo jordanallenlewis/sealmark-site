@@ -5296,6 +5296,43 @@
         ]
       }
     },
+    "minglink-dsh-infinite-gen-5": {
+      "checkedAt": "2026-12-05",
+      "source": "github",
+      "license": null,
+      "latest": {
+        "version": "1.4.0",
+        "date": "2026-11-20"
+      },
+      "repo": {
+        "name": "Minglink/dsh-infinite-gen-5",
+        "pushedAt": "2026-12-05",
+        "archived": false,
+        "openIssues": 33
+      },
+      "claimable": true,
+      "claimPin": 1335211378,
+      "about": {
+        "keywords": [
+          "ai-agent",
+          "antigravity",
+          "binary-analysis",
+          "claude-code",
+          "codex",
+          "decompiler",
+          "deepseek",
+          "deepseek-harness",
+          "deobfuscation",
+          "ghidra",
+          "mcp",
+          "mcp-server",
+          "reverse-engineering",
+          "security-tools",
+          "unicorn",
+          "x64dbg"
+        ]
+      }
+    },
     "mirastack-redfish-mcp": {
       "checkedAt": "2026-12-05",
       "source": "pypi",
@@ -6937,6 +6974,46 @@
         "pushedAt": "2026-12-05",
         "archived": false,
         "openIssues": 45
+      }
+    },
+    "sessionist": {
+      "checkedAt": "2026-12-05",
+      "source": "npm",
+      "license": "MIT",
+      "latest": {
+        "version": "0.2.1",
+        "date": "2026-12-05"
+      },
+      "repo": {
+        "name": "sessionist/sessionist",
+        "pushedAt": "2026-12-05",
+        "archived": false,
+        "openIssues": 0
+      },
+      "claimable": true,
+      "claimPin": 1449810109,
+      "about": {
+        "keywords": [
+          "opentelemetry",
+          "opentelemetry-viewer",
+          "otlp",
+          "otlp-receiver",
+          "trace-viewer",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "agents",
+          "ai-agents",
+          "genai",
+          "observability",
+          "llm-observability",
+          "tracing",
+          "agent-tracing",
+          "flight-recorder",
+          "claude-code",
+          "local-first",
+          "sqlite"
+        ]
       }
     },
     "ship-safe-mcp": {
@@ -8746,6 +8823,38 @@
           "undetectable-browser",
           "web-automation",
           "web-scraping"
+        ]
+      }
+    },
+    "voxell-forge-mcp": {
+      "checkedAt": "2026-12-05",
+      "source": "npm",
+      "license": "MIT",
+      "latest": {
+        "version": "0.2.1",
+        "date": "2026-12-04"
+      },
+      "repo": {
+        "name": "VoxellInc/forge-mcp",
+        "pushedAt": "2026-12-04",
+        "archived": false,
+        "openIssues": 0
+      },
+      "claimable": true,
+      "claimPin": 1254005992,
+      "about": {
+        "keywords": [
+          "mcp",
+          "model-context-protocol",
+          "rag",
+          "retrieval",
+          "embeddings",
+          "contradiction-detection",
+          "geo",
+          "semantic-search",
+          "voxell",
+          "forge",
+          "vector-search"
         ]
       }
     },

@@ -1654,5 +1654,23 @@
     "name": "arsguard",
     "ecosystem": "pypi",
     "launch": "uvx arsguard==1.1.0 mcp"
+  },
+  {
+    "id": "minglink-dsh-infinite-gen-5",
+    "name": "Minglink/dsh-infinite-gen-5",
+    "ecosystem": "github",
+    "launch": "npx -y github:Minglink/dsh-infinite-gen-5"
+  },
+  {
+    "id": "sessionist",
+    "name": "sessionist",
+    "ecosystem": "npm",
+    "launch": "npx -y sessionist@0.2.1 mcp"
+  },
+  {
+    "id": "voxell-forge-mcp",
+    "name": "@voxell/forge-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @voxell/forge-mcp@0.2.1"
   }
 ]
