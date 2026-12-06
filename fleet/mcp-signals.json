@@ -361,7 +361,7 @@
       "readme": null
     },
     "chrisryugj-kordoc": {
-      "version": "4.25.46",
+      "version": "4.25.50",
       "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,
@@ -370,8 +370,8 @@
       "readme": true
     },
     "chrisryugj-korean-law-mcp": {
-      "version": "4.15.42",
-      "readAt": "2026-12-04",
+      "version": "4.15.43",
+      "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,
       "sdk": true,
@@ -476,6 +476,15 @@
       },
       "read": true,
       "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
+    "contextpulse-contextpulse": {
+      "version": "0.1.4",
+      "readAt": "2026-12-06",
+      "ecosystem": "github",
+      "read": true,
+      "sdk": true,
       "mcpBin": false,
       "readme": true
     },
@@ -600,7 +609,7 @@
       "readme": true
     },
     "dosco-deeporg": {
-      "version": "3.28.6",
+      "version": "3.28.9",
       "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,
@@ -1136,13 +1145,9 @@
       "readme": true
     },
     "positif-ai": {
-      "version": "0.2.1",
+      "version": "0.6.0",
       "readAt": "2026-12-06",
       "ecosystem": "pypi",
-      "target": {
-        "ecosystem": "pypi",
-        "name": "positif-ai"
-      },
       "read": false,
       "sdk": null,
       "mcpBin": null,
@@ -1158,8 +1163,8 @@
       "readme": true
     },
     "qybaihe-bla": {
-      "version": "bla-agents-3.7.0",
-      "readAt": "2026-12-03",
+      "version": "bla-agents-3.8.1",
+      "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -1189,8 +1194,8 @@
       "readme": true
     },
     "ruvnet-ruflo": {
-      "version": "3.82.1",
-      "readAt": "2026-12-05",
+      "version": "3.83.0",
+      "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -1198,8 +1203,8 @@
       "readme": true
     },
     "samanhappy-mcphub": {
-      "version": "1.3.6",
-      "readAt": "2026-12-05",
+      "version": "1.3.7",
+      "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -1207,7 +1212,7 @@
       "readme": true
     },
     "samuelgursky-davinci-resolve-mcp": {
-      "version": "5.13.0",
+      "version": "5.13.1",
       "readAt": "2026-12-06",
       "ecosystem": "github",
       "read": true,

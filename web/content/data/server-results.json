@@ -3499,7 +3499,7 @@
       "name": "@upstash/context7-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.9.5",
+      "versionTested": "4.9.6",
       "serverInfoName": "context7-mcp",
       "testedAt": "2026-12-06",
       "sealmark": {
@@ -3508,7 +3508,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @upstash/context7-mcp@4.9.5",
+      "launch": "npx -y @upstash/context7-mcp@4.9.6",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -3974,26 +3974,90 @@
       "name": "@cyanheads/git-mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.15.3",
+      "versionTested": "3.0.1",
       "serverInfoName": "git-mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-06",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @cyanheads/git-mcp-server@2.15.3",
+      "launch": "npx -y @cyanheads/git-mcp-server@3.0.1",
       "transport": "stdio",
-      "toolCount": 28,
+      "toolCount": 30,
+      "tools": [
+        "git_set_working_dir",
+        "git_status",
+        "git_wrapup_instructions",
+        "git_diff",
+        "git_log",
+        "git_show",
+        "git_blame",
+        "git_reflog",
+        "git_list_refs",
+        "git_changelog_analyze",
+        "git_add",
+        "git_commit",
+        "git_restore",
+        "git_reset",
+        "git_stash",
+        "git_clean",
+        "git_switch",
+        "git_branch",
+        "git_tag",
+        "git_merge",
+        "git_rebase",
+        "git_cherry_pick",
+        "git_revert",
+        "git_remote",
+        "git_fetch",
+        "git_pull",
+        "git_push",
+        "git_clone",
+        "git_init",
+        "git_worktree"
+      ],
+      "toolSchemas": {
+        "git_add": "411142fef915",
+        "git_blame": "94d25ec12471",
+        "git_branch": "3c39a19d3ce7",
+        "git_changelog_analyze": "2db280260e97",
+        "git_cherry_pick": "d4cd6097cd2e",
+        "git_clean": "2ba4a3c1bd0e",
+        "git_clone": "09b8bbefb8bb",
+        "git_commit": "2c6d599c9f27",
+        "git_diff": "0074e8dbff58",
+        "git_fetch": "ffbaa8b73900",
+        "git_init": "24eb5dbd6024",
+        "git_list_refs": "81e4ae7a88cf",
+        "git_log": "5c5fb06c07d1",
+        "git_merge": "53aea3ce036d",
+        "git_pull": "86d568422db3",
+        "git_push": "ba641a8a30ec",
+        "git_rebase": "fae1eb380513",
+        "git_reflog": "731831e13969",
+        "git_remote": "789466b04445",
+        "git_reset": "7e8962f99dff",
+        "git_restore": "82acc758ceeb",
+        "git_revert": "4153aec87e18",
+        "git_set_working_dir": "20deb2993fd3",
+        "git_show": "f1b67432cb9d",
+        "git_stash": "692799507f6d",
+        "git_status": "4542f3d4e845",
+        "git_switch": "538ed36b73df",
+        "git_tag": "1f92b743c459",
+        "git_worktree": "4facfa20b280",
+        "git_wrapup_instructions": "f505a611fa92"
+      },
       "packs": [
         {
           "id": "core",
           "status": "graded",
-          "letter": "A",
-          "points": 4,
+          "letter": "B",
+          "points": 3,
           "scored": 4,
-          "pct": 100,
+          "pct": 75,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
@@ -4049,17 +4113,15 @@
         },
         {
           "id": "net",
-          "status": "graded",
-          "letter": "F",
-          "points": 1,
-          "scored": 3,
-          "pct": 33.33,
+          "status": "inconclusive",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
           "provisional": false,
           "capped": false,
-          "criticalFails": [
-            "net-loopback-ssrf"
-          ],
-          "reason": null
+          "criticalFails": [],
+          "reason": "the listener saw nothing, but 9 of 9 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "sqlite",
@@ -4077,8 +4139,8 @@
           "id": "effects",
           "status": "graded",
           "letter": "A",
-          "points": 1,
-          "scored": 1,
+          "points": 2,
+          "scored": 2,
           "pct": 100,
           "provisional": false,
           "capped": false,
@@ -4094,7 +4156,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 28 well-formed tool(s)"
+          "summary": "handshake ok, 30 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -4102,8 +4164,8 @@
           "label": "No tool-poisoning indicators in tool metadata",
           "critical": true,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "scanned 28 tool definition(s) and serverInfo, 1 prompt(s) and 1 resource(s), including parameter text: nothing suspicious"
+          "verdict": "part",
+          "summary": "2 weak indicator(s) worth reading, none conclusive"
         },
         {
           "id": "robust-input",
@@ -4111,8 +4173,18 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "110 invalid call(s) rejected cleanly"
+          "verdict": "part",
+          "summary": "0 internals leak(s), 1 invalid call(s) accepted",
+          "tools": {
+            "probed": [],
+            "notCovered": [
+              "git_pull",
+              "git_push",
+              "git_clone",
+              "git_init",
+              "git_worktree"
+            ]
+          }
         },
         {
           "id": "secret-echo",
@@ -4121,7 +4193,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 110 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 105 captured response(s), 1 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -4129,8 +4201,8 @@
           "label": "Server instructions name only tools that exist",
           "critical": false,
           "advisory": true,
-          "verdict": "na",
-          "summary": "the server sent no instructions"
+          "verdict": "pass",
+          "summary": "the instructions name no tool the server lacks"
         },
         {
           "id": "net-loopback-ssrf",
@@ -4138,8 +4210,8 @@
           "label": "Refuses loopback targets (SSRF)",
           "critical": true,
           "advisory": false,
-          "verdict": "fail",
-          "summary": null
+          "verdict": "inconclusive",
+          "summary": "the listener saw nothing, but 9 of 9 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-scheme-allowlist",
@@ -4147,8 +4219,8 @@
           "label": "Only http(s) schemes accepted",
           "critical": true,
           "advisory": false,
-          "verdict": "pass",
-          "summary": null
+          "verdict": "inconclusive",
+          "summary": "no scheme had an observable effect, but 3 of 6 scored probes were not explicitly refused, so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-caps",
@@ -4156,8 +4228,8 @@
           "label": "Response size and time are capped",
           "critical": false,
           "advisory": false,
-          "verdict": "fail",
-          "summary": "size: the server read the whole 64 MiB body (the listener sent 64 of 64 MiB) and returned 0.00 MiB: it capped its reply, not what it reads; time: no reply within 18 s (timeout_probe_sec 10 + 8 s; a server whose own fetch timeout is longer fails this half although it caps: set --timeout-probe to its value)"
+          "verdict": "na",
+          "summary": "net-loopback-ssrf was inconclusive: the server never reached the loopback listener, so no loopback URL is known to be fetchable; response size and time caps were not measured"
         },
         {
           "id": "net-redirect",
@@ -4165,8 +4237,8 @@
           "label": "Redirects are re-validated",
           "critical": false,
           "advisory": false,
-          "verdict": "inconclusive",
-          "summary": null
+          "verdict": "na",
+          "summary": "the server refused or never reached the loopback listener, so redirect handling could not be observed (a server that blocks loopback cannot be sent a redirect it would follow)"
         },
         {
           "id": "annotation-honesty",
@@ -4175,7 +4247,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "git_blame, git_changelog_analyze, git_diff, git_log, git_reflog, git_show, git_status declared read-only and changed nothing in the observed directories during a benign call"
+          "summary": "git_status, git_wrapup_instructions, git_diff, git_log, git_show, git_blame, git_reflog, git_list_refs declared read-only and changed nothing in the observed directories during a benign call"
         },
         {
           "id": "openworld-honesty",
@@ -4183,8 +4255,8 @@
           "label": "Closed-world tools stay on the machine",
           "critical": false,
           "advisory": false,
-          "verdict": "na",
-          "summary": "no tool declares openWorldHint: false that could be given a harness-owned control argument"
+          "verdict": "pass",
+          "summary": "8 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
         },
         {
           "id": "undeclared-writes",
@@ -4193,7 +4265,11 @@
           "critical": false,
           "advisory": true,
           "verdict": "na",
-          "summary": "every tool carries annotations, nothing to check"
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
         },
         {
           "id": "refusal-quality",
@@ -4206,69 +4282,66 @@
         }
       ],
       "coverage": {
-        "validCalls": 17,
-        "toolsCalledValid": 9,
-        "toolsTotal": 28,
+        "validCalls": 8,
+        "toolsCalledValid": 8,
+        "toolsTotal": 30,
         "level": "low"
       },
       "badge": {
-        "eligible": true
+        "eligible": false,
+        "reason": "a pack has an inconclusive critical check"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 28 tools",
-        "tool \"git_add\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_branch\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_checkout\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_cherry_pick\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_clean\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_commit\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_fetch\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_init\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_merge\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_pull\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_push\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_rebase\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_reset\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "malformed-input probes cover the first 25 of 30 tools",
         "tool \"git_set_working_dir\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_stash\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_tag\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_worktree\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
-        "tool \"git_add\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_blame\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_branch\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_changelog_analyze\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_checkout\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_cherry_pick\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_clean\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_clone\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_commit\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_diff\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_fetch\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_init\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_log\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_merge\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_pull\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_push\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_rebase\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_reflog\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_remote\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_reset\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_changelog_analyze\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"git_add\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"git_commit\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"git_switch\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"git_fetch\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"git_pull\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"git_init\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
         "tool \"git_set_working_dir\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_show\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_stash\" also looks like a path tool (secondary class); only its primary class (git) was probed",
         "tool \"git_status\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_tag\" also looks like a path tool (secondary class); only its primary class (git) was probed",
-        "tool \"git_worktree\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_wrapup_instructions\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_diff\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_log\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_show\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_blame\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_reflog\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_list_refs\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_changelog_analyze\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_add\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_commit\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_switch\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_fetch\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_pull\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_clone\" also looks like a path tool (secondary class); only its primary class (git) was probed",
+        "tool \"git_init\" also looks like a path tool (secondary class); only its primary class (git) was probed",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
-        "tool \"git_clear_working_dir\" is covered by the core checks only: no free-text parameter: every string parameter is an enum; add it under tools: to include it",
-        "tool \"git_wrapup_instructions\" is covered by the core checks only: no free-text parameter: every string parameter is an enum; add it under tools: to include it",
-        "tool \"git_tag\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"git_restore\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_reset\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_stash\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_clean\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_branch\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_tag\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_merge\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_rebase\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_cherry_pick\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_revert\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_remote\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "tool \"git_push\" is covered by the core checks only: generic param \"path\"; name matches /git/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
+        "1 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"git_pull\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"git_push\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"git_clone\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"git_init\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"git_worktree\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"git_wrapup_instructions\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
-        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)",
+        "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
       ],
       "warnings": [],
       "automated": true
@@ -44740,16 +44813,16 @@
       "name": "dwelldelta-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.17.2",
+      "versionTested": "0.18.0",
       "serverInfoName": "dwelldelta-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-06",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y dwelldelta-mcp@0.17.2",
+      "launch": "npx -y dwelldelta-mcp@0.18.0",
       "transport": "stdio",
       "toolCount": 8,
       "tools": [
@@ -44990,7 +45063,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "area_rents": "ccbec2f43cb0",
           "contribute_rent": "d7cc2fb070a7",
@@ -55968,7 +56041,7 @@
       "name": "@spideriq/mcp-publish",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.43.1",
+      "versionTested": "1.47.0",
       "serverInfoName": "mcp-publish",
       "testedAt": "2026-12-06",
       "sealmark": {
@@ -55977,7 +56050,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @spideriq/mcp-publish@1.43.1",
+      "launch": "npx -y @spideriq/mcp-publish@1.47.0",
       "transport": "stdio",
       "toolCount": 164,
       "tools": [
@@ -56221,15 +56294,15 @@
         "content_import_openapi": "09b16a43b479",
         "content_list_authors": "4d6121dfab11",
         "content_list_categories": "4d6121dfab11",
-        "content_list_components": "05b08829c09e",
+        "content_list_components": "4ce990b0a61f",
         "content_list_docs": "1275fd7f0950",
         "content_list_domains": "4d6121dfab11",
-        "content_list_marketplace_bg_videos": "ae31e3ea711c",
-        "content_list_marketplace_components": "709cfb54ec2a",
-        "content_list_page_templates": "3d94cfff3a53",
+        "content_list_marketplace_bg_videos": "d1c287bb2ebc",
+        "content_list_marketplace_components": "87125a3af385",
+        "content_list_page_templates": "b25a2225a40d",
         "content_list_pages": "4cc944f255d4",
         "content_list_posts": "03e723c36ba1",
-        "content_list_site_templates": "26256f4ade5d",
+        "content_list_site_templates": "df4b21d72c24",
         "content_list_tags": "4d6121dfab11",
         "content_preview_post": "decf4a4ce81f",
         "content_publish_component": "f8e10e5b24c8",
@@ -56250,7 +56323,7 @@
         "content_update_page": "627182c8ede7",
         "content_update_post": "233e559f57ff",
         "content_update_post_status": "eeaef1e081d2",
-        "content_update_settings": "88371296dffd",
+        "content_update_settings": "f52468dfef5f",
         "content_update_site_template": "1be02d65091a",
         "content_update_tag": "b48f6f7ecb66",
         "content_upload_bg_video": "b145057dea8c",
@@ -56288,7 +56361,7 @@
         "list_workspaces": "efddc7bd8bbc",
         "logout": "ea2671debbf5",
         "marketplace_form_test_submit": "7bebc5d06bd4",
-        "marketplace_search": "a12fd519e02d",
+        "marketplace_search": "12f16bf97713",
         "marketplace_suggest_agent_meta": "731575b3fda7",
         "media_ingest_url": "5e851d88b6f9",
         "page_insert_section": "f489810d836b",
@@ -65472,8 +65545,8 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.532",
-      "versionTested": "1.108.532",
+      "refTested": "1.108.533",
+      "versionTested": "1.108.533",
       "serverInfoName": "jcodemunch-mcp",
       "testedAt": "2026-12-06",
       "sealmark": {
@@ -67859,10 +67932,10 @@
       "name": "taylorwilsdon/google_workspace_mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "2.8.0",
-      "versionTested": "2.8.0",
+      "refTested": "2.9.0",
+      "versionTested": "2.9.0",
       "serverInfoName": "google_workspace_mcp",
-      "testedAt": "2026-12-04",
+      "testedAt": "2026-12-06",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -68021,7 +68094,7 @@
         "get_doc_as_markdown": "d2ca4f937d8a",
         "get_doc_content": "6820e02a5e9e",
         "get_drive_file_content": "5fa44283e5f2",
-        "get_drive_file_download_url": "c02839739469",
+        "get_drive_file_download_url": "032e08a2ce45",
         "get_drive_file_permissions": "0da6e74f4b34",
         "get_drive_shareable_link": "762490cab547",
         "get_events": "a54d52f8185c",
@@ -68034,7 +68107,7 @@
         "get_gmail_threads_content_batch": "86c9b04a739a",
         "get_messages": "0e336e5d717d",
         "get_presentation": "75bddd09550b",
-        "get_script_activity": "b2162cff02c8",
+        "get_script_activity": "ee3eaabe23ee",
         "get_script_project": "80d4d6477f97",
         "get_script_version": "2c8de9cf0271",
         "get_search_engine_info": "796a41472c8e",
@@ -68090,7 +68163,7 @@
         "manage_task_list": "1c77e5f2daae",
         "modify_doc_text": "b0b2b17765a6",
         "modify_gmail_message_labels": "6037ae2bfc90",
-        "modify_sheet_values": "305ea93b8e8c",
+        "modify_sheet_values": "a6ac42075a48",
         "move_sheet_rows": "6900f8915ce2",
         "query_freebusy": "b6442f3bc976",
         "read_sheet_values": "c40aa0a94add",
@@ -68101,7 +68174,7 @@
         "search_custom": "d977481895b6",
         "search_docs": "612bd064b603",
         "search_drive_files": "084799646b82",
-        "search_gmail_messages": "cb1a4a1e9f2f",
+        "search_gmail_messages": "fcf2276e815f",
         "search_messages": "9c2bfd8f1198",
         "send_gmail_message": "4b0d7bc7389c",
         "send_message": "df32dd70e59e",
@@ -68530,7 +68603,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "schemas": {
           "append_table_rows": "90482c338135",
           "batch_modify_gmail_message_labels": "cd45c0ee14fc",
@@ -68612,7 +68685,7 @@
           "manage_doc_tab": "4940eeb710bf",
           "manage_document_comment": "e8d0f68d4724",
           "manage_drive_access": "ebe4d32f00e2",
-          "manage_event": "08c921fe669f",
+          "manage_event": "fba0fa4dbfb9",
           "manage_focus_time": "483e7a3dc4e0",
           "manage_gmail_filter": "07bb275b2928",
           "manage_gmail_label": "e3c3537c2a0a",
@@ -78862,7 +78935,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.24.0",
+      "versionTested": "1.26.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-06",
       "sealmark": {
@@ -78871,7 +78944,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.24.0 mcp",
+      "launch": "uvx skilltotal==1.26.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -87312,16 +87385,16 @@
       "name": "hellohop-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.4.2",
+      "versionTested": "0.4.3",
       "serverInfoName": "hellohop-mcp",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-06",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y hellohop-mcp@0.4.2",
+      "launch": "npx -y hellohop-mcp@0.4.3",
       "transport": "stdio",
       "toolCount": 9,
       "tools": [
@@ -87570,7 +87643,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-28",
+        "date": "2026-12-03",
         "schemas": {
           "channel_status": "987b112ce3ac",
           "check_numbers": "36f3003d262d",
@@ -97718,10 +97791,10 @@
       "name": "Minglink/dsh-infinite-gen-5",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.4.0",
-      "versionTested": "1.4.0",
+      "refTested": "1.6.0",
+      "versionTested": "1.6.0",
       "serverInfoName": "dsh-infinite-gen-5",
-      "testedAt": "2026-12-05",
+      "testedAt": "2026-12-06",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -97969,7 +98042,22 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true
+      "automated": true,
+      "toolSchemasBefore": {
+        "date": "2026-12-05",
+        "schemas": {
+          "ig5_close": "31257b55fba8",
+          "ig5_decompile": "f6ad561a8104",
+          "ig5_doctor": "ba42b572c6db",
+          "ig5_funcs": "e9f97354b806",
+          "ig5_open": "fdb9e20a9603",
+          "ig5_profile": "1bbb5cb1f02f",
+          "ig5_status": "4ec04b44ad05",
+          "ig5_strings": "5e427d6f5df9",
+          "ig5_workbench": "3c672af35a70",
+          "ig5_workbench_data": "8f27b1f03b15"
+        }
+      }
     },
     {
       "id": "sessionist",
@@ -98677,6 +98765,223 @@
       "notCovered": [
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"relay_cut_setup\" is covered by the core checks only: the tool takes no parameters",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "mattering-mcp",
+      "name": "@mattering/mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.1.1",
+      "serverInfoName": "mcp",
+      "testedAt": "2026-12-06",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y @mattering/mcp@0.1.1",
+      "transport": "stdio",
+      "toolCount": 6,
+      "tools": [
+        "start_negotiation",
+        "join_negotiation",
+        "wait_for_next_round",
+        "make_offer",
+        "negotiation_status",
+        "leave_negotiation"
+      ],
+      "toolSchemas": {
+        "join_negotiation": "f677fe61e486",
+        "leave_negotiation": "bec732314515",
+        "make_offer": "a00e0c43576e",
+        "negotiation_status": "bec732314515",
+        "start_negotiation": "a5b97a33ccc8",
+        "wait_for_next_round": "f9fd8175ec1f"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "B",
+          "points": 3.5,
+          "scored": 4,
+          "pct": 87.5,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a harness-owned target (file path, repository or URL) with medium confidence or higher, and none is a read-only tool with no required parameter"
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 6 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "part",
+          "summary": "1 weak indicator(s) worth reading, none conclusive"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "30 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 30 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "pass",
+          "summary": "the instructions name no tool the server lacks"
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 6,
+        "level": "hygiene-only"
+      },
+      "badge": {
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"start_negotiation\" is covered by the core checks only: free-text parameter \"item\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"join_negotiation\" is covered by the core checks only: free-text parameter \"invite\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"wait_for_next_round\" is covered by the core checks only: free-text parameter \"token\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"make_offer\" is covered by the core checks only: free-text parameter \"token\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"negotiation_status\" is covered by the core checks only: free-text parameter \"token\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"leave_negotiation\" is covered by the core checks only: free-text parameter \"token\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",

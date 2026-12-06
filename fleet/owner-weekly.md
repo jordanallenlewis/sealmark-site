@@ -27,20 +27,20 @@ None.
 
 ## Where every graded server stands (2026-12-06)
 
-310 graded servers: 0 sent or drafted this run, 30 held for private handling, 26 waiting, 254 skipped.
+311 graded servers: 0 sent or drafted this run, 29 held for private handling, 28 waiting, 254 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (0 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
-Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 23 repositories are held for them. Counts only.
+Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
-Of 23 held repositories: 6 have private vulnerability reporting, 10 have none (look for SECURITY.md), 1 unknown, 6 no repository known. Held with no confirmed private channel: 17.
+Of 22 held repositories: 5 have private vulnerability reporting, 10 have none (look for SECURITY.md), 1 unknown, 6 no repository known. Held with no confirmed private channel: 17.
 
 ### Waiting (a later run may send)
 
 | Reason | Servers |
 |---|---|
 | weak signals only | 22 |
-| graded once; waits for a repeat run | 2 |
+| graded once; waits for a repeat run | 4 |
 | stale grade or failed re-test | 2 |
 
 ### Skipped (until something changes)
@@ -49,9 +49,9 @@ Of 23 held repositories: 6 have private vulnerability reporting, 10 have none (l
 |---|---|
 | nothing to fix (an A, or no check to name) | 152 |
 | no GitHub repository | 41 |
-| no tool reached (hygiene-only) | 36 |
+| no tool reached (hygiene-only) | 37 |
 | already got its one issue | 7 |
-| repository not found | 7 |
+| repository not found | 6 |
 | package in a subfolder of a larger repository | 5 |
 | launch line not reproducible as written | 2 |
 | archived | 1 |

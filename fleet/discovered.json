@@ -1678,5 +1678,11 @@
     "name": "relay-cut-mcp",
     "ecosystem": "npm",
     "launch": "npx -y relay-cut-mcp@0.1.0"
+  },
+  {
+    "id": "mattering-mcp",
+    "name": "@mattering/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @mattering/mcp@0.1.1"
   }
 ]
