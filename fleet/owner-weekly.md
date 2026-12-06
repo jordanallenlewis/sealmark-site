@@ -1,6 +1,6 @@
 # Owner notices: week of 2026-11-30
 
-Written by `fleet/notify-owners.mjs` on 2026-12-05. "Last 7 days" is 2026-11-29 to 2026-12-05.
+Written by `fleet/notify-owners.mjs` on 2026-12-06. "Last 7 days" is 2026-11-30 to 2026-12-06.
 
 | | Last 7 days | All time |
 |---|---|---|
@@ -25,9 +25,9 @@ None.
 
 None.
 
-## Where every graded server stands (2026-12-05)
+## Where every graded server stands (2026-12-06)
 
-309 graded servers: 0 sent or drafted this run, 30 held for private handling, 26 waiting, 253 skipped.
+309 graded servers: 0 sent or drafted this run, 30 held for private handling, 27 waiting, 252 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (0 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
@@ -39,15 +39,15 @@ Of 23 held repositories: 6 have private vulnerability reporting, 10 have none (l
 
 | Reason | Servers |
 |---|---|
-| weak signals only | 23 |
+| weak signals only | 22 |
+| stale grade or failed re-test | 3 |
 | graded once; waits for a repeat run | 2 |
-| stale grade or failed re-test | 1 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 151 |
+| nothing to fix (an A, or no check to name) | 150 |
 | no GitHub repository | 41 |
 | no tool reached (hygiene-only) | 36 |
 | already got its one issue | 7 |

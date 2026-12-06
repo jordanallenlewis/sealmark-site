@@ -1,17 +1,45 @@
 {
   "count": 159,
   "byReason": {
-    "exited-no-error": 66,
-    "initialize-timeout": 15,
-    "dependency-resolution": 30,
-    "bad-launch": 14,
-    "needs-credentials": 15,
     "missing-runtime": 11,
+    "exited-no-error": 66,
+    "initialize-timeout": 16,
+    "needs-credentials": 15,
+    "dependency-resolution": 29,
+    "bad-launch": 14,
     "not-mcp-server": 2,
     "needs-service": 3,
     "unknown": 3
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.42",
+      "lastTried": "2026-12-06",
+      "attempts": 44,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.9",
+      "lastTried": "2026-12-06",
+      "attempts": 44,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.9.4",
+      "lastTried": "2026-12-06",
+      "attempts": 31,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "vargai-mcp",
+      "version": "0.20.0",
+      "lastTried": "2026-12-06",
+      "attempts": 3,
+      "reason": "needs-credentials"
+    },
     {
       "id": "agentutility-mcp-rollforge",
       "version": "0.1.5",
@@ -55,13 +83,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.8",
-      "lastTried": "2026-12-05",
-      "attempts": 43,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "marker-inc-korea-autorag",
       "version": "2.16.4",
       "lastTried": "2026-12-05",
@@ -88,13 +109,6 @@
       "lastTried": "2026-12-05",
       "attempts": 12,
       "reason": "bad-launch"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.7.16",
-      "lastTried": "2026-12-05",
-      "attempts": 30,
-      "reason": "dependency-resolution"
     },
     {
       "id": "xbrlkit",
@@ -263,13 +277,6 @@
       "lastTried": "2026-12-03",
       "attempts": 6,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.41",
-      "lastTried": "2026-12-03",
-      "attempts": 43,
-      "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -466,13 +473,6 @@
       "lastTried": "2026-12-03",
       "attempts": 2,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "vargai-mcp",
-      "version": "0.9.0",
-      "lastTried": "2026-12-03",
-      "attempts": 2,
-      "reason": "needs-credentials"
     },
     {
       "id": "veyora",
