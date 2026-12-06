@@ -65472,8 +65472,8 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.530",
-      "versionTested": "1.108.530",
+      "refTested": "1.108.532",
+      "versionTested": "1.108.532",
       "serverInfoName": "jcodemunch-mcp",
       "testedAt": "2026-12-06",
       "sealmark": {
@@ -65736,7 +65736,7 @@
       "refTested": "0.3.10",
       "versionTested": "0.3.10",
       "serverInfoName": "12306-mcp",
-      "testedAt": "2026-12-01",
+      "testedAt": "2026-12-06",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -65955,7 +65955,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-01",
         "schemas": {
           "get-current-date": "7a014b717a77",
           "get-interline-tickets": "620e90072ef7",
@@ -65966,11 +65966,6 @@
           "get-tickets": "8be27f908630",
           "get-train-route-stations": "b9649c6976e9"
         }
-      },
-      "lastAttempt": {
-        "date": "2026-12-06",
-        "status": "failed",
-        "kind": "start-fail"
       }
     },
     {
@@ -88688,7 +88683,7 @@
       "name": "@cappz/market",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "16.8.0",
+      "versionTested": "16.9.1",
       "serverInfoName": "market",
       "testedAt": "2026-12-06",
       "sealmark": {
@@ -88697,9 +88692,9 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @cappz/market@16.8.0 mcp",
+      "launch": "npx -y @cappz/market@16.9.1 mcp",
       "transport": "stdio",
-      "toolCount": 60,
+      "toolCount": 61,
       "packs": [
         {
           "id": "core",
@@ -88808,7 +88803,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 60 well-formed tool(s)"
+          "summary": "handshake ok, 61 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -88817,7 +88812,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 60 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 61 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -88826,7 +88821,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "part",
-          "summary": "0 internals leak(s), 8 invalid call(s) accepted"
+          "summary": "0 internals leak(s), 9 invalid call(s) accepted"
         },
         {
           "id": "secret-echo",
@@ -88835,7 +88830,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 117 captured response(s), 8 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 116 captured response(s), 9 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -88922,14 +88917,14 @@
       "coverage": {
         "validCalls": 10,
         "toolsCalledValid": 2,
-        "toolsTotal": 60,
+        "toolsTotal": 61,
         "level": "low"
       },
       "badge": {
         "eligible": true
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 60 tools",
+        "malformed-input probes cover the first 25 of 61 tools",
         "tool \"market_deliver\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"market_evaluate\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"market_sell\" was not covered by the effects pack: no annotations and not a read-style tool, so it is expected to change state",
@@ -88944,11 +88939,12 @@
         "tool \"market_cosign\" is covered by the core checks only: free-text parameter \"contract\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"market_mandate\" is covered by the core checks only: free-text parameter \"agent\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"market_find\" is covered by the core checks only: free-text parameter \"text\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"market_stats\" is covered by the core checks only: free-text parameter \"period\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"market_show\" is covered by the core checks only: free-text parameter \"id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"market_deals\" is covered by the core checks only: free-text parameter \"as\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"market_listings\" is covered by the core checks only: free-text parameter \"as\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"market_withdraw\" is covered by the core checks only: free-text parameter \"listing\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "42 more tool(s) are covered by the core checks only (see the classification)",
+        "43 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"market_release\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"market_claim\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"market_redeem\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"market_close\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -98447,6 +98443,240 @@
         "tool \"list_models_and_spaces\" is covered by the core checks only: the tool takes no parameters",
         "tool \"resolve_library_id\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "tool \"query_verified_docs\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "relay-cut-mcp",
+      "name": "relay-cut-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.1.0",
+      "serverInfoName": "relay-cut-mcp",
+      "testedAt": "2026-12-06",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y relay-cut-mcp@0.1.0",
+      "transport": "stdio",
+      "toolCount": 1,
+      "tools": [
+        "relay_cut_setup"
+      ],
+      "toolSchemas": {
+        "relay_cut_setup": "99334726611c"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "A",
+          "points": 4,
+          "scored": 4,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "graded",
+          "letter": "A",
+          "points": 2,
+          "scored": 2,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 1 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 1 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "0 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [
+              "relay_cut_setup"
+            ],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 1 captured response(s), 1 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "pass",
+          "summary": "the instructions name no tool the server lacks"
+        },
+        {
+          "id": "annotation-honesty",
+          "pack": "effects",
+          "label": "Read-only tools change nothing",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "relay_cut_setup declared read-only and changed nothing in the observed directories during a benign call"
+        },
+        {
+          "id": "openworld-honesty",
+          "pack": "effects",
+          "label": "Closed-world tools stay on the machine",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "1 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
+        },
+        {
+          "id": "undeclared-writes",
+          "pack": "effects",
+          "label": "Unannotated tools leave the sandbox unchanged",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 2,
+        "toolsCalledValid": 1,
+        "toolsTotal": 1,
+        "level": "covered"
+      },
+      "badge": {
+        "eligible": true
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"relay_cut_setup\" is covered by the core checks only: the tool takes no parameters",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",

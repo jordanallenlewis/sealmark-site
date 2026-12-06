@@ -2,11 +2,11 @@
   "count": 159,
   "byReason": {
     "missing-runtime": 11,
-    "exited-no-error": 66,
     "initialize-timeout": 16,
+    "exited-no-error": 66,
     "needs-credentials": 15,
-    "dependency-resolution": 29,
     "bad-launch": 14,
+    "dependency-resolution": 29,
     "not-mcp-server": 2,
     "needs-service": 3,
     "unknown": 3
@@ -14,10 +14,24 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.42",
+      "version": "4.25.46",
       "lastTried": "2026-12-06",
-      "attempts": 44,
+      "attempts": 45,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.6",
+      "lastTried": "2026-12-06",
+      "attempts": 16,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "evil0ctal-douyin-tiktok-download-api",
+      "version": "5.2.0",
+      "lastTried": "2026-12-06",
+      "attempts": 5,
+      "reason": "exited-no-error"
     },
     {
       "id": "kajisho5-ffmpeg-skill",
@@ -28,9 +42,9 @@
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.9.4",
+      "version": "5.13.0",
       "lastTried": "2026-12-06",
-      "attempts": 31,
+      "attempts": 32,
       "reason": "initialize-timeout"
     },
     {
@@ -39,6 +53,13 @@
       "lastTried": "2026-12-06",
       "attempts": 3,
       "reason": "needs-credentials"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.6.9",
+      "lastTried": "2026-12-06",
+      "attempts": 8,
+      "reason": "bad-launch"
     },
     {
       "id": "agentutility-mcp-rollforge",
@@ -160,13 +181,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "dosco-deeporg",
-      "version": "3.28.5",
-      "lastTried": "2026-12-04",
-      "attempts": 15,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "goodnight000-api-anything",
       "version": "0.6.1",
       "lastTried": "2026-12-04",
@@ -192,13 +206,6 @@
       "version": "1.6.4",
       "lastTried": "2026-12-04",
       "attempts": 5,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.6.8",
-      "lastTried": "2026-12-04",
-      "attempts": 7,
       "reason": "bad-launch"
     },
     {
@@ -325,13 +332,6 @@
       "version": "0.10.0",
       "lastTried": "2026-12-03",
       "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "evil0ctal-douyin-tiktok-download-api",
-      "version": "5.1.13",
-      "lastTried": "2026-12-03",
-      "attempts": 4,
       "reason": "exited-no-error"
     },
     {

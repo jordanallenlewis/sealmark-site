@@ -1672,5 +1672,11 @@
     "name": "@voxell/forge-mcp",
     "ecosystem": "npm",
     "launch": "npx -y @voxell/forge-mcp@0.2.1"
+  },
+  {
+    "id": "relay-cut-mcp",
+    "name": "relay-cut-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y relay-cut-mcp@0.1.0"
   }
 ]
