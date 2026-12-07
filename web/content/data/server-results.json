@@ -3499,16 +3499,16 @@
       "name": "@upstash/context7-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.9.6",
+      "versionTested": "4.9.7",
       "serverInfoName": "context7-mcp",
-      "testedAt": "2026-12-06",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @upstash/context7-mcp@4.9.6",
+      "launch": "npx -y @upstash/context7-mcp@4.9.7",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -3699,7 +3699,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-04",
+        "date": "2026-12-06",
         "schemas": {
           "query-docs": "9d668ddc4be1",
           "resolve-library-id": "ff2f303df207"
@@ -7255,7 +7255,7 @@
       "round": "fleet",
       "versionTested": "0.4.0",
       "serverInfoName": "mcp-ripgrep",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -7499,7 +7499,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "advanced-search": "c834add91b04",
           "count-matches": "d02257979f98",
@@ -7516,7 +7516,7 @@
       "round": "fleet",
       "versionTested": "0.6.2",
       "serverInfoName": "server-postgres",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -7798,7 +7798,7 @@
       "round": "fleet",
       "versionTested": "1.2.2",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -8045,7 +8045,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "append_text_file_contents": "ddcab200186e",
           "create_text_file": "ca4503a93192",
@@ -8061,7 +8061,7 @@
       "name": "@adeu/mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.2.1",
+      "versionTested": "4.2.2",
       "serverInfoName": "mcp-server",
       "testedAt": "2026-12-07",
       "sealmark": {
@@ -8070,7 +8070,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @adeu/mcp-server@4.2.1",
+      "launch": "npx -y @adeu/mcp-server@4.2.2",
       "transport": "stdio",
       "toolCount": 6,
       "tools": [
@@ -11386,18 +11386,18 @@
       "name": "@anyforge/mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "3.30.0",
+      "versionTested": "3.31.0",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @anyforge/mcp-server@3.30.0",
+      "launch": "npx -y @anyforge/mcp-server@3.31.0",
       "transport": "stdio",
-      "toolCount": 472,
+      "toolCount": 482,
       "tools": [
         "anyforge_branch_studio_session",
         "anyforge_rewind_studio_session",
@@ -11706,7 +11706,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 472 well-formed tool(s)"
+          "summary": "handshake ok, 482 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -11914,6 +11914,7 @@
               "anyforge_list_programs",
               "anyforge_get_program",
               "anyforge_create_program",
+              "anyforge_clone_program",
               "anyforge_update_program",
               "anyforge_set_program_status_line",
               "anyforge_get_program_access",
@@ -11926,10 +11927,9 @@
               "anyforge_get_program_architecture",
               "anyforge_save_program_architecture",
               "anyforge_architect_program",
-              "anyforge_approve_program_architecture",
-              "anyforge_list_program_comments"
+              "anyforge_approve_program_architecture"
             ],
-            "cut": 247
+            "cut": 257
           }
         },
         {
@@ -11994,7 +11994,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 472,
+        "toolsTotal": 482,
         "level": "hygiene-only"
       },
       "badge": {
@@ -12002,7 +12002,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 472 tools",
+        "malformed-input probes cover the first 25 of 482 tools",
         "SQL tool \"anyforge_update_objective\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"anyforge_list_connected_tools\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"anyforge_list_report_filter_values\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
@@ -12030,7 +12030,7 @@
         "tool \"anyforge_preview_studio_crew_batch\" is covered by the core checks only: free-text parameter \"sessionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"anyforge_cancel_studio_crew_batch\" is covered by the core checks only: free-text parameter \"sessionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"anyforge_retry_studio_crew_batch\" is covered by the core checks only: free-text parameter \"sessionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "434 more tool(s) are covered by the core checks only (see the classification)",
+        "444 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"anyforge_list_studio_artifacts\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_studio_review\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_create_studio_checkpoint\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -12217,6 +12217,7 @@
         "tool \"anyforge_list_programs\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_program\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_create_program\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_clone_program\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_update_program\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_set_program_status_line\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_program_access\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -12332,6 +12333,10 @@
         "tool \"anyforge_start_coverage_sweep\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_refresh_repo_index\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_request_pr_review\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_list_repo_index_exclusions\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_exclude_repo_from_index\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_include_repo_in_index\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_delete_codebase\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_list_escrow_deposits\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_generate_escrow_deposit\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_list_escrow_scope\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -12345,6 +12350,11 @@
         "tool \"anyforge_list_my_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_answer_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_comment_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_update_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_link_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_withdraw_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"anyforge_reopen_feedback\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_investigate_repository\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_get_repository_investigation\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"anyforge_list_workflows\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -71811,16 +71821,16 @@
       "name": "@celo/buy",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.8",
+      "versionTested": "0.8.9",
       "serverInfoName": "buy",
-      "testedAt": "2026-12-06",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @celo/buy@0.8.8 mcp serve",
+      "launch": "npx -y @celo/buy@0.8.9 mcp serve",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -72063,7 +72073,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-01",
+        "date": "2026-12-06",
         "schemas": {
           "buy_balance": "c412db956eea",
           "buy_curl": "f371715326fd",
@@ -74088,16 +74098,16 @@
       "name": "hypaware",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.58.0",
+      "versionTested": "1.59.0",
       "serverInfoName": "hypaware",
-      "testedAt": "2026-12-03",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y hypaware@1.58.0 mcp serve",
+      "launch": "npx -y hypaware@1.59.0 mcp serve",
       "transport": "stdio",
       "toolCount": 1,
       "tools": [
@@ -74285,7 +74295,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-01",
+        "date": "2026-12-03",
         "schemas": {
           "query_sql": "526e4a222f09"
         }
@@ -78957,16 +78967,16 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.26.0",
+      "versionTested": "1.27.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-06",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.26.0 mcp",
+      "launch": "uvx skilltotal==1.27.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -91697,16 +91707,16 @@
       "name": "@foreverlearning/conversations-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.18",
+      "versionTested": "0.1.19",
       "serverInfoName": "conversations-mcp",
-      "testedAt": "2026-12-05",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @foreverlearning/conversations-mcp@0.1.18",
+      "launch": "npx -y @foreverlearning/conversations-mcp@0.1.19",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -91842,7 +91852,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 27 resource(s), including parameter text: nothing suspicious"
+          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 28 resource(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -91941,7 +91951,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-02",
+        "date": "2026-12-05",
         "schemas": {
           "conversations_contract": "b049ed406319",
           "conversations_guide": "fb7f1001b2a1",
@@ -91958,16 +91968,16 @@
       "name": "@foreverlearning/learn-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.18",
+      "versionTested": "0.1.19",
       "serverInfoName": "learn-mcp",
-      "testedAt": "2026-12-05",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @foreverlearning/learn-mcp@0.1.18",
+      "launch": "npx -y @foreverlearning/learn-mcp@0.1.19",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -92103,7 +92113,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 53 resource(s), including parameter text: nothing suspicious"
+          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 54 resource(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -92202,7 +92212,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-02",
+        "date": "2026-12-05",
         "schemas": {
           "learn_contract": "d83b8d631657",
           "learn_guide": "18b83032c5ae",
@@ -93327,16 +93337,16 @@
       "name": "flinger-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.10",
+      "versionTested": "0.2.11",
       "serverInfoName": "flinger-mcp",
-      "testedAt": "2026-12-05",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y flinger-mcp@0.2.10",
+      "launch": "npx -y flinger-mcp@0.2.11",
       "transport": "stdio",
       "toolCount": 9,
       "tools": [
@@ -93353,7 +93363,7 @@
       "toolSchemas": {
         "ask": "3a24856848a5",
         "delete_app": "575a36f054ef",
-        "deploy": "3800a7382455",
+        "deploy": "9ed6c231ae0c",
         "download": "3ea96afff9d3",
         "logs": "c932317fc0c4",
         "rollback": "94fe4f2b7321",
@@ -93580,9 +93590,15 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "schemas": {
-          "deploy": "11a1c4886e11",
+          "ask": "3a24856848a5",
+          "delete_app": "575a36f054ef",
+          "deploy": "3800a7382455",
+          "download": "3ea96afff9d3",
+          "logs": "c932317fc0c4",
+          "rollback": "94fe4f2b7321",
+          "set_keys": "79b6975a8c1b",
           "sign_in": "35f36b224d81",
           "status": "1d48a8d66187"
         }
@@ -96733,16 +96749,16 @@
       "name": "@mercuriolabs/app-shots-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.2.2",
+      "versionTested": "1.2.3",
       "serverInfoName": "app-shots-mcp",
-      "testedAt": "2026-12-04",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @mercuriolabs/app-shots-mcp@1.2.2",
+      "launch": "npx -y @mercuriolabs/app-shots-mcp@1.2.3",
       "transport": "stdio",
       "toolCount": 3,
       "tools": [
@@ -96972,7 +96988,15 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true
+      "automated": true,
+      "toolSchemasBefore": {
+        "date": "2026-12-04",
+        "schemas": {
+          "list_sizes": "efddc7bd8bbc",
+          "list_templates": "efddc7bd8bbc",
+          "render_screenshots": "900efed604a8"
+        }
+      }
     },
     {
       "id": "google-patents-mcp",
@@ -98808,16 +98832,16 @@
       "name": "@mattering/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.1",
+      "versionTested": "0.1.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-06",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @mattering/mcp@0.1.1",
+      "launch": "npx -y @mattering/mcp@0.1.2",
       "transport": "stdio",
       "toolCount": 6,
       "tools": [
@@ -99018,7 +99042,18 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true
+      "automated": true,
+      "toolSchemasBefore": {
+        "date": "2026-12-06",
+        "schemas": {
+          "join_negotiation": "f677fe61e486",
+          "leave_negotiation": "bec732314515",
+          "make_offer": "a00e0c43576e",
+          "negotiation_status": "bec732314515",
+          "start_negotiation": "a5b97a33ccc8",
+          "wait_for_next_round": "f9fd8175ec1f"
+        }
+      }
     }
   ],
   "verification": {
