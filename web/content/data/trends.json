@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "total": {
     "trackedWithGrade": 311,
     "everFailedOnly": 160
@@ -7,9 +7,9 @@
   "byVersion": [
     {
       "version": "pre-1.0 (unrecorded)",
-      "servers": 244,
+      "servers": 245,
       "graded": 214,
-      "failed": 861,
+      "failed": 871,
       "letters": {
         "B": 33,
         "A": 106,
@@ -17,7 +17,7 @@
         "D": 26
       },
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     },
     {
       "version": "0.3.0",
@@ -49,17 +49,17 @@
     {
       "version": "1.0.1",
       "servers": 310,
-      "graded": 1853,
+      "graded": 1929,
       "failed": 0,
       "letters": {
-        "B": 524,
-        "A": 1095,
-        "C": 18,
-        "D": 144,
-        "F": 72
+        "B": 540,
+        "A": 1140,
+        "C": 20,
+        "D": 149,
+        "F": 80
       },
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-07"
     }
   ],
   "moves": [
@@ -80,9 +80,9 @@
     {
       "from": "1.0.0",
       "to": "1.0.1",
-      "improved": 6,
+      "improved": 7,
       "regressed": 4,
-      "unchanged": 201
+      "unchanged": 200
     }
   ]
 }

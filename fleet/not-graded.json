@@ -2,22 +2,57 @@
   "count": 160,
   "byReason": {
     "missing-runtime": 11,
-    "unknown": 4,
-    "initialize-timeout": 17,
+    "dependency-resolution": 29,
     "exited-no-error": 66,
+    "initialize-timeout": 16,
+    "unknown": 4,
     "bad-launch": 14,
     "needs-credentials": 15,
-    "dependency-resolution": 28,
     "not-mcp-server": 2,
     "needs-service": 3
   },
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.50",
-      "lastTried": "2026-12-06",
-      "attempts": 46,
+      "version": "4.25.52",
+      "lastTried": "2026-12-07",
+      "attempts": 47,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "d4vinci-scrapling",
+      "version": "0.5.3",
+      "lastTried": "2026-12-07",
+      "attempts": 3,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "evalstate-fast-agent",
+      "version": "0.10.80",
+      "lastTried": "2026-12-07",
+      "attempts": 6,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.11",
+      "lastTried": "2026-12-07",
+      "attempts": 45,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.84.1",
+      "lastTried": "2026-12-07",
+      "attempts": 24,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.14.2",
+      "lastTried": "2026-12-07",
+      "attempts": 34,
+      "reason": "dependency-resolution"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -48,13 +83,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.9",
-      "lastTried": "2026-12-06",
-      "attempts": 44,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "positif-ai",
       "version": "0.6.0",
       "lastTried": "2026-12-06",
@@ -69,24 +97,10 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.83.0",
-      "lastTried": "2026-12-06",
-      "attempts": 23,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "samanhappy-mcphub",
       "version": "1.3.7",
       "lastTried": "2026-12-06",
       "attempts": 13,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.13.1",
-      "lastTried": "2026-12-06",
-      "attempts": 33,
       "reason": "initialize-timeout"
     },
     {
@@ -564,20 +578,6 @@
       "lastTried": "2026-12-01",
       "attempts": 1,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "d4vinci-scrapling",
-      "version": "0.5.2",
-      "lastTried": "2026-11-30",
-      "attempts": 2,
-      "reason": "dependency-resolution"
-    },
-    {
-      "id": "evalstate-fast-agent",
-      "version": "0.10.72",
-      "lastTried": "2026-11-30",
-      "attempts": 5,
-      "reason": "exited-no-error"
     },
     {
       "id": "supposing",

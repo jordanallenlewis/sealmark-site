@@ -3239,3 +3239,89 @@
 {"id":"skilltotal","version":"1.26.0","sealmark":"1.0.1","testedAt":"2026-12-06","status":"ok","worst":"D","packs":{"core":"D","effects":"A"}}
 {"id":"spideriq-mcp-publish","version":"1.47.0","sealmark":"1.0.1","testedAt":"2026-12-06","status":"ok","worst":"B","packs":{"core":"B"}}
 {"id":"taylorwilsdon-google-workspace-mcp","version":"2.9.0","sealmark":"1.0.1","testedAt":"2026-12-06","status":"ok","worst":"D","packs":{"core":"B","effects":"D"}}
+{"id":"aamio","version":"0.8.6","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"achromat-ai-mcp-server","version":"0.1.6","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"adeu-mcp-server","version":"4.2.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"agent-infra-fs","version":"1.2.29","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"B","fs":"F"}}
+{"id":"agent-tools-mcp","version":"0.5.3","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"airbnb","version":"0.3.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"apiguru-mcp","version":"1.1.73","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"appscreen-mcp","version":"0.30.5","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"arxiv","version":"0.8.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"atilaahmettaner-tradingmcp","version":"0.8.0","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 39 packages in 17ms | An executable named `tradingview-mcp` is not provided by package `tradingmcp`. | The following executables are available: | - tradingmcp)."}
+{"id":"atilaahmettaner-tradingview-mcp","version":"0.8.0","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 39 packages in 18ms | An executable named `tradingview-mcp` is not provided by package `tradingmcp`. | The following executables are available: | - tradingmcp)."}
+{"id":"bootpay-mcp","version":"2.21.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"callmcp-server","version":"0.1.5","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"casama-mcp","version":"0.2.3","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"chrisryugj-kordoc","version":"4.25.52","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"chronary-mcp","version":"1.8.6","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"constile-mcp","version":"0.1.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"A","net":"F"}}
+{"id":"cresva-mcp-server","version":"2.5.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"cyanheads-fs","version":"1.0.4","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"D","packs":{"core":"A","fs":"D"}}
+{"id":"d4vinci-scrapling","version":"0.5.3","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr:     raise ModuleNotFoundError( |         \"You need to install scrapling with any of the extras to enable Shell commands. See: https://scrapling.readthedocs.io/en/latest/#installation\" |     ) from e | ModuleNotFoundError: You need to install scrapling with any of the extras to enable Shell commands. See: https://scrapling.readthedocs.io/en/latest/#installation)."}
+{"id":"dbhub","version":"2.1.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"A","db":"F"}}
+{"id":"dealmonitor-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"devglow-mcp","version":"1.8.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"devicemock","version":"0.3.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"D","packs":{"core":"A","effects":"D"}}
+{"id":"dinglebear-synapse","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"dinglebear-yarr","version":"2.2.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"duckdb-mcp","version":"1.1.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"duckduckgo","version":"0.7.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","net":"A"}}
+{"id":"elicitly","version":"0.8.10","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"evalstate-fast-agent","version":"0.10.80","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr:  Downloaded pillow |  Downloaded pydantic-monty-runtime |       Built fast-agent-mcp @ git+https://github.com/evalstate/fast-agent@{sha} | Installed 132 packages in 133ms)."}
+{"id":"executeautomation-db","version":"1.1.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"B","sqlite":"F"}}
+{"id":"fetch-mcp","version":"0.0.5","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"A","net":"F"}}
+{"id":"fluxygram-mcp","version":"0.3.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"flydocs-cli","version":"1.3.48","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"git-mcp-py","version":"0.2.5","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"henkey-postgres","version":"1.0.7","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"D","packs":{"core":"B","db":"D"}}
+{"id":"huddoai","version":"1.0.0","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"insightsocial","version":"0.3.9","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"ipforai-mcp","version":"0.2.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"kadal-store","version":"0.1.3","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"kadmo-cli","version":"0.7.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"kajisho5-ffmpeg-skill","version":"4.40.11","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"kane-beam","version":"0.1.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"kazuph-fetch","version":"1.6.4","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","net":"A"}}
+{"id":"keenable-mcp","version":"0.1.4","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"keepstateai-cli","version":"0.1.54","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"D","packs":{"core":"D"}}
+{"id":"kellian-mcp","version":"1.0.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"kloudy","version":"1.0.8","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"knowledge-graph","version":"1.0.7","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"llmbenchmark-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"mcp-church","version":"1.0.3","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"mcp-sqlite","version":"1.0.9","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"A","sqlite":"F"}}
+{"id":"memcell","version":"2.2.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"memeboat-mcp","version":"0.4.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"motherduck","version":"1.1.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"mroffice-mcp","version":"0.2.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"nauro","version":"1.23.4","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"nove-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"oddessentials-agent-guild","version":"1.35.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"overwing-mcp","version":"0.16.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"poppy-memory","version":"0.4.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"postgres-mcp","version":"0.3.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"A","db":"F"}}
+{"id":"rechtssysteem-ai-rechtssysteem-mcp","version":"0.3.2","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"ruvnet-ruflo","version":"3.84.1","testedAt":"2026-12-07","status":"failed","error":"the server did not answer initialize within 60 s (--connect-timeout). The first start of an npx or uvx server downloads it: run the command once by hand, pin the version, or raise the limit."}
+{"id":"samuelgursky-davinci-resolve-mcp","version":"5.14.2","testedAt":"2026-12-07","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.19.1 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"satohub-kit","version":"0.1.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"shiplightai-mcp","version":"0.3.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"shiwake-ai-mcp","version":"1.1.8","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"smartclip-mcp","version":"1.7.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"C","packs":{"core":"C"}}
+{"id":"sqlite","version":"2025.4.25","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"D","packs":{"core":"A","sqlite":"D"}}
+{"id":"srift-transfer","version":"4.4.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"statuz-cli","version":"2.4.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"storkai","version":"2.3.3","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"talix-stubs","version":"0.6.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"telbase","version":"1.0.8","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"testivai-mcp","version":"0.9.5","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"toolaby","version":"1.18.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"uarpie","version":"0.3.23","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"usestring-mcp","version":"1.6.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"vaaya-mcp","version":"0.8.3","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"C","packs":{"core":"C"}}
+{"id":"veriql-mcp","version":"1.5.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"wilm-ai-wilma-cli","version":"2.5.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"withparallel-google-ads-audit","version":"0.1.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"workpods-agent-ready","version":"0.1.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"F","packs":{"core":"A","net":"F","effects":"A"}}
+{"id":"workpods-local-seo","version":"1.0.1","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"zolva-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-07","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}

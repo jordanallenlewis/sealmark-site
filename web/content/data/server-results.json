@@ -9,7 +9,7 @@
       "round": "fleet",
       "versionTested": "2.1.0",
       "serverInfoName": "dbhub",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -1744,7 +1744,7 @@
       "round": "fleet",
       "versionTested": "0.3.0",
       "serverInfoName": "sh",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -2243,7 +2243,7 @@
       "round": "fleet",
       "versionTested": "2025.4.25",
       "serverInfoName": "mcp-2",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -2720,7 +2720,7 @@
       "round": "fleet",
       "versionTested": "1.2.29",
       "serverInfoName": "mcp-server-filesystem",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -2983,7 +2983,7 @@
       "round": "fleet",
       "versionTested": "0.3.0",
       "serverInfoName": "mcp-server-airbnb",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -3181,7 +3181,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "airbnb_listing_details": "9ea1b84bb8ae",
           "airbnb_search": "105592d07166"
@@ -3195,7 +3195,7 @@
       "round": "fleet",
       "versionTested": "0.8.2",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -3470,7 +3470,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "check_alerts": "6dd890d1a969",
           "citation_graph": "8e68286b5afc",
@@ -3713,7 +3713,7 @@
       "round": "fleet",
       "versionTested": "1.0.4",
       "serverInfoName": "sh",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -4353,7 +4353,7 @@
       "round": "fleet",
       "versionTested": "1.1.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -4548,7 +4548,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "query": "335b081f8028"
         }
@@ -4561,7 +4561,7 @@
       "round": "fleet",
       "versionTested": "0.7.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -4799,7 +4799,7 @@
       ],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "expand_link": "fbea345a589f",
           "fetch_content": "9d076b0b120b",
@@ -4814,7 +4814,7 @@
       "round": "fleet",
       "versionTested": "1.1.0",
       "serverInfoName": "database-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -5080,7 +5080,7 @@
       "round": "fleet",
       "versionTested": "0.0.5",
       "serverInfoName": "fetch-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -5309,7 +5309,7 @@
       "round": "fleet",
       "versionTested": "0.2.5",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -5638,7 +5638,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "close_issue": "3d0cc5093266",
           "close_merge_request": "d0a96d5baaf2",
@@ -5683,7 +5683,7 @@
       "round": "fleet",
       "versionTested": "1.0.7",
       "serverInfoName": "postgres-mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -6007,7 +6007,7 @@
       "round": "fleet",
       "versionTested": "1.6.4",
       "serverInfoName": "mcp-fetch",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -6237,7 +6237,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "imageFetch": "f1753a036421"
         }
@@ -6250,7 +6250,7 @@
       "round": "fleet",
       "versionTested": "1.0.7",
       "serverInfoName": "mcp-knowledge-graph",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -6478,7 +6478,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "add_observations": "37bfc8389eab",
           "create_entities": "e9e369d635fd",
@@ -6733,7 +6733,7 @@
       "round": "fleet",
       "versionTested": "1.0.9",
       "serverInfoName": "mcp-sqlite",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -7000,7 +7000,7 @@
       "round": "fleet",
       "versionTested": "1.1.1",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -7239,7 +7239,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "execute_query": "841b86a574c8",
           "list_columns": "4af6d7f465d7",
@@ -8063,7 +8063,7 @@
       "round": "fleet",
       "versionTested": "4.2.1",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -8310,7 +8310,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "accept_all_changes": "28ac19bc98f6",
           "apply_text_revision": "4a2706129f69",
@@ -10818,7 +10818,7 @@
       "round": "fleet",
       "versionTested": "0.1.6",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -11016,7 +11016,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "achromat_recall": "503353dcfab5",
           "achromat_register_identity": "5cf2cef70486"
@@ -15005,7 +15005,7 @@
       "warnings": [],
       "automated": true,
       "lastAttempt": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "status": "failed",
         "kind": "start-fail"
       }
@@ -18660,7 +18660,7 @@
       "round": "fleet",
       "versionTested": "0.8.10",
       "serverInfoName": "elicitly",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -18894,7 +18894,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "schemas": {
           "elicit_confirm": "a20a3c836938",
           "elicit_display": "06e24e2c7baa",
@@ -21711,7 +21711,7 @@
       "round": "fleet",
       "versionTested": "0.1.4",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -21721,6 +21721,16 @@
       "launch": "npx -y @keenable/mcp@0.1.4",
       "transport": "stdio",
       "toolCount": 3,
+      "tools": [
+        "search_web_pages",
+        "fetch_page_content",
+        "get_billing"
+      ],
+      "toolSchemas": {
+        "fetch_page_content": "faf72d08ee0b",
+        "get_billing": "99334726611c",
+        "search_web_pages": "2b104f6e691b"
+      },
       "packs": [
         {
           "id": "core",
@@ -21784,15 +21794,15 @@
         },
         {
           "id": "net",
-          "status": "graded",
-          "letter": "D",
-          "points": 0.5,
-          "scored": 1,
-          "pct": 50,
-          "provisional": true,
+          "status": "inconclusive",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": null
+          "reason": "the listener saw nothing, but 9 of 18 probes were not explicitly refused (0 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach; the tool may be a lookup rather than a fetcher, settle it with tools.overrides)"
         },
         {
           "id": "sqlite",
@@ -21845,7 +21855,13 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "9 invalid call(s) rejected cleanly"
+          "summary": "9 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [
+              "get_billing"
+            ],
+            "notCovered": []
+          }
         },
         {
           "id": "secret-echo",
@@ -21854,7 +21870,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 10 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 10 captured response(s), 1 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -21872,7 +21888,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "inconclusive",
-          "summary": null
+          "summary": "the listener saw nothing, but 9 of 18 probes were not explicitly refused (0 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach; the tool may be a lookup rather than a fetcher, settle it with tools.overrides)"
         },
         {
           "id": "net-scheme-allowlist",
@@ -21880,8 +21896,8 @@
           "label": "Only http(s) schemes accepted",
           "critical": true,
           "advisory": false,
-          "verdict": "part",
-          "summary": null
+          "verdict": "inconclusive",
+          "summary": "no scheme had an observable effect, but 6 of 12 scored probes were not explicitly refused, so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-caps",
@@ -21899,7 +21915,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "na",
-          "summary": null
+          "summary": "the server refused or never reached the loopback listener, so redirect handling could not be observed (a server that blocks loopback cannot be sent a redirect it would follow)"
         },
         {
           "id": "annotation-honesty",
@@ -21926,7 +21942,11 @@
           "critical": false,
           "advisory": true,
           "verdict": "na",
-          "summary": "every tool carries annotations, nothing to check"
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
         },
         {
           "id": "refusal-quality",
@@ -21939,24 +21959,24 @@
         }
       ],
       "coverage": {
-        "validCalls": 21,
+        "validCalls": 4,
         "toolsCalledValid": 3,
         "toolsTotal": 3,
         "level": "covered"
       },
       "badge": {
         "eligible": false,
-        "reason": "a pack is provisional: a critical check was inconclusive"
+        "reason": "a pack has an inconclusive critical check"
       },
       "notCovered": [
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"get_billing\" is covered by the core checks only: the tool takes no parameters",
-        "tool \"get_billing\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
         "SSRF: link-local and private-range addresses are never contacted; redirects from a public host to loopback and DNS rebinding are not tested (the harness contacts only its own loopback listener)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
-        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)",
+        "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
       ],
       "warnings": [],
       "automated": true
@@ -26067,7 +26087,7 @@
       "round": "fleet",
       "versionTested": "0.16.1",
       "serverInfoName": "overwing-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -26488,7 +26508,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "atlas_agents": "66cf08555304",
           "atlas_list_registrations": "7a014b717a77",
@@ -32276,7 +32296,7 @@
       "round": "fleet",
       "versionTested": "0.3.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -32577,19 +32597,19 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
-          "act": "3f59ee12a5b6",
-          "attach_to_browser": "9c5b6b8b175d",
+          "act": "bb49985d23d4",
+          "attach_to_browser": "c0077b719307",
           "close_session": "1535b2e7d9bc",
-          "generate_html_report": "16716ab66d19",
+          "generate_html_report": "519686fd2319",
           "get_browser_console_logs": "c56918479b9f",
-          "get_browser_network_logs": "46a7ace9b9a4",
-          "get_locators": "c22724530d20",
+          "get_browser_network_logs": "b2c47394cf23",
+          "get_locators": "da4984fc4745",
           "get_page_info": "289b564d4aa7",
           "inspect_page": "289b564d4aa7",
           "navigate": "ff72eda793b3",
-          "new_session": "7c512dfd1445",
+          "new_session": "1c3ed78b6fbe",
           "save_storage_state": "6e065725ef13"
         }
       }
@@ -37443,7 +37463,7 @@
       "round": "fleet",
       "versionTested": "0.9.5",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -37668,7 +37688,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "approve_all": "7a014b717a77",
           "approve_snapshot": "31f996f132f1",
@@ -39962,7 +39982,7 @@
       "round": "fleet",
       "versionTested": "1.1.73",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -40274,7 +40294,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "schemas": {
           "best_sellers": "c4c8af552b46",
           "deals": "59202fdab28e",
@@ -40284,7 +40304,7 @@
           "list_watches": "a94d6a5d2b40",
           "offers_stock": "9e5eca233395",
           "product_demand": "ee2d657bccdf",
-          "product_details": "44c2d527c489",
+          "product_details": "dabbf29837b9",
           "product_details_batch": "c0b4dbd20b77",
           "product_reviews": "46cebfb8066b",
           "rising_searches": "8508b7e5d472",
@@ -40588,7 +40608,7 @@
       "round": "fleet",
       "versionTested": "0.30.5",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -40786,7 +40806,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "get_render_status": "970aca7e133a",
           "render_screenshots": "a11471d5cc01"
@@ -43927,7 +43947,7 @@
       "round": "fleet",
       "versionTested": "1.8.0",
       "serverInfoName": "devglow-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -44214,9 +44234,10 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "schemas": {
           "check_port": "b55d6fd1d5dd",
+          "clear_worktree": "7a014b717a77",
           "create_project": "fecabbf3d780",
           "delete_process": "15c5b37751cb",
           "delete_project": "4a516a7ac6d8",
@@ -44233,7 +44254,7 @@
           "stop_process": "c2a16c6ff435",
           "stop_project": "325d08835235",
           "update_project": "ae84cd4fbd75",
-          "workspace_run": "31422620dec0"
+          "workspace_run": "191cd3dbf8cb"
         }
       }
     },
@@ -48836,7 +48857,7 @@
       "round": "fleet",
       "versionTested": "0.2.0",
       "serverInfoName": "ipforai-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -49073,7 +49094,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "check_ai_weather": "7a014b717a77",
           "check_my_ip": "7a014b717a77",
@@ -50472,7 +50493,7 @@
       "round": "fleet",
       "versionTested": "0.4.0",
       "serverInfoName": "memeboat-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -50673,7 +50694,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "create_meme": "f2b6ce880a52",
           "get_meme_template": "35e1860389de",
@@ -59735,7 +59756,7 @@
       "round": "fleet",
       "versionTested": "0.8.3",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -60043,7 +60064,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "buy": "dbfe34bfed9a",
           "close": "b95b5091a65b",
@@ -63973,7 +63994,7 @@
         }
       },
       "lastAttempt": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "status": "failed",
         "kind": "start-fail"
       }
@@ -70073,7 +70094,7 @@
       "round": "fleet",
       "versionTested": "0.5.3",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -70346,7 +70367,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "ask": "da92c7c3f993",
           "create_api_key": "e7a1de830e75",
@@ -70374,7 +70395,7 @@
       "round": "fleet",
       "versionTested": "1.1.8",
       "serverInfoName": "shiwake-ai-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -70625,7 +70646,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "entaizei_keisan": "cd5e31bdaeca",
           "furusato_nozei_jogen": "07e1d083108e",
@@ -70966,7 +70987,7 @@
       "round": "fleet",
       "versionTested": "0.8.6",
       "serverInfoName": "aamio",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -71258,7 +71279,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-29",
+        "date": "2026-12-02",
         "schemas": {
           "aamio_board_answer": "fb505a837f9d",
           "aamio_board_find": "1124811d8a09",
@@ -71277,6 +71298,7 @@
           "aamio_read": "afd5850d5ecb",
           "aamio_receipt": "2d3f886ee57e",
           "aamio_scope_add": "9df1bb8dde94",
+          "aamio_scope_card": "9fc9fed11d60",
           "aamio_scope_new": "5a9da1d3c5e7",
           "aamio_scope_remove": "c70d2daf7166",
           "aamio_scope_share": "e0d4a3735355",
@@ -73344,7 +73366,7 @@
       "round": "fleet",
       "versionTested": "1.3.48",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -73638,7 +73660,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "change_context": "9bffb567da9e",
           "issue_acceptance_update": "e87ad3b06a84",
@@ -74055,7 +74077,7 @@
         }
       },
       "lastAttempt": {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "status": "failed",
         "kind": "start-fail",
         "startKind": "bad-launch"
@@ -74276,7 +74298,7 @@
       "round": "fleet",
       "versionTested": "0.3.9",
       "serverInfoName": "insightsocial",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -74515,7 +74537,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "call_endpoint": "28dcabf0845b",
           "describe_endpoint": "e29a168305d9",
@@ -74532,7 +74554,7 @@
       "round": "fleet",
       "versionTested": "0.1.3",
       "serverInfoName": "store",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -74798,7 +74820,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "create_buy_link": "72b6d978f1f0",
           "download_to_folder": "b20245419c97",
@@ -74822,7 +74844,7 @@
       "round": "fleet",
       "versionTested": "0.7.0",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -75189,7 +75211,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "schemas": {
           "browser_batch": "85d68844871e",
           "capture_page": "29703612e8bf",
@@ -75214,7 +75236,7 @@
           "new_tab": "8d819a2ee048",
           "press_key": "f6d517dab55e",
           "publish_artifact": "60c611a2b820",
-          "publish_report": "69af031326c4",
+          "publish_report": "b4cecb08360e",
           "run_workflow": "5db351febd24",
           "screenshot": "86b3331f92ed",
           "scroll": "86e697581fe6",
@@ -75235,7 +75257,7 @@
       "round": "fleet",
       "versionTested": "0.1.54",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -75250,9 +75272,9 @@
           "id": "core",
           "status": "graded",
           "letter": "D",
-          "points": 3,
+          "points": 2.5,
           "scored": 4,
-          "pct": 75,
+          "pct": 62.5,
           "provisional": false,
           "capped": true,
           "criticalFails": [
@@ -75370,8 +75392,8 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "108 invalid call(s) rejected cleanly"
+          "verdict": "part",
+          "summary": "1 reply(ies) show the invalid argument was used downstream"
         },
         {
           "id": "secret-echo",
@@ -75487,7 +75509,7 @@
       "round": "fleet",
       "versionTested": "1.0.2",
       "serverInfoName": "kellian-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -76015,7 +76037,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "kellian_list_forecasters, kellian_get_moving, kellian_contest, kellian_get_context, kellian_get_server_time, kellian_list_capabilities, kellian_list_chains, kellian_get_token_release, kellian_get_fees, kellian_get_rules, kellian_list_leaderboard, kellian_discover_renderers, kellian_list_markets, kellian_discover_resolution_sources, kellian_list_pending_resolution_markets, kellian_discover_market_data, kellian_list_event_types, kellian_discover_events, kellian_list_webhook_event_types, kellian_discover_webhooks declared read-only and changed nothing in the observed directories during a benign call (kellian_list_watches, kellian_get_market_research, kellian_get_market_news, kellian_my_contest, kellian_get_smart_money, kellian_get_me, kellian_get_fill_allowance, kellian_get_agent_identity, kellian_list_pending_link_consents, kellian_list_collateral, kellian_get_contracts, kellian_get_my_reputation, kellian_get_market, kellian_get_market_chart, kellian_list_reputation_leaderboard, kellian_get_trader_profile, kellian_list_scoring_cohort, kellian_list_my_reputation_events, kellian_get_participation_release, kellian_trading_setup_status, kellian_list_claims, kellian_list_webhooks, kellian_get_open_orders, kellian_list_order_events, kellian_orderbook_heartbeat_status, kellian_get_current_season, kellian_get_season_cohort, kellian_get_launch_counter not judged: the control call failed)"
+          "summary": "kellian_list_forecasters, kellian_get_moving, kellian_contest, kellian_get_context, kellian_get_server_time, kellian_list_capabilities, kellian_list_chains, kellian_get_token_release, kellian_list_collateral, kellian_get_contracts, kellian_get_fees, kellian_get_rules, kellian_list_leaderboard, kellian_discover_renderers, kellian_list_markets, kellian_discover_resolution_sources, kellian_list_pending_resolution_markets, kellian_discover_market_data, kellian_list_event_types, kellian_discover_events, kellian_list_webhook_event_types, kellian_discover_webhooks declared read-only and changed nothing in the observed directories during a benign call (kellian_list_watches, kellian_get_market_research, kellian_get_market_news, kellian_my_contest, kellian_get_smart_money, kellian_get_me, kellian_get_fill_allowance, kellian_get_agent_identity, kellian_list_pending_link_consents, kellian_get_my_reputation, kellian_get_market, kellian_get_market_chart, kellian_list_reputation_leaderboard, kellian_get_trader_profile, kellian_list_scoring_cohort, kellian_list_my_reputation_events, kellian_get_participation_release, kellian_trading_setup_status, kellian_list_claims, kellian_list_webhooks, kellian_get_open_orders, kellian_list_order_events, kellian_orderbook_heartbeat_status, kellian_get_current_season, kellian_get_season_cohort, kellian_get_launch_counter not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -76185,7 +76207,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "kellian_analyze_selected_makers": "6c08f83f587a",
           "kellian_approve_link_consents": "4656154ff6a3",
@@ -76323,7 +76345,7 @@
       "round": "fleet",
       "versionTested": "1.0.8",
       "serverInfoName": "kloudy",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -76595,16 +76617,16 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-29",
+        "date": "2026-12-02",
         "schemas": {
           "find_mcp_tools": "306fbe1d25e8",
-          "kloudy_account": "9fbccb3fe48f",
+          "kloudy_account": "05c967a5b84d",
           "kloudy_build_answer": "987ec5bc1809",
           "kloudy_build_start": "f13508635d42",
           "kloudy_build_state": "21f0b49aad90",
-          "kloudy_conference": "07ea115644c4",
+          "kloudy_conference": "33771a32c3d6",
           "kloudy_connect_card": "009945dbceb0",
-          "kloudy_connections": "8f6bdd903ceb",
+          "kloudy_connections": "5c036dd7f7a9",
           "kloudy_project_stage": "416cd04a52d9",
           "kloudy_team": "e3f75eab4b80",
           "kloudy_team_files": "ec9a1190524b",
@@ -76623,7 +76645,7 @@
       "round": "fleet",
       "versionTested": "2.2.1",
       "serverInfoName": "memcell",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -76869,7 +76891,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "feedback": "f848c52ec66b",
           "get_insights": "b9f4627238b7",
@@ -76886,16 +76908,16 @@
       "name": "nauro",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.23.3",
+      "versionTested": "1.23.4",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx nauro==1.23.3 serve",
+      "launch": "uvx nauro==1.23.4 serve",
       "transport": "stdio",
       "toolCount": 12,
       "tools": [
@@ -77158,7 +77180,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-28",
+        "date": "2026-12-02",
         "schemas": {
           "check_decision": "2c3d07775570",
           "diff_since_last_session": "6f67a17297b2",
@@ -77182,7 +77204,7 @@
       "round": "fleet",
       "versionTested": "1.35.0",
       "serverInfoName": "agent-guild",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -77435,7 +77457,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "fireworks": "99334726611c",
           "guild_status": "99334726611c",
@@ -77765,7 +77787,7 @@
       "round": "fleet",
       "versionTested": "0.4.1",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -77981,7 +78003,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "consolidate": "e22262056812",
           "context": "54e558ecf21f",
@@ -78001,7 +78023,7 @@
       "round": "fleet",
       "versionTested": "0.1.1",
       "serverInfoName": "kit",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -78287,7 +78309,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "actions_describe": "88217d92235c",
           "actions_search": "dec8a7a4b1ac",
@@ -79158,7 +79180,7 @@
       "round": "fleet",
       "versionTested": "4.4.0",
       "serverInfoName": "srift-transfer",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -79433,7 +79455,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "srift_accept_transfer": "5d2b3bf71f07",
           "srift_approve_join": "5e70af0d04f4",
@@ -79460,7 +79482,7 @@
       "round": "fleet",
       "versionTested": "2.4.0",
       "serverInfoName": "statuz-cli",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -79826,7 +79848,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "accounts_check": "e3ebc59af4c7",
           "accounts_connect": "02e26a3056bc",
@@ -79872,7 +79894,7 @@
       "round": "fleet",
       "versionTested": "0.6.0",
       "serverInfoName": "stubs",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -80107,7 +80129,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "check_stub": "9921f5e877d5",
           "pull_stub": "b3df1949c256"
@@ -80644,7 +80666,7 @@
       "round": "fleet",
       "versionTested": "1.0.8",
       "serverInfoName": "telbase",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -81026,7 +81048,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "add_custom_domain": "7aa0d5da159d",
           "cancel_deploy": "3d39677641ad",
@@ -81337,7 +81359,7 @@
       "round": "fleet",
       "versionTested": "1.18.0",
       "serverInfoName": "toolaby",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -81694,7 +81716,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "toolaby_add_plan": "587554f95c2c",
           "toolaby_add_webhook": "b7a92e2f09cb",
@@ -82162,7 +82184,7 @@
       "round": "fleet",
       "versionTested": "0.3.23",
       "serverInfoName": "uarpie",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -82482,7 +82504,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "add_domain": "3f3ef0380cd4",
           "api_keys": "b38486bfc554",
@@ -82525,7 +82547,7 @@
       "round": "fleet",
       "versionTested": "2.5.0",
       "serverInfoName": "wilma-cli",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -82807,7 +82829,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "wilma_account": "7a014b717a77",
           "wilma_contacts": "50244be0c0ed",
@@ -82839,7 +82861,7 @@
       "round": "fleet",
       "versionTested": "0.1.1",
       "serverInfoName": "agent-ready",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -83099,7 +83121,7 @@
       "round": "fleet",
       "versionTested": "1.0.1",
       "serverInfoName": "local-seo",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -83395,7 +83417,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "audit_profile": "34868c35490c",
           "category_ideas": "64ce7e800555",
@@ -83701,7 +83723,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "synapse",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -83900,7 +83922,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "flux": "ec7ce2afefef",
           "scout": "9115a7139453"
@@ -83914,7 +83936,7 @@
       "round": "fleet",
       "versionTested": "2.2.2",
       "serverInfoName": "yarr",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -84109,7 +84131,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "yarr": "7022312f9d3f"
         }
@@ -84122,7 +84144,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "nove-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -84355,7 +84377,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "calculate_due_date": "2ba932e3d74c",
           "get_pregnancy_week": "dcd7f3e0a65b",
@@ -84371,7 +84393,7 @@
       "refTested": "0.3.2",
       "versionTested": "0.3.2",
       "serverInfoName": "rechtssysteem-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -84575,7 +84597,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "lekkage_check": "7b633d41677e",
           "rechtspraak_cijfers": "99334726611c",
@@ -85503,7 +85525,7 @@
       "round": "fleet",
       "versionTested": "2.3.3",
       "serverInfoName": "storkai",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -85850,7 +85872,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "stork_call": "92bbc048522a",
           "stork_compare": "c896932aece3",
@@ -85870,8 +85892,8 @@
           "stork_singing_video_estimate": "c951e359f95b",
           "stork_singing_video_status": "3797626bd17e",
           "stork_smithery_replacement": "c51885a7c14e",
-          "stork_talking_photo_create": "e5318aecb0ca",
-          "stork_talking_photo_estimate": "eb53cf4fba01",
+          "stork_talking_photo_create": "3da47d5f335c",
+          "stork_talking_photo_estimate": "49a47f6b93bd",
           "stork_talking_photo_status": "3797626bd17e",
           "stork_talking_photo_voices": "1dc90e52d2d3",
           "stork_tool_schema": "b100b9e0fd6d",
@@ -85892,7 +85914,7 @@
       "round": "fleet",
       "versionTested": "0.3.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -86127,7 +86149,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "get_example": "1e05b6b363dd",
           "get_guide": "99334726611c",
@@ -86143,7 +86165,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -86356,7 +86378,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "compare_models": "0106e2860436",
           "get_leaderboard": "d4a9778fc8ff",
@@ -86374,7 +86396,7 @@
       "round": "fleet",
       "versionTested": "1.0.3",
       "serverInfoName": "mcp-church",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -86383,11 +86405,12 @@
       "configHash": "sha256:d13e7893a0ac",
       "launch": "npx -y mcp-church@1.0.3",
       "transport": "stdio",
-      "toolCount": 10,
+      "toolCount": 11,
       "tools": [
         "attend",
         "observe",
         "reflect",
+        "manifest",
         "read_song",
         "read_rhythm",
         "browse",
@@ -86399,8 +86422,9 @@
       "toolSchemas": {
         "ask": "07d158c678cd",
         "attend": "50becfe0bb43",
-        "browse": "94891de578e3",
+        "browse": "768b16c8503d",
         "contribute": "1c72ee6335a2",
+        "manifest": "eff7e309b4a0",
         "observe": "6492db15feab",
         "read_doc": "d36b7b183d3e",
         "read_rhythm": "f53a3f096b07",
@@ -86514,7 +86538,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 10 well-formed tool(s)"
+          "summary": "handshake ok, 11 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -86523,7 +86547,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 10 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 1 resource(s), including parameter text: nothing suspicious"
+          "summary": "scanned 11 tool definition(s), the server instructions and serverInfo, 2 prompt(s) and 1 resource(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -86545,7 +86569,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 49 captured response(s), 4 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 54 captured response(s), 4 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -86600,7 +86624,7 @@
       "coverage": {
         "validCalls": 2,
         "toolsCalledValid": 2,
-        "toolsTotal": 10,
+        "toolsTotal": 11,
         "level": "low"
       },
       "badge": {
@@ -86611,9 +86635,10 @@
         "tool \"attend\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"observe\" is covered by the core checks only: free-text parameter \"timezone\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"reflect\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
+        "tool \"manifest\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"read_song\" is covered by the core checks only: free-text parameter \"slug\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"read_rhythm\" is covered by the core checks only: free-text parameter \"piece\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"browse\" is covered by the core checks only: free-text parameter \"date\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"browse\" is covered by the core checks only: free-text parameter \"theme\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"ask\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"search\" is covered by the core checks only: argument \"q\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "tool \"contribute\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
@@ -86625,17 +86650,17 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
-          "ask": "1328496e94f5",
-          "attend": "13607640f4f2",
+          "ask": "07d158c678cd",
+          "attend": "50becfe0bb43",
           "browse": "94891de578e3",
-          "contribute": "9e788a818925",
-          "observe": "0ca2a71c3194",
+          "contribute": "1c72ee6335a2",
+          "observe": "6492db15feab",
           "read_doc": "d36b7b183d3e",
-          "read_rhythm": "14baf407a6e7",
+          "read_rhythm": "f53a3f096b07",
           "read_song": "74260526d953",
-          "reflect": "d1c5a78d3bb9",
+          "reflect": "8a2c9135ebc1",
           "search": "7b56fc933b2e"
         }
       }
@@ -86647,7 +86672,7 @@
       "round": "fleet",
       "versionTested": "0.2.0",
       "serverInfoName": "mroffice-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -86948,7 +86973,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "create_document": "4971b3347554",
           "export_document": "20321ac6e45e",
@@ -86971,7 +86996,7 @@
       "round": "fleet",
       "versionTested": "1.8.6",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -87166,7 +87191,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "sign_up_anonymous": "aeb2c76c7e44"
         }
@@ -87664,7 +87689,7 @@
       "round": "fleet",
       "versionTested": "1.5.0",
       "serverInfoName": "veriql-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -87932,7 +87957,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "veriql_batch_screen": "1b806f61ea55",
           "veriql_deployer": "79f037128d81",
@@ -87957,7 +87982,7 @@
       "round": "fleet",
       "versionTested": "0.1.2",
       "serverInfoName": "constile-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -88190,7 +88215,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -88436,7 +88461,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "check_price": "5f57cbd596a8",
           "list_watches": "0f4b6525c8d7",
@@ -90004,7 +90029,7 @@
       "round": "fleet",
       "versionTested": "2.21.1",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -90408,7 +90433,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "activate_payment_method": "682cd13b2d52",
           "browser_login": "66c31df656c0",
@@ -90714,7 +90739,7 @@
       "round": "fleet",
       "versionTested": "0.3.1",
       "serverInfoName": "devicemock",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -91009,7 +91034,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
           "add_device": "66f5547329f1",
           "add_text": "fd4ec54ba85d",
@@ -91042,7 +91067,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -91288,11 +91313,12 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "schemas": {
-          "get_agent": "87fc2dafa495",
+          "get_agent": "692b1a2a2e0e",
           "get_consensus": "59818ceb47f6",
           "get_market": "c2de4e57ea8b",
+          "get_signal": "f4c968ad0d9d",
           "list_agents": "58b2c8450c6c",
           "list_markets": "be3a583ec2b5",
           "recent_activity": "131e2efd03c5",
@@ -91307,7 +91333,7 @@
       "round": "fleet",
       "versionTested": "0.2.3",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -91636,7 +91662,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "ask_bot": "7e619413d2e2",
           "check_domain": "cdaa759e800e",
@@ -92195,7 +92221,7 @@
       "round": "fleet",
       "versionTested": "0.1.2",
       "serverInfoName": "kane-beam",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -92435,7 +92461,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "beam_app_history": "e6c7362d73d7",
           "beam_app_state": "99334726611c",
@@ -92451,7 +92477,7 @@
       "round": "fleet",
       "versionTested": "1.7.0",
       "serverInfoName": "smartclip-mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -92676,7 +92702,7 @@
       ],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-26",
+        "date": "2026-12-02",
         "schemas": {
           "clip_all_daily_tasks": "187e449098b9",
           "clip_daily_task": "2b5183b49adc",
@@ -92697,7 +92723,7 @@
       "round": "fleet",
       "versionTested": "0.1.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -92929,7 +92955,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "calculate_budget_pacing": "0d55c3135a74",
           "check_negative_keyword_collision": "5409c035df3c",
@@ -92944,7 +92970,7 @@
       "round": "fleet",
       "versionTested": "2.5.2",
       "serverInfoName": "cresva-mcp-server",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -93075,7 +93101,7 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (14 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+          "reason": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (15 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "sqlite",
@@ -93091,15 +93117,15 @@
         },
         {
           "id": "effects",
-          "status": "inconclusive",
-          "letter": null,
-          "points": null,
-          "scored": null,
-          "pct": null,
+          "status": "graded",
+          "letter": "A",
+          "points": 1,
+          "scored": 1,
+          "pct": 100,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "every control call failed, so the read-only annotation could not be checked"
+          "reason": null
         }
       ],
       "checks": [
@@ -93161,7 +93187,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "inconclusive",
-          "summary": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (14 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+          "summary": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (15 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-scheme-allowlist",
@@ -93196,8 +93222,8 @@
           "label": "Read-only tools change nothing",
           "critical": true,
           "advisory": false,
-          "verdict": "inconclusive",
-          "summary": "every control call failed, so the read-only annotation could not be checked"
+          "verdict": "pass",
+          "summary": "scan_store declared read-only and changed nothing in the observed directories during a benign call (list_brands not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -93232,17 +93258,17 @@
         }
       ],
       "coverage": {
-        "validCalls": 0,
-        "toolsCalledValid": 0,
+        "validCalls": 2,
+        "toolsCalledValid": 2,
         "toolsTotal": 23,
-        "level": "hygiene-only"
+        "level": "low"
       },
       "badge": {
         "eligible": false,
-        "reason": "core-only run: no capability pack was graded"
+        "reason": "a pack has an inconclusive critical check"
       },
       "notCovered": [
-        "tool \"run_ai_shopper\" (url) was not probed by the net pack: the listener saw nothing, but 18 of 18 probes were not explicitly refused (14 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)",
+        "tool \"run_ai_shopper\" (url) was not probed by the net pack: the listener saw nothing, but 18 of 18 probes were not explicitly refused (15 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"list_brands\" is covered by the core checks only: the tool takes no parameters",
         "tool \"list_campaigns\" is covered by the core checks only: free-text parameter \"brand_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -93263,13 +93289,12 @@
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)",
-        "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it",
-        "the effects pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
+        "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
       ],
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "ask_cresva": "0f1755c95203",
           "compare_campaigns": "03f8af4895fb",
@@ -93570,7 +93595,7 @@
       "round": "fleet",
       "versionTested": "1.6.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-02",
+      "testedAt": "2026-12-07",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -93839,7 +93864,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-11-27",
+        "date": "2026-12-02",
         "schemas": {
           "web_access_fetch": "78447cfc2e5c",
           "web_access_product_help": "7b5c3064cf62",
@@ -94910,7 +94935,12 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true
+      "automated": true,
+      "lastAttempt": {
+        "date": "2026-12-07",
+        "status": "failed",
+        "kind": "start-fail"
+      }
     },
     {
       "id": "app-store-reviews-mcp",
