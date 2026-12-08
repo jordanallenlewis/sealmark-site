@@ -2,16 +2,44 @@
   "count": 160,
   "byReason": {
     "missing-runtime": 11,
-    "dependency-resolution": 29,
-    "initialize-timeout": 16,
-    "exited-no-error": 65,
+    "initialize-timeout": 17,
     "bad-launch": 15,
+    "dependency-resolution": 28,
+    "exited-no-error": 65,
     "unknown": 4,
     "needs-credentials": 15,
     "not-mcp-server": 2,
     "needs-service": 3
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.55",
+      "lastTried": "2026-12-08",
+      "attempts": 49,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.12",
+      "lastTried": "2026-12-08",
+      "attempts": 19,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.14.23",
+      "lastTried": "2026-12-08",
+      "attempts": 36,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.29.1",
+      "lastTried": "2026-12-08",
+      "attempts": 16,
+      "reason": "bad-launch"
+    },
     {
       "id": "apify-apify-mcp-server",
       "version": "0.23.5",
@@ -20,25 +48,11 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.54",
-      "lastTried": "2026-12-07",
-      "attempts": 48,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "d4vinci-scrapling",
       "version": "0.5.3",
       "lastTried": "2026-12-07",
       "attempts": 3,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "3.28.11",
-      "lastTried": "2026-12-07",
-      "attempts": 18,
-      "reason": "initialize-timeout"
     },
     {
       "id": "evalstate-fast-agent",
@@ -81,13 +95,6 @@
       "lastTried": "2026-12-07",
       "attempts": 14,
       "reason": "bad-launch"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.14.10",
-      "lastTried": "2026-12-07",
-      "attempts": 35,
-      "reason": "dependency-resolution"
     },
     {
       "id": "zhouxiaoka-autoclip",
@@ -186,13 +193,6 @@
       "lastTried": "2026-12-05",
       "attempts": 4,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.29.0",
-      "lastTried": "2026-12-05",
-      "attempts": 15,
-      "reason": "bad-launch"
     },
     {
       "id": "agentutility-mcp-locale",

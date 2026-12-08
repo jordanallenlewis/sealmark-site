@@ -1684,5 +1684,11 @@
     "name": "@mattering/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @mattering/mcp@0.1.1"
+  },
+  {
+    "id": "google-maps-scraper-mcp",
+    "name": "google-maps-scraper-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y google-maps-scraper-mcp@1.0.0"
   }
 ]
