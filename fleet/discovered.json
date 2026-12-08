@@ -1690,5 +1690,11 @@
     "name": "google-maps-scraper-mcp",
     "ecosystem": "npm",
     "launch": "npx -y google-maps-scraper-mcp@1.0.0"
+  },
+  {
+    "id": "ink-q-agy-fast",
+    "name": "INK-Q/agy-fast",
+    "ecosystem": "github",
+    "launch": "npx -y --package github:INK-Q/agy-fast agy-fast-mcp"
   }
 ]

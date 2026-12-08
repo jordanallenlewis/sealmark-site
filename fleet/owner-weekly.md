@@ -27,7 +27,7 @@ None.
 
 ## Where every graded server stands (2026-12-08)
 
-312 graded servers: 0 sent or drafted this run, 28 held for private handling, 29 waiting, 255 skipped.
+313 graded servers: 0 sent or drafted this run, 28 held for private handling, 30 waiting, 255 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (0 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
@@ -40,7 +40,7 @@ Of 21 held repositories: 4 have private vulnerability reporting, 10 have none (l
 | Reason | Servers |
 |---|---|
 | weak signals only | 22 |
-| graded once; waits for a repeat run | 4 |
+| graded once; waits for a repeat run | 5 |
 | stale grade or failed re-test | 3 |
 
 ### Skipped (until something changes)

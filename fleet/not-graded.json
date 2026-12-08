@@ -1,29 +1,78 @@
 {
-  "count": 160,
+  "count": 159,
   "byReason": {
+    "exited-no-error": 64,
     "missing-runtime": 11,
-    "initialize-timeout": 17,
-    "bad-launch": 15,
-    "dependency-resolution": 28,
-    "exited-no-error": 65,
     "unknown": 4,
+    "initialize-timeout": 18,
+    "bad-launch": 14,
+    "dependency-resolution": 28,
     "needs-credentials": 15,
     "not-mcp-server": 2,
     "needs-service": 3
   },
   "servers": [
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.55",
+      "id": "brightdata-brightdata-mcp",
+      "version": "5.0.0",
       "lastTried": "2026-12-08",
-      "attempts": 49,
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.58",
+      "lastTried": "2026-12-08",
+      "attempts": 50,
       "reason": "missing-runtime"
     },
     {
-      "id": "dosco-deeporg",
-      "version": "3.28.12",
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.44",
       "lastTried": "2026-12-08",
-      "attempts": 19,
+      "attempts": 13,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "contextpulse-contextpulse",
+      "version": "0.1.5",
+      "lastTried": "2026-12-08",
+      "attempts": 2,
+      "reason": "unknown"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.14",
+      "lastTried": "2026-12-08",
+      "attempts": 20,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.3.10",
+      "lastTried": "2026-12-08",
+      "attempts": 12,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.8.3",
+      "lastTried": "2026-12-08",
+      "attempts": 26,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.85.1",
+      "lastTried": "2026-12-08",
+      "attempts": 26,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samanhappy-mcphub",
+      "version": "1.3.9",
+      "lastTried": "2026-12-08",
+      "attempts": 15,
       "reason": "initialize-timeout"
     },
     {
@@ -38,6 +87,13 @@
       "version": "0.29.1",
       "lastTried": "2026-12-08",
       "attempts": 16,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.7.1",
+      "lastTried": "2026-12-08",
+      "attempts": 10,
       "reason": "bad-launch"
     },
     {
@@ -83,41 +139,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.85.0",
-      "lastTried": "2026-12-07",
-      "attempts": 25,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "samanhappy-mcphub",
-      "version": "1.3.8",
-      "lastTried": "2026-12-07",
-      "attempts": 14,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.7.0",
-      "lastTried": "2026-12-07",
-      "attempts": 9,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.43",
-      "lastTried": "2026-12-06",
-      "attempts": 12,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "contextpulse-contextpulse",
-      "version": "0.1.4",
-      "lastTried": "2026-12-06",
-      "attempts": 1,
-      "reason": "unknown"
-    },
-    {
       "id": "evil0ctal-douyin-tiktok-download-api",
       "version": "5.2.0",
       "lastTried": "2026-12-06",
@@ -130,13 +151,6 @@
       "lastTried": "2026-12-06",
       "attempts": 3,
       "reason": "bad-launch"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.8.1",
-      "lastTried": "2026-12-06",
-      "attempts": 25,
-      "reason": "missing-runtime"
     },
     {
       "id": "vargai-mcp",
@@ -328,13 +342,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "brightdata-brightdata-mcp",
-      "version": "4.12.0",
-      "lastTried": "2026-12-03",
-      "attempts": 6,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "chromedevtools-chrome-devtools-mcp",
       "version": "chrome-devtools-mcp-v1.15.0",
       "lastTried": "2026-12-03",
@@ -389,13 +396,6 @@
       "lastTried": "2026-12-03",
       "attempts": 2,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.3.9",
-      "lastTried": "2026-12-03",
-      "attempts": 11,
-      "reason": "bad-launch"
     },
     {
       "id": "hashgrid",
@@ -533,13 +533,6 @@
     {
       "id": "go2fa",
       "version": "0.4.0",
-      "lastTried": "2026-12-02",
-      "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "ink-q-agy-fast",
-      "version": "0.3.4",
       "lastTried": "2026-12-02",
       "attempts": 3,
       "reason": "exited-no-error"
