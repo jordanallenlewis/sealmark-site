@@ -77,6 +77,8 @@ test("reasonOf types the error text conservatively; anything it cannot place is 
     ["MCP error -32000: Connection closed (server stderr: Installed 1 package in 2ms | lbrain is not on PATH. Install the engine first)", "missing-runtime"],
     ["The following executables are available: | - nginx-proxy-manager-mcp | Use `uvx --from x <EXECUTABLE-NAME>`", "bad-launch"],
     ["MCP error -32603: fetch failed (server stderr: cannot reach http://localhost:9300)", "needs-service"],
+    ["MCP error -32000: Connection closed (server stderr: File \"<path>\", line 47, in get_display | raise error.DisplayNameError(display) | Xlib.error.DisplayNameEr)", "needs-service"],
+    ["MCP error -32000: Connection closed (server stderr:   setup   Set up Serena | start-mcp-server          Starts the Serena MCP server. | tools   Commands)", "bad-launch"],
     ["MCP error -32000: t3-watch is not reachable on port 8460. Start it with t3-watch start", "needs-service"],
     ["MCP error -32000: Failed to complete request to IDA Pro. Did you run Edit -> Plugins -> MCP (Ctrl+Alt+M) to start the server?", "needs-service"],
     ["Connection closed (server stderr:    npm error A complete log of this run can be found in: /home/runner/.npm/_logs/x-debug-0.log)", "dependency-resolution"],

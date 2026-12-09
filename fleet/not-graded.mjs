@@ -42,6 +42,10 @@ const RULES = [
   // npm prints this pointer only when npm itself failed (an install or resolution error), so its own error was the cause
   ["dependency-resolution", /npm error A complete log of this run can be found/],
   // it looks for another program on the machine (a local port, a desktop application) that the default run does not have
+  // a desktop program that wants a screen: there is no display on a runner
+  ["needs-service", /\bXlib\.error\.DisplayName|\bcannot connect to X server\b|\bCan't open display\b/i],
+  // a command-line tool that printed its subcommands, one of which starts the MCP server: it needs that argument
+  ["bad-launch", /\bstart-mcp-server\b/],
   ["needs-service", /cannot reach https?:\/\/(?:localhost|127\.0\.0\.1)[:/\d]|(?:is )?not reachable on port \d+|Did you run [^.]{0,80}to start/i],
 ];
 

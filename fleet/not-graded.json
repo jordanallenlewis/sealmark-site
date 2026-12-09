@@ -3,13 +3,13 @@
   "byReason": {
     "exited-no-error": 64,
     "missing-runtime": 11,
-    "unknown": 4,
+    "needs-service": 4,
     "initialize-timeout": 18,
-    "bad-launch": 14,
+    "bad-launch": 15,
     "dependency-resolution": 28,
     "needs-credentials": 15,
     "not-mcp-server": 2,
-    "needs-service": 3
+    "unknown": 2
   },
   "servers": [
     {
@@ -38,7 +38,7 @@
       "version": "0.1.5",
       "lastTried": "2026-12-08",
       "attempts": 2,
-      "reason": "unknown"
+      "reason": "needs-service"
     },
     {
       "id": "dosco-deeporg",
@@ -1018,7 +1018,7 @@
       "version": "2.1.0",
       "lastTried": "2026-11-09",
       "attempts": 1,
-      "reason": "unknown"
+      "reason": "bad-launch"
     },
     {
       "id": "reka-mcp",
