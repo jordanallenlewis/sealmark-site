@@ -1696,5 +1696,23 @@
     "name": "INK-Q/agy-fast",
     "ecosystem": "github",
     "launch": "npx -y --package github:INK-Q/agy-fast agy-fast-mcp"
+  },
+  {
+    "id": "azlex-mcp",
+    "name": "azlex-mcp",
+    "ecosystem": "pypi",
+    "launch": "uvx azlex-mcp==0.1.0"
+  },
+  {
+    "id": "googleanalytics-google-analytics-mcp",
+    "name": "googleanalytics/google-analytics-mcp",
+    "ecosystem": "github",
+    "launch": "uvx --from git+https://github.com/googleanalytics/google-analytics-mcp analytics-mcp"
+  },
+  {
+    "id": "nace-ai-mcp",
+    "name": "@nace-ai/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @nace-ai/mcp@0.1.1"
   }
 ]
