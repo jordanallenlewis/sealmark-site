@@ -121,6 +121,24 @@
       "url": "https://github.com/satohubai/mcp/issues/1",
       "badgeAtNotice": false,
       "author": "sealmark-bot"
+    },
+    {
+      "channel": "issue",
+      "id": "voxell-forge-mcp",
+      "repo": "VoxellInc/forge-mcp",
+      "also": [],
+      "at": "2026-12-10",
+      "postedAt": "2026-12-10T23:15:00.976Z",
+      "version": "0.2.1",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 2,
+      "url": "https://github.com/VoxellInc/forge-mcp/issues/2",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot"
     }
   ],
   "emails": [],
@@ -128,13 +146,6 @@
   "failures": [],
   "negative": [],
   "runs": [
-    {
-      "date": "2026-11-25",
-      "live": true,
-      "eligible": 0,
-      "sent": 0,
-      "explained": false
-    },
     {
       "date": "2026-11-25",
       "live": true,
@@ -336,6 +347,13 @@
       "live": true,
       "eligible": 0,
       "sent": 0,
+      "explained": false
+    },
+    {
+      "date": "2026-12-10",
+      "live": true,
+      "eligible": 1,
+      "sent": 1,
       "explained": false
     }
   ],

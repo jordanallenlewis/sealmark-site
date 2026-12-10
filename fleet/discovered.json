@@ -1726,5 +1726,23 @@
     "name": "@provian/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @provian/mcp@1.8.4"
+  },
+  {
+    "id": "cocoindex-io-cocoindex-code",
+    "name": "cocoindex-io/cocoindex-code",
+    "ecosystem": "github",
+    "launch": "uvx --from git+https://github.com/cocoindex-io/cocoindex-code cocoindex-code"
+  },
+  {
+    "id": "lusto-mcp",
+    "name": "lusto-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y lusto-mcp@1.0.0"
+  },
+  {
+    "id": "sheepit-ai-mcp",
+    "name": "@sheepit-ai/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @sheepit-ai/mcp@0.13.1"
   }
 ]

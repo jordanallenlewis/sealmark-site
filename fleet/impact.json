@@ -2,9 +2,9 @@
   "generatedAt": "2026-12-10",
   "mode": "real",
   "summary": {
-    "notified": 7,
+    "notified": 8,
     "byChannel": {
-      "issue": 7
+      "issue": 8
     },
     "released": 0,
     "improved": 0,
@@ -15,7 +15,7 @@
     "topFixedChecks": [],
     "base": {
       "servers": 208,
-      "released": 67,
+      "released": 69,
       "improved": 4,
       "regressed": 3,
       "medianDaysToImprovement": 7.5
@@ -321,6 +321,54 @@
       ],
       "number": 1,
       "url": "https://github.com/satohubai/mcp/issues/1",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot",
+      "after": [],
+      "released": false,
+      "improved": false,
+      "firstImprovement": null,
+      "regressed": false,
+      "latest": null,
+      "fixed": null,
+      "broke": null,
+      "evidence": {
+        "issueState": "open",
+        "closedByMaintainer": false,
+        "maintainerCommented": false,
+        "issueReferenced": false,
+        "closedByCommit": false,
+        "badgeNow": false,
+        "commitMentionsSealmark": false,
+        "releaseMentionsSealmark": false
+      },
+      "checkedAt": "2026-12-10",
+      "attribution": {
+        "direct": {
+          "issueReferenced": false,
+          "fixCommitMentionsSealmark": false,
+          "closedByMaintainerWithFix": false,
+          "badgeAdded": false
+        },
+        "actedOnSealmark": false,
+        "improvedWithDirectSignal": false,
+        "label": "no new version yet"
+      }
+    },
+    {
+      "channel": "issue",
+      "id": "voxell-forge-mcp",
+      "repo": "VoxellInc/forge-mcp",
+      "also": [],
+      "at": "2026-12-10",
+      "postedAt": "2026-12-10T23:15:00.976Z",
+      "version": "0.2.1",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 2,
+      "url": "https://github.com/VoxellInc/forge-mcp/issues/2",
       "badgeAtNotice": false,
       "author": "sealmark-bot",
       "after": [],

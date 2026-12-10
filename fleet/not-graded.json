@@ -1,10 +1,10 @@
 {
-  "count": 163,
+  "count": 164,
   "byReason": {
     "exited-no-error": 66,
     "missing-runtime": 12,
     "initialize-timeout": 16,
-    "bad-launch": 17,
+    "bad-launch": 18,
     "dependency-resolution": 28,
     "not-mcp-server": 3,
     "needs-service": 4,
@@ -14,16 +14,23 @@
   "servers": [
     {
       "id": "54yyyu-zotero-mcp",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "lastTried": "2026-12-10",
-      "attempts": 9,
+      "attempts": 10,
       "reason": "exited-no-error"
     },
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.69",
+      "id": "apify-apify-mcp-server",
+      "version": "0.24.0",
       "lastTried": "2026-12-10",
-      "attempts": 52,
+      "attempts": 14,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.76",
+      "lastTried": "2026-12-10",
+      "attempts": 53,
       "reason": "missing-runtime"
     },
     {
@@ -35,23 +42,23 @@
     },
     {
       "id": "dosco-deeporg",
-      "version": "3.28.27",
+      "version": "3.28.31",
       "lastTried": "2026-12-10",
-      "attempts": 22,
+      "attempts": 23,
       "reason": "initialize-timeout"
     },
     {
       "id": "enarro-mcp",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "lastTried": "2026-12-10",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "exited-no-error"
     },
     {
       "id": "haris-musa-excel-mcp-server",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "lastTried": "2026-12-10",
-      "attempts": 14,
+      "attempts": 15,
       "reason": "bad-launch"
     },
     {
@@ -62,6 +69,13 @@
       "reason": "dependency-resolution"
     },
     {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.16",
+      "lastTried": "2026-12-10",
+      "attempts": 46,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "onesesh",
       "version": "0.1.4",
       "lastTried": "2026-12-10",
@@ -70,30 +84,37 @@
     },
     {
       "id": "qybaihe-bla",
-      "version": "bla-agents-3.9.1",
+      "version": "bla-agents-3.10.1",
       "lastTried": "2026-12-10",
-      "attempts": 28,
+      "attempts": 29,
       "reason": "missing-runtime"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.85.4",
+      "id": "repowise-dev-repowise",
+      "version": "0.64.0",
       "lastTried": "2026-12-10",
-      "attempts": 27,
+      "attempts": 1,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.85.6",
+      "lastTried": "2026-12-10",
+      "attempts": 28,
       "reason": "initialize-timeout"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.14.38",
+      "version": "5.14.39",
       "lastTried": "2026-12-10",
-      "attempts": 38,
+      "attempts": 39,
       "reason": "initialize-timeout"
     },
     {
       "id": "starithm-toolkit",
-      "version": "0.2.0",
+      "version": "0.3.2",
       "lastTried": "2026-12-10",
-      "attempts": 1,
+      "attempts": 2,
       "reason": "bad-launch"
     },
     {
@@ -105,9 +126,9 @@
     },
     {
       "id": "zhouxiaoka-autoclip",
-      "version": "1.7.2",
+      "version": "1.7.3",
       "lastTried": "2026-12-10",
-      "attempts": 11,
+      "attempts": 12,
       "reason": "bad-launch"
     },
     {
@@ -174,13 +195,6 @@
       "reason": "needs-service"
     },
     {
-      "id": "apify-apify-mcp-server",
-      "version": "0.23.5",
-      "lastTried": "2026-12-07",
-      "attempts": 13,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "d4vinci-scrapling",
       "version": "0.5.3",
       "lastTried": "2026-12-07",
@@ -192,13 +206,6 @@
       "version": "0.10.80",
       "lastTried": "2026-12-07",
       "attempts": 6,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.11",
-      "lastTried": "2026-12-07",
-      "attempts": 45,
       "reason": "exited-no-error"
     },
     {

@@ -4,14 +4,14 @@ Written by `fleet/notify-owners.mjs` on 2026-12-10. "Last 7 days" is 2026-12-04 
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 0 | 7 |
+| Issues opened | 1 | 8 |
 | Repositories that replied | 0 | 0 |
 | Replies from people | 0 | 0 |
 | Removal or recheck requests | 0 | 0 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
-Notified servers, letter now against the letter in the notice: 0 up, 0 down, 7 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
+Notified servers, letter now against the letter in the notice: 0 up, 0 down, 8 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
 
 ## Replies in the last 7 days
 
@@ -27,7 +27,7 @@ None.
 
 ## Where every graded server stands (2026-12-10)
 
-318 graded servers: 0 sent or drafted this run, 28 held for private handling, 30 waiting, 260 skipped.
+321 graded servers: 1 sent or drafted this run, 28 held for private handling, 32 waiting, 260 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (0 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
@@ -39,17 +39,18 @@ Of 21 held repositories: 4 have private vulnerability reporting, 10 have none (l
 
 | Reason | Servers |
 |---|---|
-| weak signals only | 22 |
-| graded once; waits for a repeat run | 5 |
+| weak signals only | 24 |
+| graded once; waits for a repeat run | 4 |
 | stale grade or failed re-test | 3 |
+| flaky across repeat runs | 1 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
 | nothing to fix (an A, or no check to name) | 155 |
-| no GitHub repository | 41 |
-| no tool reached (hygiene-only) | 39 |
+| no GitHub repository | 42 |
+| no tool reached (hygiene-only) | 38 |
 | already got its one issue | 7 |
 | repository not found | 7 |
 | package in a subfolder of a larger repository | 4 |
