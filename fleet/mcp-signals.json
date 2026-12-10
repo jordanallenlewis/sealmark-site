@@ -1,8 +1,8 @@
 {
   "servers": {
     "54yyyu-zotero-mcp": {
-      "version": "0.17.5",
-      "readAt": "2026-12-03",
+      "version": "0.18.0",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": true,
@@ -11,7 +11,7 @@
     },
     "agentdomain-mcp": {
       "version": "1.0.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -256,7 +256,7 @@
     },
     "apprise-rmcp": {
       "version": "0.1.3",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -274,7 +274,7 @@
     },
     "ato-mcp": {
       "version": "2.3.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -283,7 +283,7 @@
     },
     "atomicstrata-llm-wiki-compiler": {
       "version": "1.5.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -301,7 +301,7 @@
     },
     "borealhost-mcp": {
       "version": "0.4.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "pypi",
       "target": {
         "ecosystem": "pypi",
@@ -314,7 +314,7 @@
     },
     "bourdon": {
       "version": "0.32.3",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "pypi",
       "target": {
         "ecosystem": "pypi",
@@ -349,7 +349,7 @@
     },
     "buywhere-buywhere-mcp": {
       "version": "0.4.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "target": {
         "ecosystem": "github",
@@ -361,8 +361,8 @@
       "readme": null
     },
     "chrisryugj-kordoc": {
-      "version": "4.25.64",
-      "readAt": "2026-12-09",
+      "version": "4.25.69",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": true,
@@ -379,8 +379,8 @@
       "readme": true
     },
     "chromedevtools-chrome-devtools-mcp": {
-      "version": "chrome-devtools-mcp-v1.15.0",
-      "readAt": "2026-12-03",
+      "version": "chrome-devtools-mcp-v1.16.0",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -389,7 +389,7 @@
     },
     "cjo4m06-mcp-shrimp-task-manager": {
       "version": "1.0.21",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -398,7 +398,7 @@
     },
     "clevertech-mcp-server": {
       "version": "0.3.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -490,7 +490,7 @@
     },
     "cortex-rmcp": {
       "version": "3.9.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -534,7 +534,7 @@
     },
     "cuvo-health": {
       "version": "1.0.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -570,7 +570,7 @@
     },
     "datum-mcp-server": {
       "version": "1.7.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -579,7 +579,7 @@
     },
     "deedy5-ddgs": {
       "version": "9.16.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -609,8 +609,8 @@
       "readme": true
     },
     "dosco-deeporg": {
-      "version": "3.28.24",
-      "readAt": "2026-12-09",
+      "version": "3.28.27",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -619,12 +619,21 @@
     },
     "easylabs-mcp-server": {
       "version": "0.5.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
       "mcpBin": null,
       "readme": null
+    },
+    "enarro-mcp": {
+      "version": "0.1.6",
+      "readAt": "2026-12-10",
+      "ecosystem": "npm",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
     },
     "evalstate-fast-agent": {
       "version": "0.10.80",
@@ -668,7 +677,7 @@
     },
     "forloopcodes-contextplus": {
       "version": null,
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -677,7 +686,7 @@
     },
     "funai-mcp": {
       "version": "1.1.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -761,8 +770,8 @@
       "readme": true
     },
     "haris-musa-excel-mcp-server": {
-      "version": "2.4.0",
-      "readAt": "2026-12-09",
+      "version": "2.5.0",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": true,
@@ -811,7 +820,7 @@
     },
     "jau123-meigen-ai-design-mcp": {
       "version": "3.4.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -819,8 +828,8 @@
       "readme": null
     },
     "jerbouma-financetoolkit": {
-      "version": "2.4.3",
-      "readAt": "2026-12-09",
+      "version": "2.4.4",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -838,7 +847,7 @@
     },
     "jordan-gibbs-hyperresearch": {
       "version": "0.13.3",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -856,7 +865,7 @@
     },
     "kleos-cli": {
       "version": "0.2.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -909,7 +918,7 @@
     },
     "machins": {
       "version": "0.1.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -936,7 +945,7 @@
     },
     "marketintell": {
       "version": "0.2.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -945,7 +954,7 @@
     },
     "mcp-proxy-for-aws": {
       "version": "1.1.6",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1012,7 +1021,7 @@
     },
     "mrexodia-ida-pro-mcp": {
       "version": "1.4.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1030,7 +1039,7 @@
     },
     "nginx-proxy-manager-mcp-full": {
       "version": "0.1.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1072,6 +1081,15 @@
       "mcpBin": true,
       "readme": true
     },
+    "onesesh": {
+      "version": "0.1.4",
+      "readAt": "2026-12-10",
+      "ecosystem": "pypi",
+      "read": true,
+      "sdk": false,
+      "mcpBin": false,
+      "readme": true
+    },
     "oobe-protocol-labs-sap-mcp-server": {
       "version": "0.7.1",
       "readAt": "2026-12-03",
@@ -1092,7 +1110,7 @@
     },
     "openosint-openosint": {
       "version": "2.38.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1101,7 +1119,7 @@
     },
     "openwebhook": {
       "version": "1.2.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1110,7 +1128,7 @@
     },
     "oraios-serena": {
       "version": "2.1.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1119,7 +1137,7 @@
     },
     "paymid-mcp": {
       "version": "0.1.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1146,7 +1164,7 @@
     },
     "positif-ai": {
       "version": "0.6.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "pypi",
       "read": false,
       "sdk": null,
@@ -1163,8 +1181,8 @@
       "readme": true
     },
     "qybaihe-bla": {
-      "version": "bla-agents-3.9.0",
-      "readAt": "2026-12-09",
+      "version": "bla-agents-3.9.1",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -1194,8 +1212,8 @@
       "readme": true
     },
     "ruvnet-ruflo": {
-      "version": "3.85.1",
-      "readAt": "2026-12-08",
+      "version": "3.85.4",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": false,
@@ -1212,8 +1230,8 @@
       "readme": true
     },
     "samuelgursky-davinci-resolve-mcp": {
-      "version": "5.14.34",
-      "readAt": "2026-12-09",
+      "version": "5.14.38",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": true,
@@ -1222,7 +1240,7 @@
     },
     "sanctuary-framework-mcp-server": {
       "version": "1.8.4",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "npm",
       "read": false,
       "sdk": null,
@@ -1249,7 +1267,7 @@
     },
     "smartmemory-stratum": {
       "version": "0.7.3",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "npm",
       "read": false,
       "sdk": null,
@@ -1267,7 +1285,7 @@
     },
     "spark-apps-quickpeek": {
       "version": "1.2.10",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1276,7 +1294,7 @@
     },
     "spark-apps-vidlet": {
       "version": "1.2.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1292,9 +1310,18 @@
       "mcpBin": true,
       "readme": true
     },
+    "starithm-toolkit": {
+      "version": "0.2.0",
+      "readAt": "2026-12-10",
+      "ecosystem": "pypi",
+      "read": true,
+      "sdk": true,
+      "mcpBin": true,
+      "readme": true
+    },
     "storybloq-agkit": {
       "version": "0.6.0",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1312,7 +1339,7 @@
     },
     "synapse-rmcp": {
       "version": "0.5.4",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1339,7 +1366,7 @@
     },
     "thenextrace-tnr": {
       "version": "0.27.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1348,7 +1375,7 @@
     },
     "timescale-pg-aiguide": {
       "version": "0.6.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1366,7 +1393,7 @@
     },
     "toolprint-hypertool-mcp": {
       "version": "0.0.42",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "npm",
       "read": false,
       "sdk": null,
@@ -1466,7 +1493,7 @@
     },
     "trailhq-trail-code": {
       "version": "0.21.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1511,7 +1538,7 @@
     },
     "vmoranv-jshookmcp": {
       "version": "release-0.4.6",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1529,7 +1556,7 @@
     },
     "windsock-mcp": {
       "version": "0.1.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": "pypi",
       "target": {
         "ecosystem": "pypi",
@@ -1541,8 +1568,8 @@
       "readme": null
     },
     "xbrlkit": {
-      "version": "0.29.2",
-      "readAt": "2026-12-09",
+      "version": "0.30.0",
+      "readAt": "2026-12-10",
       "ecosystem": "pypi",
       "read": true,
       "sdk": true,
@@ -1551,7 +1578,7 @@
     },
     "yarr-mcp": {
       "version": "1.1.1",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1560,7 +1587,7 @@
     },
     "ytdl-rmcp": {
       "version": "1.0.2",
-      "readAt": "2026-12-09",
+      "readAt": "2026-12-10",
       "ecosystem": null,
       "read": false,
       "sdk": null,
@@ -1595,8 +1622,8 @@
       "readme": true
     },
     "zhouxiaoka-autoclip": {
-      "version": "1.7.1",
-      "readAt": "2026-12-08",
+      "version": "1.7.2",
+      "readAt": "2026-12-10",
       "ecosystem": "github",
       "read": true,
       "sdk": true,

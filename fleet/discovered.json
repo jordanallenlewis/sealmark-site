@@ -1714,5 +1714,17 @@
     "name": "@nace-ai/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @nace-ai/mcp@0.1.1"
+  },
+  {
+    "id": "fame-mcp",
+    "name": "fame-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y fame-mcp@1.0.0"
+  },
+  {
+    "id": "provian-mcp",
+    "name": "@provian/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @provian/mcp@1.8.4"
   }
 ]

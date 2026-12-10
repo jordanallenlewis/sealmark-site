@@ -1,23 +1,114 @@
 {
-  "count": 160,
+  "count": 163,
   "byReason": {
-    "missing-runtime": 11,
-    "initialize-timeout": 17,
-    "not-mcp-server": 3,
-    "exited-no-error": 65,
-    "bad-launch": 15,
+    "exited-no-error": 66,
+    "missing-runtime": 12,
+    "initialize-timeout": 16,
+    "bad-launch": 17,
     "dependency-resolution": 28,
+    "not-mcp-server": 3,
     "needs-service": 4,
     "needs-credentials": 15,
     "unknown": 2
   },
   "servers": [
     {
+      "id": "54yyyu-zotero-mcp",
+      "version": "0.18.0",
+      "lastTried": "2026-12-10",
+      "attempts": 9,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.64",
-      "lastTried": "2026-12-09",
-      "attempts": 51,
+      "version": "4.25.69",
+      "lastTried": "2026-12-10",
+      "attempts": 52,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "chromedevtools-chrome-devtools-mcp",
+      "version": "chrome-devtools-mcp-v1.16.0",
+      "lastTried": "2026-12-10",
+      "attempts": 5,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.27",
+      "lastTried": "2026-12-10",
+      "attempts": 22,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "enarro-mcp",
+      "version": "0.1.6",
+      "lastTried": "2026-12-10",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.5.0",
+      "lastTried": "2026-12-10",
+      "attempts": 14,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "jerbouma-financetoolkit",
+      "version": "2.4.4",
+      "lastTried": "2026-12-10",
+      "attempts": 8,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "onesesh",
+      "version": "0.1.4",
+      "lastTried": "2026-12-10",
+      "attempts": 1,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.9.1",
+      "lastTried": "2026-12-10",
+      "attempts": 28,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.85.4",
+      "lastTried": "2026-12-10",
+      "attempts": 27,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "5.14.38",
+      "lastTried": "2026-12-10",
+      "attempts": 38,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "starithm-toolkit",
+      "version": "0.2.0",
+      "lastTried": "2026-12-10",
+      "attempts": 1,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.30.0",
+      "lastTried": "2026-12-10",
+      "attempts": 18,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.7.2",
+      "lastTried": "2026-12-10",
+      "attempts": 11,
+      "reason": "bad-launch"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -25,13 +116,6 @@
       "lastTried": "2026-12-09",
       "attempts": 14,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "3.28.24",
-      "lastTried": "2026-12-09",
-      "attempts": 21,
-      "reason": "initialize-timeout"
     },
     {
       "id": "fontego",
@@ -55,32 +139,11 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.4.0",
-      "lastTried": "2026-12-09",
-      "attempts": 13,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "jerbouma-financetoolkit",
-      "version": "2.4.3",
-      "lastTried": "2026-12-09",
-      "attempts": 7,
-      "reason": "dependency-resolution"
-    },
-    {
       "id": "marker-inc-korea-autorag",
       "version": "2.17.2",
       "lastTried": "2026-12-09",
       "attempts": 19,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.9.0",
-      "lastTried": "2026-12-09",
-      "attempts": 27,
-      "reason": "missing-runtime"
     },
     {
       "id": "samanhappy-mcphub",
@@ -90,25 +153,11 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.14.34",
-      "lastTried": "2026-12-09",
-      "attempts": 37,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "vitali87-code-graph-rag",
       "version": "0.7.239",
       "lastTried": "2026-12-09",
       "attempts": 7,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.29.2",
-      "lastTried": "2026-12-09",
-      "attempts": 17,
-      "reason": "bad-launch"
     },
     {
       "id": "brightdata-brightdata-mcp",
@@ -123,20 +172,6 @@
       "lastTried": "2026-12-08",
       "attempts": 2,
       "reason": "needs-service"
-    },
-    {
-      "id": "ruvnet-ruflo",
-      "version": "3.85.1",
-      "lastTried": "2026-12-08",
-      "attempts": 26,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.7.1",
-      "lastTried": "2026-12-08",
-      "attempts": 10,
-      "reason": "bad-launch"
     },
     {
       "id": "apify-apify-mcp-server",
@@ -293,13 +328,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "54yyyu-zotero-mcp",
-      "version": "0.17.5",
-      "lastTried": "2026-12-03",
-      "attempts": 8,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "agentutility-mcp-agentops",
       "version": "0.1.1",
       "lastTried": "2026-12-03",
@@ -354,13 +382,6 @@
       "lastTried": "2026-12-03",
       "attempts": 2,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chromedevtools-chrome-devtools-mcp",
-      "version": "chrome-devtools-mcp-v1.15.0",
-      "lastTried": "2026-12-03",
-      "attempts": 4,
-      "reason": "initialize-timeout"
     },
     {
       "id": "clize-clize",
