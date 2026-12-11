@@ -139,6 +139,24 @@
       "url": "https://github.com/VoxellInc/forge-mcp/issues/2",
       "badgeAtNotice": false,
       "author": "sealmark-bot"
+    },
+    {
+      "channel": "issue",
+      "id": "cyanheads-git",
+      "repo": "cyanheads/git-mcp-server",
+      "also": [],
+      "at": "2026-12-11",
+      "postedAt": "2026-12-11T15:36:33.865Z",
+      "version": "3.0.1",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 76,
+      "url": "https://github.com/cyanheads/git-mcp-server/issues/76",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot"
     }
   ],
   "emails": [],
@@ -146,13 +164,6 @@
   "failures": [],
   "negative": [],
   "runs": [
-    {
-      "date": "2026-11-25",
-      "live": true,
-      "eligible": 0,
-      "sent": 0,
-      "explained": false
-    },
     {
       "date": "2026-11-25",
       "live": true,
@@ -351,6 +362,13 @@
     },
     {
       "date": "2026-12-10",
+      "live": true,
+      "eligible": 1,
+      "sent": 1,
+      "explained": false
+    },
+    {
+      "date": "2026-12-11",
       "live": true,
       "eligible": 1,
       "sent": 1,

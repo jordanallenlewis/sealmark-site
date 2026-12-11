@@ -1744,5 +1744,29 @@
     "name": "@sheepit-ai/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @sheepit-ai/mcp@0.13.1"
+  },
+  {
+    "id": "capgo-cli",
+    "name": "@capgo/cli",
+    "ecosystem": "npm",
+    "launch": "npx -y @capgo/cli@8.124.0 mcp"
+  },
+  {
+    "id": "clicloud-app-mcp",
+    "name": "@clicloud-app/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @clicloud-app/mcp@1.3.11"
+  },
+  {
+    "id": "confs-ai",
+    "name": "confs-ai",
+    "ecosystem": "npm",
+    "launch": "npx -y confs-ai@1.1.1"
+  },
+  {
+    "id": "thetoolstore-mcp",
+    "name": "thetoolstore-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y thetoolstore-mcp@1.0.1"
   }
 ]

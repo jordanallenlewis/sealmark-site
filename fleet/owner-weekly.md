@@ -1,17 +1,17 @@
 # Owner notices: week of 2026-12-07
 
-Written by `fleet/notify-owners.mjs` on 2026-12-10. "Last 7 days" is 2026-12-04 to 2026-12-10.
+Written by `fleet/notify-owners.mjs` on 2026-12-11. "Last 7 days" is 2026-12-05 to 2026-12-11.
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 1 | 8 |
+| Issues opened | 2 | 9 |
 | Repositories that replied | 0 | 0 |
 | Replies from people | 0 | 0 |
 | Removal or recheck requests | 0 | 0 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
-Notified servers, letter now against the letter in the notice: 0 up, 0 down, 8 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
+Notified servers, letter now against the letter in the notice: 0 up, 0 down, 9 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
 
 ## Replies in the last 7 days
 
@@ -25,33 +25,33 @@ None.
 
 None.
 
-## Where every graded server stands (2026-12-10)
+## Where every graded server stands (2026-12-11)
 
-321 graded servers: 1 sent or drafted this run, 28 held for private handling, 32 waiting, 260 skipped.
+325 graded servers: 1 sent or drafted this run, 29 held for private handling, 35 waiting, 260 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (0 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (1 in the last 24 hours), 30 per week (1 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
-Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 21 repositories are held for them. Counts only.
+Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
-Of 21 held repositories: 4 have private vulnerability reporting, 10 have none (look for SECURITY.md), 1 unknown, 6 no repository known. Held with no confirmed private channel: 17.
+Of 22 held repositories: 5 have private vulnerability reporting, 10 have none (look for SECURITY.md), 1 unknown, 6 no repository known. Held with no confirmed private channel: 17.
 
 ### Waiting (a later run may send)
 
 | Reason | Servers |
 |---|---|
-| weak signals only | 24 |
+| weak signals only | 25 |
+| stale grade or failed re-test | 5 |
 | graded once; waits for a repeat run | 4 |
-| stale grade or failed re-test | 3 |
 | flaky across repeat runs | 1 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 155 |
-| no GitHub repository | 42 |
+| nothing to fix (an A, or no check to name) | 153 |
+| no GitHub repository | 43 |
 | no tool reached (hygiene-only) | 38 |
-| already got its one issue | 7 |
+| already got its one issue | 8 |
 | repository not found | 7 |
 | package in a subfolder of a larger repository | 4 |
 | archived | 2 |

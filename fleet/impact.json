@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "mode": "real",
   "summary": {
-    "notified": 8,
+    "notified": 9,
     "byChannel": {
-      "issue": 8
+      "issue": 9
     },
     "released": 0,
     "improved": 0,
@@ -14,11 +14,11 @@
     "medianDaysToImprovement": null,
     "topFixedChecks": [],
     "base": {
-      "servers": 208,
-      "released": 69,
-      "improved": 4,
+      "servers": 207,
+      "released": 68,
+      "improved": 3,
       "regressed": 3,
-      "medianDaysToImprovement": 7.5
+      "medianDaysToImprovement": 7
     }
   },
   "notices": [
@@ -54,7 +54,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -99,7 +99,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -149,7 +149,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -197,7 +197,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -245,7 +245,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -293,7 +293,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -341,7 +341,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -389,7 +389,55 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
+      "attribution": {
+        "direct": {
+          "issueReferenced": false,
+          "fixCommitMentionsSealmark": false,
+          "closedByMaintainerWithFix": false,
+          "badgeAdded": false
+        },
+        "actedOnSealmark": false,
+        "improvedWithDirectSignal": false,
+        "label": "no new version yet"
+      }
+    },
+    {
+      "channel": "issue",
+      "id": "cyanheads-git",
+      "repo": "cyanheads/git-mcp-server",
+      "also": [],
+      "at": "2026-12-11",
+      "postedAt": "2026-12-11T15:36:33.865Z",
+      "version": "3.0.1",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 76,
+      "url": "https://github.com/cyanheads/git-mcp-server/issues/76",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot",
+      "after": [],
+      "released": false,
+      "improved": false,
+      "firstImprovement": null,
+      "regressed": false,
+      "latest": null,
+      "fixed": null,
+      "broke": null,
+      "evidence": {
+        "issueState": "open",
+        "closedByMaintainer": false,
+        "maintainerCommented": false,
+        "issueReferenced": false,
+        "closedByCommit": false,
+        "badgeNow": false,
+        "commitMentionsSealmark": false,
+        "releaseMentionsSealmark": false
+      },
+      "checkedAt": "2026-12-11",
       "attribution": {
         "direct": {
           "issueReferenced": false,
