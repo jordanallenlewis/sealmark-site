@@ -1,6 +1,6 @@
 # Owner notices: week of 2026-12-07
 
-Written by `fleet/notify-owners.mjs` on 2026-12-11. "Last 7 days" is 2026-12-05 to 2026-12-11.
+Written by `fleet/notify-owners.mjs` on 2026-12-12. "Last 7 days" is 2026-12-06 to 2026-12-12.
 
 | | Last 7 days | All time |
 |---|---|---|
@@ -25,11 +25,11 @@ None.
 
 None.
 
-## Where every graded server stands (2026-12-11)
+## Where every graded server stands (2026-12-12)
 
-325 graded servers: 1 sent or drafted this run, 29 held for private handling, 35 waiting, 260 skipped.
+325 graded servers: 0 sent or drafted this run, 29 held for private handling, 33 waiting, 263 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (1 in the last 24 hours), 30 per week (1 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (1 in the last 24 hours), 30 per week (2 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
@@ -39,19 +39,19 @@ Of 22 held repositories: 5 have private vulnerability reporting, 10 have none (l
 
 | Reason | Servers |
 |---|---|
-| weak signals only | 25 |
-| stale grade or failed re-test | 5 |
+| weak signals only | 24 |
 | graded once; waits for a repeat run | 4 |
+| stale grade or failed re-test | 4 |
 | flaky across repeat runs | 1 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 153 |
-| no GitHub repository | 43 |
-| no tool reached (hygiene-only) | 38 |
-| already got its one issue | 8 |
+| nothing to fix (an A, or no check to name) | 154 |
+| no GitHub repository | 42 |
+| no tool reached (hygiene-only) | 40 |
+| already got its one issue | 9 |
 | repository not found | 7 |
 | package in a subfolder of a larger repository | 4 |
 | archived | 2 |
