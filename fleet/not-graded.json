@@ -1,11 +1,11 @@
 {
   "count": 166,
   "byReason": {
-    "missing-runtime": 13,
-    "initialize-timeout": 15,
-    "bad-launch": 20,
-    "exited-no-error": 66,
     "dependency-resolution": 28,
+    "missing-runtime": 13,
+    "initialize-timeout": 16,
+    "exited-no-error": 66,
+    "bad-launch": 19,
     "not-mcp-server": 3,
     "needs-service": 4,
     "needs-credentials": 15,
@@ -13,18 +13,32 @@
   },
   "servers": [
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.84",
+      "id": "bourdon",
+      "version": "0.32.4",
       "lastTried": "2026-12-13",
-      "attempts": 56,
+      "attempts": 3,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.86",
+      "lastTried": "2026-12-13",
+      "attempts": 57,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.48",
+      "version": "4.15.49",
       "lastTried": "2026-12-13",
-      "attempts": 16,
+      "attempts": 17,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "d4vinci-scrapling",
+      "version": "0.5.4",
+      "lastTried": "2026-12-13",
+      "attempts": 4,
+      "reason": "dependency-resolution"
     },
     {
       "id": "dosco-deeporg",
@@ -41,17 +55,31 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.5.3",
+      "id": "enarro-mcp",
+      "version": "0.3.3",
       "lastTried": "2026-12-13",
-      "attempts": 17,
+      "attempts": 5,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "evalstate-fast-agent",
+      "version": "0.10.83",
+      "lastTried": "2026-12-13",
+      "attempts": 8,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.5.4",
+      "lastTried": "2026-12-13",
+      "attempts": 18,
       "reason": "bad-launch"
     },
     {
       "id": "marker-inc-korea-autorag",
-      "version": "2.17.4",
+      "version": "2.17.5",
       "lastTried": "2026-12-13",
-      "attempts": 21,
+      "attempts": 22,
       "reason": "initialize-timeout"
     },
     {
@@ -63,24 +91,31 @@
     },
     {
       "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.5",
+      "version": "bla-agents-3.10.7",
       "lastTried": "2026-12-13",
-      "attempts": 32,
+      "attempts": 33,
       "reason": "missing-runtime"
     },
     {
       "id": "samanhappy-mcphub",
-      "version": "1.3.12",
+      "version": "1.3.13",
       "lastTried": "2026-12-13",
-      "attempts": 18,
-      "reason": "bad-launch"
+      "attempts": 19,
+      "reason": "initialize-timeout"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "5.14.55",
+      "version": "6.3.0",
       "lastTried": "2026-12-13",
-      "attempts": 42,
+      "attempts": 43,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.7.5",
+      "lastTried": "2026-12-13",
+      "attempts": 14,
+      "reason": "bad-launch"
     },
     {
       "id": "czlonkowski-n8n-mcp",
@@ -95,20 +130,6 @@
       "lastTried": "2026-12-12",
       "attempts": 1,
       "reason": "bad-launch"
-    },
-    {
-      "id": "enarro-mcp",
-      "version": "0.3.0",
-      "lastTried": "2026-12-12",
-      "attempts": 4,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "evalstate-fast-agent",
-      "version": "0.10.82",
-      "lastTried": "2026-12-12",
-      "attempts": 7,
-      "reason": "exited-no-error"
     },
     {
       "id": "minishlab-semble",
@@ -129,13 +150,6 @@
       "version": "0.30.1",
       "lastTried": "2026-12-12",
       "attempts": 19,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.7.4",
-      "lastTried": "2026-12-12",
-      "attempts": 13,
       "reason": "bad-launch"
     },
     {
@@ -249,13 +263,6 @@
       "lastTried": "2026-12-08",
       "attempts": 2,
       "reason": "needs-service"
-    },
-    {
-      "id": "d4vinci-scrapling",
-      "version": "0.5.3",
-      "lastTried": "2026-12-07",
-      "attempts": 3,
-      "reason": "dependency-resolution"
     },
     {
       "id": "evil0ctal-douyin-tiktok-download-api",
@@ -773,13 +780,6 @@
       "version": "0.1.3",
       "lastTried": "2026-11-15",
       "attempts": 1,
-      "reason": "dependency-resolution"
-    },
-    {
-      "id": "bourdon",
-      "version": "0.32.3",
-      "lastTried": "2026-11-15",
-      "attempts": 2,
       "reason": "dependency-resolution"
     },
     {

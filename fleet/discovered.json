@@ -1774,5 +1774,17 @@
     "name": "@formyl/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @formyl/mcp@0.1.1"
+  },
+  {
+    "id": "peerfoundry-mcp",
+    "name": "@peerfoundry/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @peerfoundry/mcp@0.2.0"
+  },
+  {
+    "id": "swarmcns",
+    "name": "swarmcns",
+    "ecosystem": "pypi",
+    "launch": "uvx swarmcns==2.1.0 mcp serve"
   }
 ]
