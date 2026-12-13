@@ -1,17 +1,17 @@
 # Owner notices: week of 2026-12-07
 
-Written by `fleet/notify-owners.mjs` on 2026-12-12. "Last 7 days" is 2026-12-06 to 2026-12-12.
+Written by `fleet/notify-owners.mjs` on 2026-12-13. "Last 7 days" is 2026-12-07 to 2026-12-13.
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 2 | 9 |
+| Issues opened | 3 | 10 |
 | Repositories that replied | 0 | 0 |
 | Replies from people | 0 | 0 |
 | Removal or recheck requests | 0 | 0 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
-Notified servers, letter now against the letter in the notice: 0 up, 0 down, 9 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
+Notified servers, letter now against the letter in the notice: 0 up, 0 down, 10 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
 
 ## Replies in the last 7 days
 
@@ -25,11 +25,11 @@ None.
 
 None.
 
-## Where every graded server stands (2026-12-12)
+## Where every graded server stands (2026-12-13)
 
-325 graded servers: 0 sent or drafted this run, 29 held for private handling, 33 waiting, 263 skipped.
+326 graded servers: 1 sent or drafted this run, 29 held for private handling, 31 waiting, 265 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (1 in the last 24 hours), 30 per week (2 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (2 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
@@ -40,8 +40,8 @@ Of 22 held repositories: 5 have private vulnerability reporting, 10 have none (l
 | Reason | Servers |
 |---|---|
 | weak signals only | 24 |
-| graded once; waits for a repeat run | 4 |
 | stale grade or failed re-test | 4 |
+| graded once; waits for a repeat run | 2 |
 | flaky across repeat runs | 1 |
 
 ### Skipped (until something changes)
@@ -49,10 +49,10 @@ Of 22 held repositories: 5 have private vulnerability reporting, 10 have none (l
 | Reason | Servers |
 |---|---|
 | nothing to fix (an A, or no check to name) | 154 |
-| no GitHub repository | 42 |
+| no GitHub repository | 43 |
 | no tool reached (hygiene-only) | 40 |
 | already got its one issue | 9 |
-| repository not found | 7 |
+| repository not found | 8 |
 | package in a subfolder of a larger repository | 4 |
 | archived | 2 |
 | launch line not reproducible as written | 2 |

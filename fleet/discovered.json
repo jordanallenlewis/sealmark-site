@@ -1768,5 +1768,11 @@
     "name": "thetoolstore-mcp",
     "ecosystem": "npm",
     "launch": "npx -y thetoolstore-mcp@1.0.1"
+  },
+  {
+    "id": "formyl-mcp",
+    "name": "@formyl/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @formyl/mcp@0.1.1"
   }
 ]
