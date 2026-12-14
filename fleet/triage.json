@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-13T22:00:41.000Z",
+  "generatedAt": "2026-12-14T14:42:00.200Z",
   "window": 600,
   "graded": 446,
   "failed": 154,
   "clusters": [
     {
       "servers": [
-        "vaaya-mcp",
         "himalayas-mcp",
-        "smartclip-mcp"
+        "smartclip-mcp",
+        "vaaya-mcp"
       ],
       "key": "slow:run",
       "kind": "slow-path",

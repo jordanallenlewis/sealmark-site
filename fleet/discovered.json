@@ -1786,5 +1786,17 @@
     "name": "swarmcns",
     "ecosystem": "pypi",
     "launch": "uvx swarmcns==2.1.0 mcp serve"
+  },
+  {
+    "id": "impractical-ai-motion",
+    "name": "@impractical-ai/motion",
+    "ecosystem": "npm",
+    "launch": "npx -y @impractical-ai/motion@0.1.24 mcp"
+  },
+  {
+    "id": "scenepond",
+    "name": "scenepond",
+    "ecosystem": "npm",
+    "launch": "npx -y scenepond@0.2.0"
   }
 ]

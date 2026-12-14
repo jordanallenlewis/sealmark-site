@@ -1,11 +1,11 @@
 # Owner-notice impact
 
-Written 2026-12-13 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-13.
+Written 2026-12-14 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-14.
 
 | | Notified | Base rate (never notified) |
 |---|---|---|
 | Servers | 10 | 207 |
-| Released a new version since | 0 (0%) | 69 (33%) |
+| Released a new version since | 0 (0%) | 70 (34%) |
 | Improved after notice (better letter on a new version) | 0 (0%; n/a of releasers) | 3 (1%; 4% of releasers) |
 | Regressed (worse letter on a new version) | 0 | 3 |
 | Median days to first improvement | n/a | 7 |
