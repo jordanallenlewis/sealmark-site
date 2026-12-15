@@ -1798,5 +1798,23 @@
     "name": "scenepond",
     "ecosystem": "npm",
     "launch": "npx -y scenepond@0.2.0"
+  },
+  {
+    "id": "agami-core",
+    "name": "agami-core",
+    "ecosystem": "pypi",
+    "launch": "uvx agami-core==0.10.0"
+  },
+  {
+    "id": "cvil-deepchart-mcp",
+    "name": "@cvil/deepchart-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @cvil/deepchart-mcp@0.1.1"
+  },
+  {
+    "id": "lamatic-docs-mcp",
+    "name": "@lamatic/docs-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @lamatic/docs-mcp@1.0.0"
   }
 ]

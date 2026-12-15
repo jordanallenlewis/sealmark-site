@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "notices": {
     "agent-bev-mcp-server": {
       "state": "none",
@@ -11,11 +11,11 @@
       "retestedAt": null
     },
     "cyanheads-git": {
-      "state": "none",
+      "state": "closed",
       "noticedAt": "2026-12-11",
       "issueUrl": "https://github.com/cyanheads/git-mcp-server/issues/76",
-      "repliedAt": null,
-      "closedAt": null,
+      "repliedAt": "2026-12-14",
+      "closedAt": "2026-12-14",
       "stillFailing": false,
       "retestedAt": null
     },
@@ -29,10 +29,10 @@
       "retestedAt": null
     },
     "ink-q-agy-fast": {
-      "state": "none",
+      "state": "replied",
       "noticedAt": "2026-12-13",
       "issueUrl": "https://github.com/INK-Q/agy-fast/issues/206",
-      "repliedAt": null,
+      "repliedAt": "2026-12-15",
       "closedAt": null,
       "stillFailing": false,
       "retestedAt": null

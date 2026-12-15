@@ -156,7 +156,8 @@
       "number": 76,
       "url": "https://github.com/cyanheads/git-mcp-server/issues/76",
       "badgeAtNotice": false,
-      "author": "sealmark-bot"
+      "author": "sealmark-bot",
+      "repliedAt": "2026-12-14"
     },
     {
       "channel": "issue",
@@ -174,21 +175,34 @@
       "number": 206,
       "url": "https://github.com/INK-Q/agy-fast/issues/206",
       "badgeAtNotice": false,
-      "author": "sealmark-bot"
+      "author": "sealmark-bot",
+      "repliedAt": "2026-12-15"
     }
   ],
   "emails": [],
-  "replies": [],
+  "replies": [
+    {
+      "id": 7703706132,
+      "repo": "cyanheads/git-mcp-server",
+      "number": 76,
+      "url": "https://github.com/cyanheads/git-mcp-server/issues/76#issuecomment-7703706132",
+      "user": "cyanheads",
+      "at": "2026-12-14T15:12:39Z",
+      "kind": "reply"
+    },
+    {
+      "id": 7725617596,
+      "repo": "INK-Q/agy-fast",
+      "number": 206,
+      "url": "https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7725617596",
+      "user": "INK-Q",
+      "at": "2026-12-15T06:15:29Z",
+      "kind": "recheck"
+    }
+  ],
   "failures": [],
   "negative": [],
   "runs": [
-    {
-      "date": "2026-11-27",
-      "live": true,
-      "eligible": 0,
-      "sent": 0,
-      "explained": false
-    },
     {
       "date": "2026-11-28",
       "live": true,
@@ -391,6 +405,13 @@
       "eligible": 0,
       "sent": 0,
       "explained": false
+    },
+    {
+      "date": "2026-12-15",
+      "live": true,
+      "eligible": 0,
+      "sent": 0,
+      "explained": false
     }
   ],
   "private": [
@@ -404,5 +425,9 @@
       "at": "2026-11-20",
       "postedAt": "2026-11-20T20:05:53.205Z"
     }
-  ]
+  ],
+  "tracking": {
+    "number": 161,
+    "url": "https://github.com/jordanallenlewis/sealmark-site/issues/161"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "mode": "real",
   "summary": {
     "notified": 10,
@@ -10,7 +10,7 @@
     "improved": 0,
     "regressed": 0,
     "improvedWithDirectSignal": 0,
-    "actedOnSealmark": 1,
+    "actedOnSealmark": 2,
     "medianDaysToImprovement": null,
     "topFixedChecks": [],
     "base": {
@@ -54,7 +54,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -99,7 +99,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -149,7 +149,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -197,7 +197,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -245,7 +245,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -293,7 +293,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -341,7 +341,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -389,7 +389,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -419,6 +419,7 @@
       "url": "https://github.com/cyanheads/git-mcp-server/issues/76",
       "badgeAtNotice": false,
       "author": "sealmark-bot",
+      "repliedAt": "2026-12-14",
       "after": [],
       "released": false,
       "improved": false,
@@ -428,16 +429,16 @@
       "fixed": null,
       "broke": null,
       "evidence": {
-        "issueState": "open",
-        "closedByMaintainer": false,
-        "maintainerCommented": false,
+        "issueState": "closed",
+        "closedByMaintainer": true,
+        "maintainerCommented": true,
         "issueReferenced": false,
         "closedByCommit": false,
         "badgeNow": false,
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -467,6 +468,7 @@
       "url": "https://github.com/INK-Q/agy-fast/issues/206",
       "badgeAtNotice": false,
       "author": "sealmark-bot",
+      "repliedAt": "2026-12-15",
       "after": [],
       "released": false,
       "improved": false,
@@ -478,24 +480,24 @@
       "evidence": {
         "issueState": "open",
         "closedByMaintainer": false,
-        "maintainerCommented": false,
-        "issueReferenced": false,
+        "maintainerCommented": true,
+        "issueReferenced": true,
         "closedByCommit": false,
         "badgeNow": false,
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "attribution": {
         "direct": {
-          "issueReferenced": false,
+          "issueReferenced": true,
           "fixCommitMentionsSealmark": false,
           "closedByMaintainerWithFix": false,
           "badgeAdded": false
         },
-        "actedOnSealmark": false,
+        "actedOnSealmark": true,
         "improvedWithDirectSignal": false,
-        "label": "no new version yet"
+        "label": "acted on Sealmark"
       }
     }
   ]

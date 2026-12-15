@@ -1,13 +1,13 @@
 # Owner notices: week of 2026-12-14
 
-Written by `fleet/notify-owners.mjs` on 2026-12-14. "Last 7 days" is 2026-12-08 to 2026-12-14.
+Written by `fleet/notify-owners.mjs` on 2026-12-15. "Last 7 days" is 2026-12-09 to 2026-12-15.
 
 | | Last 7 days | All time |
 |---|---|---|
 | Issues opened | 3 | 10 |
-| Repositories that replied | 0 | 0 |
-| Replies from people | 0 | 0 |
-| Removal or recheck requests | 0 | 0 |
+| Repositories that replied | 2 | 2 |
+| Replies from people | 2 | 2 |
+| Removal or recheck requests | 1 | 1 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
@@ -19,36 +19,36 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 
 ### Removal or recheck requests
 
-None.
+- 2026-12-15 **recheck**: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7725617596
 
 ### Other replies
 
-None.
+- 2026-12-14: @cyanheads on cyanheads/git-mcp-server#76: https://github.com/cyanheads/git-mcp-server/issues/76#issuecomment-7703706132
 
-## Where every graded server stands (2026-12-14)
+## Where every graded server stands (2026-12-15)
 
-330 graded servers: 0 sent or drafted this run, 30 held for private handling, 33 waiting, 267 skipped.
+333 graded servers: 0 sent or drafted this run, 30 held for private handling, 33 waiting, 270 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (3 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 23 repositories are held for them. Counts only.
 
-Of 23 held repositories: 5 have private vulnerability reporting, 11 have none (look for SECURITY.md), 1 unknown, 6 no repository known. Held with no confirmed private channel: 18.
+Of 23 held repositories: 5 have private vulnerability reporting, 10 have none (look for SECURITY.md), 2 unknown, 6 no repository known. Held with no confirmed private channel: 18.
 
 ### Waiting (a later run may send)
 
 | Reason | Servers |
 |---|---|
 | weak signals only | 25 |
-| stale grade or failed re-test | 5 |
+| stale grade or failed re-test | 4 |
 | graded once; waits for a repeat run | 2 |
-| flaky across repeat runs | 1 |
+| flaky across repeat runs | 2 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 154 |
+| nothing to fix (an A, or no check to name) | 157 |
 | no GitHub repository | 43 |
 | no tool reached (hygiene-only) | 41 |
 | already got its one issue | 10 |
