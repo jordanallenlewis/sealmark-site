@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "mode": "real",
   "summary": {
-    "notified": 10,
+    "notified": 11,
     "byChannel": {
-      "issue": 10
+      "issue": 11
     },
     "released": 0,
     "improved": 0,
@@ -15,7 +15,7 @@
     "topFixedChecks": [],
     "base": {
       "servers": 207,
-      "released": 70,
+      "released": 71,
       "improved": 3,
       "regressed": 3,
       "medianDaysToImprovement": 7
@@ -54,7 +54,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -99,7 +99,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -149,7 +149,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -197,7 +197,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -245,7 +245,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -293,7 +293,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -341,7 +341,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -389,7 +389,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -438,7 +438,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -487,7 +487,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -498,6 +498,54 @@
         "actedOnSealmark": true,
         "improvedWithDirectSignal": false,
         "label": "acted on Sealmark"
+      }
+    },
+    {
+      "channel": "issue",
+      "id": "fame-mcp",
+      "repo": "sorezkilab/fame-mcp",
+      "also": [],
+      "at": "2026-12-16",
+      "postedAt": "2026-12-16T08:53:21.543Z",
+      "version": "1.0.0",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 1,
+      "url": "https://github.com/sorezkilab/fame-mcp/issues/1",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot",
+      "after": [],
+      "released": false,
+      "improved": false,
+      "firstImprovement": null,
+      "regressed": false,
+      "latest": null,
+      "fixed": null,
+      "broke": null,
+      "evidence": {
+        "issueState": "open",
+        "closedByMaintainer": false,
+        "maintainerCommented": false,
+        "issueReferenced": false,
+        "closedByCommit": false,
+        "badgeNow": false,
+        "commitMentionsSealmark": false,
+        "releaseMentionsSealmark": false
+      },
+      "checkedAt": "2026-12-16",
+      "attribution": {
+        "direct": {
+          "issueReferenced": false,
+          "fixCommitMentionsSealmark": false,
+          "closedByMaintainerWithFix": false,
+          "badgeAdded": false
+        },
+        "actedOnSealmark": false,
+        "improvedWithDirectSignal": false,
+        "label": "no new version yet"
       }
     }
   ]

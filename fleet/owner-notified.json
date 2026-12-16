@@ -177,6 +177,24 @@
       "badgeAtNotice": false,
       "author": "sealmark-bot",
       "repliedAt": "2026-12-15"
+    },
+    {
+      "channel": "issue",
+      "id": "fame-mcp",
+      "repo": "sorezkilab/fame-mcp",
+      "also": [],
+      "at": "2026-12-16",
+      "postedAt": "2026-12-16T08:53:21.543Z",
+      "version": "1.0.0",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 1,
+      "url": "https://github.com/sorezkilab/fame-mcp/issues/1",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot"
     }
   ],
   "emails": [],
@@ -203,13 +221,6 @@
   "failures": [],
   "negative": [],
   "runs": [
-    {
-      "date": "2026-11-28",
-      "live": true,
-      "eligible": 0,
-      "sent": 0,
-      "explained": false
-    },
     {
       "date": "2026-11-28",
       "live": true,
@@ -411,6 +422,13 @@
       "live": true,
       "eligible": 0,
       "sent": 0,
+      "explained": false
+    },
+    {
+      "date": "2026-12-16",
+      "live": true,
+      "eligible": 1,
+      "sent": 1,
       "explained": false
     }
   ],

@@ -1816,5 +1816,11 @@
     "name": "@lamatic/docs-mcp",
     "ecosystem": "npm",
     "launch": "npx -y @lamatic/docs-mcp@1.0.0"
+  },
+  {
+    "id": "ask-yi-mcp",
+    "name": "ask-yi-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y ask-yi-mcp@1.0.0"
   }
 ]

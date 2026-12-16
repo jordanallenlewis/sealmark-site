@@ -1,17 +1,17 @@
 # Owner notices: week of 2026-12-14
 
-Written by `fleet/notify-owners.mjs` on 2026-12-15. "Last 7 days" is 2026-12-09 to 2026-12-15.
+Written by `fleet/notify-owners.mjs` on 2026-12-16. "Last 7 days" is 2026-12-10 to 2026-12-16.
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 3 | 10 |
+| Issues opened | 4 | 11 |
 | Repositories that replied | 2 | 2 |
 | Replies from people | 2 | 2 |
 | Removal or recheck requests | 1 | 1 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
-Notified servers, letter now against the letter in the notice: 0 up, 0 down, 10 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
+Notified servers, letter now against the letter in the notice: 0 up, 0 down, 11 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
 
 ## Replies in the last 7 days
 
@@ -25,15 +25,15 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 
 - 2026-12-14: @cyanheads on cyanheads/git-mcp-server#76: https://github.com/cyanheads/git-mcp-server/issues/76#issuecomment-7703706132
 
-## Where every graded server stands (2026-12-15)
+## Where every graded server stands (2026-12-16)
 
-333 graded servers: 0 sent or drafted this run, 30 held for private handling, 33 waiting, 270 skipped.
+334 graded servers: 1 sent or drafted this run, 29 held for private handling, 32 waiting, 272 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (3 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
-Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 23 repositories are held for them. Counts only.
+Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
-Of 23 held repositories: 5 have private vulnerability reporting, 10 have none (look for SECURITY.md), 2 unknown, 6 no repository known. Held with no confirmed private channel: 18.
+Of 22 held repositories: 4 have private vulnerability reporting, 10 have none (look for SECURITY.md), 2 unknown, 6 no repository known. Held with no confirmed private channel: 18.
 
 ### Waiting (a later run may send)
 
@@ -41,14 +41,14 @@ Of 23 held repositories: 5 have private vulnerability reporting, 10 have none (l
 |---|---|
 | weak signals only | 25 |
 | stale grade or failed re-test | 4 |
-| graded once; waits for a repeat run | 2 |
 | flaky across repeat runs | 2 |
+| graded once; waits for a repeat run | 1 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 157 |
+| nothing to fix (an A, or no check to name) | 159 |
 | no GitHub repository | 43 |
 | no tool reached (hygiene-only) | 41 |
 | already got its one issue | 10 |

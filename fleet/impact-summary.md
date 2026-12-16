@@ -1,11 +1,11 @@
 # Owner-notice impact
 
-Written 2026-12-15 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-15.
+Written 2026-12-16 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-16.
 
 | | Notified | Base rate (never notified) |
 |---|---|---|
-| Servers | 10 | 207 |
-| Released a new version since | 0 (0%) | 70 (34%) |
+| Servers | 11 | 207 |
+| Released a new version since | 0 (0%) | 71 (34%) |
 | Improved after notice (better letter on a new version) | 0 (0%; n/a of releasers) | 3 (1%; 4% of releasers) |
 | Regressed (worse letter on a new version) | 0 | 3 |
 | Median days to first improvement | n/a | 7 |
@@ -14,7 +14,7 @@ Written 2026-12-15 by `fleet/impact.mjs`. Internal: not published on sealmark.de
 
 "Improved after notice" is correlation: read it against the base rate. "Acted on Sealmark" needs direct evidence (our issue referenced by a commit or PR, a commit message naming Sealmark, a maintainer closing our issue with a fix, or the badge added after the notice). The grader changes too, so a letter can move without the server changing.
 
-Notices by channel: issue 10.
+Notices by channel: issue 11.
 
 ## Checks fixed most often (failing at notice, passing on the latest new version)
 
