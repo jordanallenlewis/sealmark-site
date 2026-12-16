@@ -84,7 +84,8 @@
       "number": 15,
       "url": "https://github.com/Abhiindigloo/EvalHarness/issues/15",
       "badgeAtNotice": false,
-      "author": "sealmark-bot"
+      "author": "sealmark-bot",
+      "repliedAt": "2026-12-16"
     },
     {
       "channel": "issue",
@@ -195,6 +196,24 @@
       "url": "https://github.com/sorezkilab/fame-mcp/issues/1",
       "badgeAtNotice": false,
       "author": "sealmark-bot"
+    },
+    {
+      "channel": "issue",
+      "id": "confs-ai",
+      "repo": "mimeticinc/confs-ai-mcp",
+      "also": [],
+      "at": "2026-12-16",
+      "postedAt": "2026-12-16T21:22:21.950Z",
+      "version": "1.1.1",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 2,
+      "url": "https://github.com/mimeticinc/confs-ai-mcp/issues/2",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot"
     }
   ],
   "emails": [],
@@ -216,18 +235,20 @@
       "user": "INK-Q",
       "at": "2026-12-15T06:15:29Z",
       "kind": "recheck"
+    },
+    {
+      "id": 7777462021,
+      "repo": "Abhiindigloo/EvalHarness",
+      "number": 15,
+      "url": "https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7777462021",
+      "user": "Abhiindigloo",
+      "at": "2026-12-16T16:11:54Z",
+      "kind": "reply"
     }
   ],
   "failures": [],
   "negative": [],
   "runs": [
-    {
-      "date": "2026-11-28",
-      "live": true,
-      "eligible": 0,
-      "sent": 0,
-      "explained": false
-    },
     {
       "date": "2026-11-29",
       "live": true,
@@ -422,6 +443,13 @@
       "live": true,
       "eligible": 0,
       "sent": 0,
+      "explained": false
+    },
+    {
+      "date": "2026-12-16",
+      "live": true,
+      "eligible": 1,
+      "sent": 1,
       "explained": false
     },
     {

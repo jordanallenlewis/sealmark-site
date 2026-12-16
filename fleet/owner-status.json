@@ -19,6 +19,15 @@
       "stillFailing": false,
       "retestedAt": null
     },
+    "fame-mcp": {
+      "state": "none",
+      "noticedAt": "2026-12-16",
+      "issueUrl": "https://github.com/sorezkilab/fame-mcp/issues/1",
+      "repliedAt": null,
+      "closedAt": null,
+      "stillFailing": false,
+      "retestedAt": null
+    },
     "hostbeam-mcp": {
       "state": "none",
       "noticedAt": "2026-11-14",
@@ -47,13 +56,13 @@
       "retestedAt": null
     },
     "model-finder-mcp": {
-      "state": "none",
+      "state": "fixed",
       "noticedAt": "2026-11-17",
       "issueUrl": "https://github.com/Abhiindigloo/EvalHarness/issues/15",
-      "repliedAt": null,
+      "repliedAt": "2026-12-16",
       "closedAt": null,
       "stillFailing": false,
-      "retestedAt": null
+      "retestedAt": "2026-12-16"
     },
     "paraplex-mcp": {
       "state": "none",
