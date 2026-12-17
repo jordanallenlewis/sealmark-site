@@ -5,8 +5,8 @@ Written 2026-12-17 by `fleet/impact.mjs`. Internal: not published on sealmark.de
 | | Notified | Base rate (never notified) |
 |---|---|---|
 | Servers | 12 | 207 |
-| Released a new version since | 2 (17%) | 72 (35%) |
-| Improved after notice (better letter on a new version) | 1 (8%; 50% of releasers) | 4 (2%; 6% of releasers) |
+| Released a new version since | 2 (17%) | 73 (35%) |
+| Improved after notice (better letter on a new version) | 1 (8%; 50% of releasers) | 4 (2%; 5% of releasers) |
 | Regressed (worse letter on a new version) | 0 | 3 |
 | Median days to first improvement | 29 | 7.5 |
 | Acted on Sealmark (direct evidence) | 2 | not measured |

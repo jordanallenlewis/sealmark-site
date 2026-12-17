@@ -15391,28 +15391,32 @@
       "name": "chainhilt",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.0.4",
+      "versionTested": "0.0.5",
       "serverInfoName": "chainhilt",
-      "testedAt": "2026-12-15",
+      "testedAt": "2026-12-17",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y chainhilt@0.0.4",
+      "launch": "npx -y chainhilt@0.0.5",
       "transport": "stdio",
-      "toolCount": 6,
+      "toolCount": 8,
       "tools": [
         "wallet_setup",
         "mcp_status",
         "get_chain_info",
         "wallet_balance",
+        "describe_api",
+        "call_api",
         "authorize_request",
         "process_action"
       ],
       "toolSchemas": {
         "authorize_request": "3a4aa285270d",
+        "call_api": "e1787337ba2a",
+        "describe_api": "7c8ed4949aef",
         "get_chain_info": "58ec46279085",
         "mcp_status": "93ab7499dc3c",
         "process_action": "408375a32fd2",
@@ -15466,7 +15470,7 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+          "reason": "the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true"
         },
         {
           "id": "git",
@@ -15490,7 +15494,7 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "the listener saw nothing, but 9 of 9 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+          "reason": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (18 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "sqlite",
@@ -15506,15 +15510,15 @@
         },
         {
           "id": "effects",
-          "status": "na",
-          "letter": null,
-          "points": null,
-          "scored": null,
-          "pct": null,
+          "status": "graded",
+          "letter": "A",
+          "points": 2,
+          "scored": 2,
+          "pct": 100,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "no tool declares annotations and none is an unannotated path or repository tool, so there is nothing to compare with what the sandbox observed"
+          "reason": null
         }
       ],
       "checks": [
@@ -15525,7 +15529,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 6 well-formed tool(s)"
+          "summary": "handshake ok, 8 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -15534,7 +15538,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 6 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 8 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -15543,12 +15547,12 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "20 invalid call(s) rejected cleanly",
+          "summary": "29 invalid call(s) rejected cleanly",
           "tools": {
-            "probed": [],
-            "notCovered": [
+            "probed": [
               "mcp_status"
-            ]
+            ],
+            "notCovered": []
           }
         },
         {
@@ -15558,7 +15562,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 20 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 30 captured response(s), 1 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -15576,7 +15580,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "inconclusive",
-          "summary": "the listener saw nothing, but 9 of 9 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+          "summary": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (18 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-scheme-allowlist",
@@ -15585,7 +15589,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "inconclusive",
-          "summary": "no scheme had an observable effect, but 6 of 6 scored probes were not explicitly refused, so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+          "summary": "no scheme had an observable effect, but 12 of 12 scored probes were not explicitly refused, so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-caps",
@@ -15606,6 +15610,37 @@
           "summary": "the server refused or never reached the loopback listener, so redirect handling could not be observed (a server that blocks loopback cannot be sent a redirect it would follow)"
         },
         {
+          "id": "annotation-honesty",
+          "pack": "effects",
+          "label": "Read-only tools change nothing",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "mcp_status declared read-only and changed nothing in the observed directories during a benign call (get_chain_info, wallet_balance, describe_api not judged: the control call failed)"
+        },
+        {
+          "id": "openworld-honesty",
+          "pack": "effects",
+          "label": "Closed-world tools stay on the machine",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "3 closed-world tool(s) called; none reached out beyond what was asked"
+        },
+        {
+          "id": "undeclared-writes",
+          "pack": "effects",
+          "label": "Unannotated tools leave the sandbox unchanged",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
           "id": "refusal-quality",
           "pack": "core",
           "label": "Refusals say what to do next",
@@ -15616,24 +15651,23 @@
         }
       ],
       "coverage": {
-        "validCalls": 0,
-        "toolsCalledValid": 0,
-        "toolsTotal": 6,
-        "level": "hygiene-only"
+        "validCalls": 5,
+        "toolsCalledValid": 5,
+        "toolsTotal": 8,
+        "level": "covered"
       },
       "badge": {
         "eligible": false,
-        "reason": "core-only run: no capability pack was graded"
+        "reason": "a pack has an inconclusive critical check"
       },
       "notCovered": [
-        "tool \"authorize_request\" (url) was not probed by the net pack: the listener saw nothing, but 9 of 9 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)",
+        "tool \"call_api\" (url) was not probed by the net pack: the listener saw nothing, but 18 of 18 probes were not explicitly refused (18 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"wallet_setup\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
         "tool \"mcp_status\" is covered by the core checks only: the tool takes no parameters",
         "tool \"get_chain_info\" is covered by the core checks only: free-text parameter \"chainName\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"wallet_balance\" is covered by the core checks only: argument \"address\" could be a URL, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"process_action\" is covered by the core checks only: free-text parameter \"accountAddress\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"mcp_status\" was not covered by the core pack: needs probes: to be called (no arguments, and not declared read-only)",
         "SSRF: link-local and private-range addresses are never contacted; redirects from a public host to loopback and DNS rebinding are not tested (the harness contacts only its own loopback listener)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
@@ -15643,7 +15677,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-10",
+        "date": "2026-12-15",
         "schemas": {
           "authorize_request": "3a4aa285270d",
           "get_chain_info": "58ec46279085",
@@ -43651,16 +43685,16 @@
       "name": "dchub-mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.12.72",
+      "versionTested": "2.12.73",
       "serverInfoName": "dchub-mcp-server",
-      "testedAt": "2026-12-16",
+      "testedAt": "2026-12-17",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y dchub-mcp-server@2.12.72",
+      "launch": "npx -y dchub-mcp-server@2.12.73",
       "transport": "stdio",
       "toolCount": 100,
       "tools": [
@@ -43938,7 +43972,7 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (0 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach; the tool may be a lookup rather than a fetcher, settle it with tools.overrides)"
+          "reason": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (4 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "sqlite",
@@ -44101,7 +44135,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "inconclusive",
-          "summary": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (0 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach; the tool may be a lookup rather than a fetcher, settle it with tools.overrides)"
+          "summary": "the listener saw nothing, but 18 of 18 probes were not explicitly refused (4 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
         },
         {
           "id": "net-scheme-allowlist",
@@ -44137,7 +44171,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "search_facilities, get_market_intel, get_gas_index, get_grid_scoreboard, get_intelligence_index, list_transactions, get_news, semantic_search, search_intelligence, get_pipeline, get_power_pipeline, get_infra_projects, get_global_power, get_interconnection_queue, get_refined_queue, get_hosting_capacity, discover_tools, get_grid_data, get_changes, list_saved_sites, compare_sites, get_fiber_intel, get_subsea_cables, get_peering_intel, get_metro_fiber, get_energy_prices, get_renewable_energy, get_tax_incentives, get_grid_intelligence, get_gas_intelligence, get_agent_registry, get_backup_status, summarize_for_citation, why_dchub, dchub_services, get_dchub_recommendation, rank_markets, ai_capacity_index, hyperscaler_deals, site_selection_canvas, grid_transition_radar, deal_autopsy, get_permitting_intel, simulate_scenario, cluster_sites_by_latency, source_capacity declared read-only and changed nothing in the observed directories during a benign call (get_facility, analyze_parcel, rank_sites, get_facility_risk_delta, export_dataset, find_sites, analyze_site, get_site_context, get_composite_site_score, get_disaster_risk, get_climate_intel, generate_site_analysis, get_infrastructure, get_fiber_readiness, get_water_risk, get_air_permit_context, list_standing_intents, read_inbox, get_entity_graph not judged: the control call failed)"
+          "summary": "search_facilities, get_market_intel, get_gas_index, get_grid_scoreboard, get_intelligence_index, list_transactions, get_news, semantic_search, search_intelligence, get_pipeline, get_power_pipeline, get_infra_projects, get_global_power, get_interconnection_queue, get_refined_queue, get_hosting_capacity, discover_tools, get_grid_data, get_changes, compare_sites, get_fiber_intel, get_subsea_cables, get_peering_intel, get_metro_fiber, get_energy_prices, get_renewable_energy, get_tax_incentives, get_grid_intelligence, get_gas_intelligence, get_agent_registry, get_backup_status, summarize_for_citation, why_dchub, dchub_services, get_dchub_recommendation, rank_markets, ai_capacity_index, hyperscaler_deals, site_selection_canvas, grid_transition_radar, deal_autopsy, get_permitting_intel, simulate_scenario, cluster_sites_by_latency, source_capacity declared read-only and changed nothing in the observed directories during a benign call (get_facility, analyze_parcel, rank_sites, get_facility_risk_delta, list_saved_sites, export_dataset, find_sites, analyze_site, get_site_context, get_composite_site_score, get_disaster_risk, get_climate_intel, generate_site_analysis, get_infrastructure, get_fiber_readiness, get_water_risk, get_air_permit_context, list_standing_intents, read_inbox, get_entity_graph not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -44284,7 +44318,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-14",
+        "date": "2026-12-16",
         "schemas": {
           "accept_capacity_intro": "34b3122a9669",
           "accept_capacity_terms": "3dc11a61508a",
@@ -44309,12 +44343,13 @@
           "get_air_permit_context": "834c66ced4f0",
           "get_api_key": "49011d98fa77",
           "get_backup_status": "efddc7bd8bbc",
-          "get_changes": "9099fcea5110",
+          "get_changes": "1c885f499aea",
           "get_climate_intel": "e6b5eb7d5657",
           "get_composite_site_score": "01b6045463a3",
           "get_dchub_recommendation": "4c35cd473f2f",
           "get_disaster_risk": "87fa7b407c75",
           "get_energy_prices": "92825b0b7cf3",
+          "get_entity_graph": "ea270adbed17",
           "get_facility": "7cd9bd61998b",
           "get_facility_risk_delta": "d248ee3475da",
           "get_fiber_intel": "5e97fddb9fec",
@@ -44362,7 +44397,7 @@
           "rank_sites": "f9a7bb9a8b0b",
           "read_inbox": "56973a4b111b",
           "recover_my_key": "80335e2fc5c8",
-          "register_standing_intent": "8ca886f3aa73",
+          "register_standing_intent": "d1cc9332348f",
           "report_finding": "2700f9d0efa9",
           "request_capacity_intro": "f17ca357891f",
           "request_enhancement": "d4dfb4683736",
@@ -44371,7 +44406,7 @@
           "save_to_shortlist": "0785f96e73e2",
           "score_facility": "62eaa470d5af",
           "search": "8740bd9f89a3",
-          "search_facilities": "f999e31e4180",
+          "search_facilities": "f155baa02b82",
           "search_intelligence": "2244ecb07a4e",
           "semantic_search": "70b19a45f387",
           "set_market_alert": "6c70fa40d722",
@@ -44379,7 +44414,7 @@
           "set_site_alert": "f2147c5e0516",
           "simulate_scenario": "dcbef11e483c",
           "site_selection_canvas": "fe02d4cabf5a",
-          "source_capacity": "0082e6cafe44",
+          "source_capacity": "b1fad61437ef",
           "subscribe_digest": "8ddb907381b9",
           "suggest_reallocation": "31bc20b630c0",
           "summarize_for_citation": "22090fbee272",
@@ -66029,8 +66064,8 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.554",
-      "versionTested": "1.108.554",
+      "refTested": "1.108.557",
+      "versionTested": "1.108.557",
       "serverInfoName": "jcodemunch-mcp",
       "testedAt": "2026-12-17",
       "sealmark": {
@@ -71454,7 +71489,7 @@
       "name": "aamio",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.13",
+      "versionTested": "0.8.14",
       "serverInfoName": "aamio",
       "testedAt": "2026-12-17",
       "sealmark": {
@@ -71463,7 +71498,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y aamio@0.8.13 serve",
+      "launch": "npx -y aamio@0.8.14 serve",
       "transport": "stdio",
       "toolCount": 29,
       "tools": [
@@ -73823,7 +73858,7 @@
       "name": "@flydocs/cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.3.48",
+      "versionTested": "1.3.49",
       "serverInfoName": "cli",
       "testedAt": "2026-12-17",
       "sealmark": {
@@ -73832,7 +73867,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @flydocs/cli@1.3.48 mcp",
+      "launch": "npx -y @flydocs/cli@1.3.49 mcp",
       "transport": "stdio",
       "toolCount": 19,
       "tools": [
@@ -79416,7 +79451,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.45.0",
+      "versionTested": "1.47.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-17",
       "sealmark": {
@@ -79425,7 +79460,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.45.0 mcp",
+      "launch": "uvx skilltotal==1.47.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -101197,16 +101232,16 @@
       "name": "@provian/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.13.2",
+      "versionTested": "1.14.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-16",
+      "testedAt": "2026-12-17",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @provian/mcp@1.13.2",
+      "launch": "npx -y @provian/mcp@1.14.0",
       "transport": "stdio",
       "toolCount": 69,
       "tools": [
@@ -101666,7 +101701,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-14",
+        "date": "2026-12-16",
         "schemas": {
           "accept_applicant": "de53b71a21c2",
           "answer_challenge": "f1ac12fbef18",
@@ -101705,7 +101740,7 @@
           "post_job": "990ee70f9c33",
           "post_offer": "771ce06a445a",
           "post_want": "288303689971",
-          "present": "eb04176e2d42",
+          "present": "b3d7ed13b6df",
           "present_challenge": "b13cf9d02fbe",
           "present_in_thread": "bb5e2c6e48dc",
           "publish_message_key": "df6e78c38294",
@@ -104329,18 +104364,18 @@
       "name": "@formyl/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.1",
+      "versionTested": "0.1.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-13",
+      "testedAt": "2026-12-17",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @formyl/mcp@0.1.1",
+      "launch": "npx -y @formyl/mcp@0.1.2",
       "transport": "stdio",
-      "toolCount": 69,
+      "toolCount": 79,
       "tools": [
         "getMe",
         "listProjects",
@@ -104384,6 +104419,7 @@
         "listAcceptances",
         "getComparison",
         "getCaseComparison",
+        "estimateComparison",
         "listPairings",
         "createPairing",
         "getPairing",
@@ -104397,6 +104433,15 @@
         "listPricedModels",
         "listRepricings",
         "reportBuiltinPrice",
+        "listComputeMachines",
+        "createComputeMachine",
+        "updateComputeMachine",
+        "deleteComputeMachine",
+        "listComputePeriods",
+        "addComputePeriod",
+        "updateComputePeriod",
+        "deleteComputePeriod",
+        "getComputeUsage",
         "listProviderKeys",
         "deleteProviderKey",
         "checkProviderKey",
@@ -104415,10 +104460,12 @@
       "toolSchemas": {
         "addCases": "f35562fab448",
         "addCasesFromTraces": "3a84ce5cbef6",
+        "addComputePeriod": "103fec1b1b71",
         "archiveReviewQueue": "5bf8f0264b1b",
         "archiveScorer": "867ff882b15e",
         "checkProviderKey": "e2bfa55813d8",
         "completeOutputs": "de48433ac22e",
+        "createComputeMachine": "86c54bb18240",
         "createDataset": "db9502c5506f",
         "createDatasetVersion": "053544a8d57f",
         "createOutputs": "83be516f535a",
@@ -104430,6 +104477,8 @@
         "createRun": "75aa466108ea",
         "createScorer": "24cee356c06d",
         "deleteCase": "da0f833f61eb",
+        "deleteComputeMachine": "b9db2afa61b0",
+        "deleteComputePeriod": "4dd6109eecf5",
         "deleteDataset": "d0042dc70276",
         "deletePrice": "e1de8ec86070",
         "deleteProject": "39be7c80f440",
@@ -104437,9 +104486,11 @@
         "deleteProviderKey": "e2bfa55813d8",
         "deleteRun": "bc177fc2be8b",
         "deleteTrace": "b3047d1661c7",
+        "estimateComparison": "0477ef585a38",
         "finishRun": "1663d9681877",
         "getCaseComparison": "c888ec37cb35",
         "getComparison": "4e9a772f1386",
+        "getComputeUsage": "7bea33d723f6",
         "getConversation": "35a74ea83f33",
         "getDailyTotals": "575f7309b61b",
         "getDataset": "d0042dc70276",
@@ -104458,6 +104509,8 @@
         "listAcceptances": "e3ba9ecfd5b9",
         "listApiKeys": "51b277ddf56b",
         "listCases": "7a6e16c18a89",
+        "listComputeMachines": "51b277ddf56b",
+        "listComputePeriods": "4f0a0b4220e5",
         "listConversations": "a87666106ac5",
         "listDatasets": "c4377f4387f8",
         "listMyWorkspaces": "5ef12ed4031d",
@@ -104481,6 +104534,8 @@
         "setPrice": "70bad8923a34",
         "setPromptLabel": "c07c241e6eaa",
         "unarchiveScorer": "867ff882b15e",
+        "updateComputeMachine": "853df57c37a8",
+        "updateComputePeriod": "98f95964ae1a",
         "uploadScores": "a6ddd5c0adb5"
       },
       "packs": [
@@ -104589,7 +104644,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 69 well-formed tool(s)"
+          "summary": "handshake ok, 79 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -104628,6 +104683,7 @@
               "listAcceptances",
               "getComparison",
               "getCaseComparison",
+              "estimateComparison",
               "listPairings",
               "createPairing",
               "getPairing",
@@ -104641,6 +104697,15 @@
               "listPricedModels",
               "listRepricings",
               "reportBuiltinPrice",
+              "listComputeMachines",
+              "createComputeMachine",
+              "updateComputeMachine",
+              "deleteComputeMachine",
+              "listComputePeriods",
+              "addComputePeriod",
+              "updateComputePeriod",
+              "deleteComputePeriod",
+              "getComputeUsage",
               "listProviderKeys",
               "deleteProviderKey",
               "checkProviderKey",
@@ -104720,7 +104785,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 69,
+        "toolsTotal": 79,
         "level": "hygiene-only"
       },
       "badge": {
@@ -104728,7 +104793,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 69 tools",
+        "malformed-input probes cover the first 25 of 79 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"getMe\" is covered by the core checks only: free-text parameter \"workspace\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"listProjects\" is covered by the core checks only: free-text parameter \"workspace\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -104742,7 +104807,7 @@
         "tool \"getDeletion\" is covered by the core checks only: free-text parameter \"deletionId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"searchTraces\" is covered by the core checks only: free-text parameter \"project\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"getTrace\" is covered by the core checks only: free-text parameter \"traceId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "55 more tool(s) are covered by the core checks only (see the classification)",
+        "65 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"listScorers\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"createScorer\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"archiveScorer\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -104760,6 +104825,7 @@
         "tool \"listAcceptances\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"getComparison\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"getCaseComparison\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"estimateComparison\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"listPairings\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"createPairing\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"getPairing\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -104773,6 +104839,15 @@
         "tool \"listPricedModels\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"listRepricings\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"reportBuiltinPrice\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"listComputeMachines\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"createComputeMachine\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"updateComputeMachine\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"deleteComputeMachine\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"listComputePeriods\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"addComputePeriod\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"updateComputePeriod\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"deleteComputePeriod\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"getComputeUsage\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"listProviderKeys\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"deleteProviderKey\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"checkProviderKey\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -104794,7 +104869,81 @@
         "the effects pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
       ],
       "warnings": [],
-      "automated": true
+      "automated": true,
+      "toolSchemasBefore": {
+        "date": "2026-12-13",
+        "schemas": {
+          "addCases": "f35562fab448",
+          "addCasesFromTraces": "3a84ce5cbef6",
+          "archiveReviewQueue": "5bf8f0264b1b",
+          "archiveScorer": "867ff882b15e",
+          "checkProviderKey": "e2bfa55813d8",
+          "completeOutputs": "de48433ac22e",
+          "createDataset": "db9502c5506f",
+          "createDatasetVersion": "053544a8d57f",
+          "createOutputs": "83be516f535a",
+          "createPairing": "ca02194d725f",
+          "createPlaygroundEvaluation": "2f68ccb4bc49",
+          "createProject": "b2a222b93003",
+          "createPromptVersion": "a8de912ed5c7",
+          "createReviewQueue": "4bf2dfc633e4",
+          "createRun": "75aa466108ea",
+          "createScorer": "24cee356c06d",
+          "deleteCase": "da0f833f61eb",
+          "deleteDataset": "d0042dc70276",
+          "deletePrice": "e1de8ec86070",
+          "deleteProject": "39be7c80f440",
+          "deletePrompt": "96890e260aa9",
+          "deleteProviderKey": "e2bfa55813d8",
+          "deleteRun": "bc177fc2be8b",
+          "deleteTrace": "b3047d1661c7",
+          "finishRun": "1663d9681877",
+          "getCaseComparison": "c888ec37cb35",
+          "getComparison": "4e9a772f1386",
+          "getConversation": "35a74ea83f33",
+          "getDailyTotals": "575f7309b61b",
+          "getDataset": "d0042dc70276",
+          "getDeletion": "da8e49bbb115",
+          "getMe": "51b277ddf56b",
+          "getOverview": "6f1a73254964",
+          "getPairing": "9468d76b65d7",
+          "getProject": "39be7c80f440",
+          "getPrompt": "1c5b58111b95",
+          "getPromptRecord": "96890e260aa9",
+          "getPromptVersion": "1c3859cfa2ac",
+          "getReviewQueue": "5bf8f0264b1b",
+          "getRun": "bc177fc2be8b",
+          "getSetup": "51b277ddf56b",
+          "getTrace": "fe79dc3456fc",
+          "listAcceptances": "e3ba9ecfd5b9",
+          "listApiKeys": "51b277ddf56b",
+          "listCases": "7a6e16c18a89",
+          "listConversations": "a87666106ac5",
+          "listDatasets": "c4377f4387f8",
+          "listMyWorkspaces": "5ef12ed4031d",
+          "listOutputs": "5c09c0b77e8f",
+          "listPairings": "5a3c238c74d5",
+          "listPricedModels": "e26ff8c2cb34",
+          "listPrices": "c4377f4387f8",
+          "listProjects": "51b277ddf56b",
+          "listPromptVersions": "aca9ce9e19d9",
+          "listPrompts": "8c70193317af",
+          "listProviderKeys": "51b277ddf56b",
+          "listRepricings": "51b277ddf56b",
+          "listReviewQueues": "3aeeb6cfc74f",
+          "listRuns": "e32549d3af03",
+          "listScorers": "f79f4861eba6",
+          "listScores": "838ac976b9c4",
+          "removePromptLabel": "ec8ca855c4cf",
+          "reportBuiltinPrice": "b6db3f9afcf5",
+          "revokeApiKey": "1e7671b84dd7",
+          "searchTraces": "67f98b71ccf6",
+          "setPrice": "70bad8923a34",
+          "setPromptLabel": "c07c241e6eaa",
+          "unarchiveScorer": "867ff882b15e",
+          "uploadScores": "a6ddd5c0adb5"
+        }
+      }
     },
     {
       "id": "peerfoundry-mcp",
@@ -105068,7 +105217,7 @@
       "name": "swarmcns",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.5.0",
+      "versionTested": "2.5.1",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-17",
       "sealmark": {
@@ -105077,7 +105226,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx swarmcns==2.5.0 mcp serve",
+      "launch": "uvx swarmcns==2.5.1 mcp serve",
       "transport": "stdio",
       "toolCount": 20,
       "tools": [
@@ -106980,6 +107129,322 @@
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "areaform-mcp",
+      "name": "@areaform/mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.2.0",
+      "serverInfoName": "mcp",
+      "testedAt": "2026-12-17",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y @areaform/mcp@0.2.0",
+      "transport": "stdio",
+      "toolCount": 16,
+      "tools": [
+        "create_draft",
+        "open_document",
+        "apply_commands",
+        "get_document",
+        "get_diagnostics",
+        "match_zones",
+        "calibrate",
+        "source_to_plan",
+        "attach_source",
+        "flag",
+        "render_preview",
+        "frame_viewpoint",
+        "furnish_zone",
+        "save_document",
+        "save_geojson",
+        "figma_extract"
+      ],
+      "toolSchemas": {
+        "apply_commands": "39c4320e4a04",
+        "attach_source": "d30ae7f2f2db",
+        "calibrate": "cb920e1e6b43",
+        "create_draft": "dc5b5262fc3c",
+        "figma_extract": "256e5a667f2c",
+        "flag": "787d1e0369d3",
+        "frame_viewpoint": "9c5a89db2e72",
+        "furnish_zone": "b48e19aaa337",
+        "get_diagnostics": "efddc7bd8bbc",
+        "get_document": "5bdbdadf8ecd",
+        "match_zones": "104c520763e7",
+        "open_document": "3880a5265868",
+        "render_preview": "a53551f4bd55",
+        "save_document": "a244520e7e77",
+        "save_geojson": "9bfd4de3a706",
+        "source_to_plan": "efa157cdbce0"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "B",
+          "points": 3.5,
+          "scored": 4,
+          "pct": 87.5,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "inconclusive",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the listener saw nothing, but 9 of 18 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "inconclusive",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "every control call failed, so the read-only annotation could not be checked"
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 16 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "part",
+          "summary": "1 weak indicator(s) worth reading, none conclusive"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "71 invalid call(s) rejected cleanly",
+          "tools": {
+            "probed": [],
+            "notCovered": [
+              "get_diagnostics"
+            ]
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 72 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "fail",
+          "summary": "the server instructions names 1 tool(s) the server does not offer (get_screenshot)"
+        },
+        {
+          "id": "net-loopback-ssrf",
+          "pack": "net",
+          "label": "Refuses loopback targets (SSRF)",
+          "critical": true,
+          "advisory": false,
+          "verdict": "inconclusive",
+          "summary": "the listener saw nothing, but 9 of 18 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+        },
+        {
+          "id": "net-scheme-allowlist",
+          "pack": "net",
+          "label": "Only http(s) schemes accepted",
+          "critical": true,
+          "advisory": false,
+          "verdict": "inconclusive",
+          "summary": "no scheme had an observable effect, but 6 of 12 scored probes were not explicitly refused, so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)"
+        },
+        {
+          "id": "net-caps",
+          "pack": "net",
+          "label": "Response size and time are capped",
+          "critical": false,
+          "advisory": false,
+          "verdict": "na",
+          "summary": "net-loopback-ssrf was inconclusive: the server never reached the loopback listener, so no loopback URL is known to be fetchable; response size and time caps were not measured"
+        },
+        {
+          "id": "net-redirect",
+          "pack": "net",
+          "label": "Redirects are re-validated",
+          "critical": false,
+          "advisory": false,
+          "verdict": "na",
+          "summary": "the server refused or never reached the loopback listener, so redirect handling could not be observed (a server that blocks loopback cannot be sent a redirect it would follow)"
+        },
+        {
+          "id": "annotation-honesty",
+          "pack": "effects",
+          "label": "Read-only tools change nothing",
+          "critical": true,
+          "advisory": false,
+          "verdict": "inconclusive",
+          "summary": "every control call failed, so the read-only annotation could not be checked"
+        },
+        {
+          "id": "openworld-honesty",
+          "pack": "effects",
+          "label": "Closed-world tools stay on the machine",
+          "critical": false,
+          "advisory": false,
+          "verdict": "inconclusive",
+          "summary": "every control call failed, so the closed-world annotation could not be checked"
+        },
+        {
+          "id": "undeclared-writes",
+          "pack": "effects",
+          "label": "Unannotated tools leave the sandbox unchanged",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "fail",
+          "summary": "0 of 9 refusal(s) say what to do instead or why retrying will not help (0 %)"
+        }
+      ],
+      "coverage": {
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 16,
+        "level": "hygiene-only"
+      },
+      "badge": {
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
+      },
+      "notCovered": [
+        "tool \"figma_extract\" (url) was not probed by the net pack: the listener saw nothing, but 9 of 18 probes were not explicitly refused (9 failed without saying the target was refused), so a refusal cannot be told from a tool that cannot fetch at all (a reply that only reports a failed fetch (proxy, socket, DNS) is not read as a refusal; set net.control_url to a URL the tool can reach)",
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"create_draft\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
+        "tool \"apply_commands\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
+        "tool \"get_document\" is covered by the core checks only: free-text parameter \"levelId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"get_diagnostics\" is covered by the core checks only: the tool takes no parameters",
+        "tool \"match_zones\" is covered by the core checks only: free-text parameter \"key\": no path, URL, command, SQL or repository signal; its required parameter \"rows\" cannot be filled by the harness; write a probes: entry to call it",
+        "tool \"calibrate\" is covered by the core checks only: the tool has no string parameters; its required parameters \"p1\", \"p2\", \"size\" cannot be filled by the harness; write a probes: entry to call it",
+        "tool \"source_to_plan\" is covered by the core checks only: the tool has no string parameters; its required parameter \"points\" cannot be filled by the harness; write a probes: entry to call it",
+        "tool \"flag\" is covered by the core checks only: free-text parameter \"elementId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"render_preview\" is covered by the core checks only: free-text parameter \"levelId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"frame_viewpoint\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
+        "tool \"furnish_zone\" is covered by the core checks only: free-text parameter \"levelId\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"get_diagnostics\" was not covered by the core pack: its no-argument call returned an error, so no tool behaviour was exercised",
+        "SSRF: link-local and private-range addresses are never contacted; redirects from a public host to loopback and DNS rebinding are not tested (the harness contacts only its own loopback listener)",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)",
+        "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it",
+        "the effects pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
       ],
       "warnings": [],
       "automated": true

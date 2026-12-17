@@ -1822,5 +1822,11 @@
     "name": "ask-yi-mcp",
     "ecosystem": "npm",
     "launch": "npx -y ask-yi-mcp@1.0.0"
+  },
+  {
+    "id": "areaform-mcp",
+    "name": "@areaform/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @areaform/mcp@0.2.0"
   }
 ]

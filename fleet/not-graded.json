@@ -1,8 +1,8 @@
 {
   "count": 171,
   "byReason": {
-    "dependency-resolution": 30,
     "missing-runtime": 15,
+    "dependency-resolution": 30,
     "initialize-timeout": 14,
     "exited-no-error": 68,
     "bad-launch": 20,
@@ -13,6 +13,13 @@
   },
   "servers": [
     {
+      "id": "apify-apify-mcp-server",
+      "version": "0.25.1",
+      "lastTried": "2026-12-17",
+      "attempts": 16,
+      "reason": "missing-runtime"
+    },
+    {
       "id": "bourdon",
       "version": "0.32.6",
       "lastTried": "2026-12-17",
@@ -21,16 +28,23 @@
     },
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.97",
+      "version": "4.25.98",
       "lastTried": "2026-12-17",
-      "attempts": 61,
+      "attempts": 62,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.53",
+      "version": "4.15.55",
       "lastTried": "2026-12-17",
-      "attempts": 20,
+      "attempts": 21,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chromedevtools-chrome-devtools-mcp",
+      "version": "chrome-devtools-mcp-v1.17.0",
+      "lastTried": "2026-12-17",
+      "attempts": 6,
       "reason": "missing-runtime"
     },
     {
@@ -62,10 +76,24 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.22",
+      "id": "google-gemini-gemini-cli",
+      "version": "0.74.1",
       "lastTried": "2026-12-17",
-      "attempts": 47,
+      "attempts": 10,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "jerbouma-financetoolkit",
+      "version": "2.4.5",
+      "lastTried": "2026-12-17",
+      "attempts": 9,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.23",
+      "lastTried": "2026-12-17",
+      "attempts": 48,
       "reason": "exited-no-error"
     },
     {
@@ -81,6 +109,13 @@
       "lastTried": "2026-12-17",
       "attempts": 7,
       "reason": "bad-launch"
+    },
+    {
+      "id": "mobile-next-mobile-mcp",
+      "version": "1.0.23",
+      "lastTried": "2026-12-17",
+      "attempts": 8,
+      "reason": "missing-runtime"
     },
     {
       "id": "qybaihe-bla",
@@ -139,13 +174,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "google-gemini-gemini-cli",
-      "version": "0.74.0",
-      "lastTried": "2026-12-16",
-      "attempts": 9,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "sinogate-mcp",
       "version": "0.2.24",
       "lastTried": "2026-12-16",
@@ -193,13 +221,6 @@
       "lastTried": "2026-12-15",
       "attempts": 2,
       "reason": "bad-launch"
-    },
-    {
-      "id": "apify-apify-mcp-server",
-      "version": "0.25.0",
-      "lastTried": "2026-12-14",
-      "attempts": 15,
-      "reason": "missing-runtime"
     },
     {
       "id": "borealhost-mcp",
@@ -258,13 +279,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "mobile-next-mobile-mcp",
-      "version": "1.0.22",
-      "lastTried": "2026-12-13",
-      "attempts": 7,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "droidrun-mobilerun",
       "version": "1.0.0",
       "lastTried": "2026-12-12",
@@ -291,20 +305,6 @@
       "lastTried": "2026-12-10",
       "attempts": 10,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chromedevtools-chrome-devtools-mcp",
-      "version": "chrome-devtools-mcp-v1.16.0",
-      "lastTried": "2026-12-10",
-      "attempts": 5,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "jerbouma-financetoolkit",
-      "version": "2.4.4",
-      "lastTried": "2026-12-10",
-      "attempts": 8,
-      "reason": "dependency-resolution"
     },
     {
       "id": "starithm-toolkit",
