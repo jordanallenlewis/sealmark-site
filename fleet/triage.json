@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T21:22:00.460Z",
+  "generatedAt": "2026-12-17T06:18:43.155Z",
   "window": 600,
-  "graded": 472,
-  "failed": 128,
+  "graded": 478,
+  "failed": 122,
   "clusters": [
     {
       "servers": [
@@ -15,8 +15,8 @@
       "labels": [
         "performance"
       ],
-      "title": "Slow runs: 4 servers took over 5 min or timed out",
-      "count": 4,
+      "title": "Slow runs: 5 servers took over 5 min or timed out",
+      "count": 5,
       "detail": "Longest: 420 s. Find which probe or pack dominates and add a per-probe budget."
     }
   ],

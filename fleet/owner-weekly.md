@@ -1,13 +1,13 @@
 # Owner notices: week of 2026-12-14
 
-Written by `fleet/notify-owners.mjs` on 2026-12-16. "Last 7 days" is 2026-12-10 to 2026-12-16.
+Written by `fleet/notify-owners.mjs` on 2026-12-17. "Last 7 days" is 2026-12-11 to 2026-12-17.
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 5 | 12 |
+| Issues opened | 4 | 12 |
 | Repositories that replied | 3 | 3 |
-| Replies from people | 3 | 3 |
-| Removal or recheck requests | 1 | 1 |
+| Replies from people | 4 | 4 |
+| Removal or recheck requests | 2 | 2 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
@@ -19,6 +19,7 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 
 ### Removal or recheck requests
 
+- 2026-12-16 **recheck**: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7786508687
 - 2026-12-15 **recheck**: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7725617596
 
 ### Other replies
@@ -26,11 +27,11 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 - 2026-12-16: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7777462021
 - 2026-12-14: @cyanheads on cyanheads/git-mcp-server#76: https://github.com/cyanheads/git-mcp-server/issues/76#issuecomment-7703706132
 
-## Where every graded server stands (2026-12-16)
+## Where every graded server stands (2026-12-17)
 
-334 graded servers: 1 sent or drafted this run, 29 held for private handling, 29 waiting, 275 skipped.
+334 graded servers: 0 sent or drafted this run, 29 held for private handling, 30 waiting, 275 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (1 in the last 24 hours), 30 per week (4 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (2 in the last 24 hours), 30 per week (5 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
@@ -41,17 +42,17 @@ Of 22 held repositories: 4 have private vulnerability reporting, 10 have none (l
 | Reason | Servers |
 |---|---|
 | weak signals only | 24 |
-| stale grade or failed re-test | 3 |
+| stale grade or failed re-test | 4 |
 | flaky across repeat runs | 2 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 160 |
+| nothing to fix (an A, or no check to name) | 159 |
 | no GitHub repository | 43 |
 | no tool reached (hygiene-only) | 42 |
-| already got its one issue | 11 |
+| already got its one issue | 12 |
 | repository not found | 8 |
 | package in a subfolder of a larger repository | 4 |
 | archived | 2 |

@@ -1,10 +1,19 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "notices": {
     "agent-bev-mcp-server": {
       "state": "none",
       "noticedAt": "2026-11-17",
       "issueUrl": "https://github.com/agent-bev/bev-door/issues/4",
+      "repliedAt": null,
+      "closedAt": null,
+      "stillFailing": false,
+      "retestedAt": null
+    },
+    "confs-ai": {
+      "state": "none",
+      "noticedAt": "2026-12-16",
+      "issueUrl": "https://github.com/mimeticinc/confs-ai-mcp/issues/2",
       "repliedAt": null,
       "closedAt": null,
       "stillFailing": false,

@@ -1,17 +1,80 @@
 {
-  "count": 169,
+  "count": 171,
   "byReason": {
-    "exited-no-error": 66,
+    "missing-runtime": 15,
+    "exited-no-error": 68,
+    "initialize-timeout": 15,
     "dependency-resolution": 30,
-    "missing-runtime": 14,
     "needs-service": 4,
-    "initialize-timeout": 16,
     "bad-launch": 19,
     "not-mcp-server": 3,
     "needs-credentials": 15,
     "unknown": 2
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.96",
+      "lastTried": "2026-12-17",
+      "attempts": 60,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.52",
+      "lastTried": "2026-12-17",
+      "attempts": 19,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "doorlessai-explainer-video",
+      "version": null,
+      "lastTried": "2026-12-17",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.50",
+      "lastTried": "2026-12-17",
+      "attempts": 28,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "enarro-mcp",
+      "version": "0.3.17",
+      "lastTried": "2026-12-17",
+      "attempts": 10,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "marker-inc-korea-autorag",
+      "version": "2.18.0",
+      "lastTried": "2026-12-17",
+      "attempts": 23,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.13",
+      "lastTried": "2026-12-17",
+      "attempts": 38,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.3.3",
+      "lastTried": "2026-12-17",
+      "attempts": 47,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "supercorp-ai-supergateway",
+      "version": "4.5.0",
+      "lastTried": "2026-12-17",
+      "attempts": 1,
+      "reason": "missing-runtime"
+    },
     {
       "id": "arxhr007-aliens-eye",
       "version": "2.13.1",
@@ -27,32 +90,11 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.94",
-      "lastTried": "2026-12-16",
-      "attempts": 59,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "contextpulse-contextpulse",
       "version": "0.1.6",
       "lastTried": "2026-12-16",
       "attempts": 3,
       "reason": "needs-service"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "3.28.48",
-      "lastTried": "2026-12-16",
-      "attempts": 27,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "enarro-mcp",
-      "version": "0.3.16",
-      "lastTried": "2026-12-16",
-      "attempts": 9,
-      "reason": "exited-no-error"
     },
     {
       "id": "evalstate-fast-agent",
@@ -69,24 +111,10 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.12",
-      "lastTried": "2026-12-16",
-      "attempts": 37,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "samanhappy-mcphub",
       "version": "1.3.14",
       "lastTried": "2026-12-16",
       "attempts": 20,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.2.0",
-      "lastTried": "2026-12-16",
-      "attempts": 46,
       "reason": "initialize-timeout"
     },
     {
@@ -123,13 +151,6 @@
       "lastTried": "2026-12-15",
       "attempts": 8,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.51",
-      "lastTried": "2026-12-15",
-      "attempts": 18,
-      "reason": "missing-runtime"
     },
     {
       "id": "kuguai-cli",
@@ -214,13 +235,6 @@
       "lastTried": "2026-12-13",
       "attempts": 18,
       "reason": "bad-launch"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.17.5",
-      "lastTried": "2026-12-13",
-      "attempts": 22,
-      "reason": "initialize-timeout"
     },
     {
       "id": "mobile-next-mobile-mcp",
