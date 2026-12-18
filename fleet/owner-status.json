@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "notices": {
     "agent-bev-mcp-server": {
       "state": "none",
@@ -47,13 +47,13 @@
       "retestedAt": null
     },
     "ink-q-agy-fast": {
-      "state": "replied",
+      "state": "fixed",
       "noticedAt": "2026-12-13",
       "issueUrl": "https://github.com/INK-Q/agy-fast/issues/206",
       "repliedAt": "2026-12-15",
-      "closedAt": null,
+      "closedAt": "2026-12-18",
       "stillFailing": false,
-      "retestedAt": null
+      "retestedAt": "2026-12-18"
     },
     "mirastack-redfish-mcp": {
       "state": "none",

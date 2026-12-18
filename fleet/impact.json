@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "mode": "real",
   "summary": {
     "notified": 12,
     "byChannel": {
       "issue": 12
     },
-    "released": 2,
-    "improved": 1,
+    "released": 3,
+    "improved": 2,
     "regressed": 0,
-    "improvedWithDirectSignal": 1,
+    "improvedWithDirectSignal": 2,
     "actedOnSealmark": 2,
-    "medianDaysToImprovement": 29,
+    "medianDaysToImprovement": 17,
     "topFixedChecks": [],
     "base": {
       "servers": 207,
@@ -54,7 +54,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -99,7 +99,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -149,7 +149,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -197,7 +197,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -262,7 +262,7 @@
         "commitMentionsSealmark": true,
         "releaseMentionsSealmark": true
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -310,7 +310,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -358,7 +358,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -406,7 +406,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -466,7 +466,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -497,34 +497,50 @@
       "badgeAtNotice": false,
       "author": "sealmark-bot",
       "repliedAt": "2026-12-15",
-      "after": [],
-      "released": false,
-      "improved": false,
-      "firstImprovement": null,
+      "after": [
+        {
+          "version": "0.4.0",
+          "testedAt": "2026-12-18",
+          "letter": "A",
+          "failing": []
+        }
+      ],
+      "released": true,
+      "improved": true,
+      "firstImprovement": {
+        "version": "0.4.0",
+        "testedAt": "2026-12-18",
+        "letter": "A",
+        "days": 5
+      },
       "regressed": false,
-      "latest": null,
-      "fixed": null,
-      "broke": null,
+      "latest": {
+        "version": "0.4.0",
+        "letter": "A",
+        "testedAt": "2026-12-18"
+      },
+      "fixed": [],
+      "broke": [],
       "evidence": {
-        "issueState": "open",
-        "closedByMaintainer": false,
+        "issueState": "closed",
+        "closedByMaintainer": true,
         "maintainerCommented": true,
         "issueReferenced": true,
         "closedByCommit": false,
         "badgeNow": false,
-        "commitMentionsSealmark": false,
-        "releaseMentionsSealmark": false
+        "commitMentionsSealmark": true,
+        "releaseMentionsSealmark": true
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": true,
-          "fixCommitMentionsSealmark": false,
-          "closedByMaintainerWithFix": false,
+          "fixCommitMentionsSealmark": true,
+          "closedByMaintainerWithFix": true,
           "badgeAdded": false
         },
         "actedOnSealmark": true,
-        "improvedWithDirectSignal": false,
+        "improvedWithDirectSignal": true,
         "label": "acted on Sealmark"
       }
     },
@@ -563,7 +579,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -611,7 +627,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "attribution": {
         "direct": {
           "issueReferenced": false,

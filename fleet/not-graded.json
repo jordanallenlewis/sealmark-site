@@ -2,9 +2,9 @@
   "count": 171,
   "byReason": {
     "missing-runtime": 15,
-    "dependency-resolution": 30,
-    "initialize-timeout": 14,
     "exited-no-error": 68,
+    "initialize-timeout": 14,
+    "dependency-resolution": 30,
     "bad-launch": 20,
     "needs-service": 4,
     "not-mcp-server": 3,
@@ -12,6 +12,41 @@
     "unknown": 2
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.102",
+      "lastTried": "2026-12-18",
+      "attempts": 63,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "el4cteo-fast-anything",
+      "version": "3.1.0",
+      "lastTried": "2026-12-18",
+      "attempts": 2,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "goodnight000-api-anything",
+      "version": "0.8.0",
+      "lastTried": "2026-12-18",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.24",
+      "lastTried": "2026-12-18",
+      "attempts": 49,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.3.4",
+      "lastTried": "2026-12-18",
+      "attempts": 48,
+      "reason": "initialize-timeout"
+    },
     {
       "id": "apify-apify-mcp-server",
       "version": "0.25.1",
@@ -25,13 +60,6 @@
       "lastTried": "2026-12-17",
       "attempts": 5,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.98",
-      "lastTried": "2026-12-17",
-      "attempts": 62,
-      "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -90,13 +118,6 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.23",
-      "lastTried": "2026-12-17",
-      "attempts": 48,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "marker-inc-korea-autorag",
       "version": "2.18.0",
       "lastTried": "2026-12-17",
@@ -130,13 +151,6 @@
       "lastTried": "2026-12-17",
       "attempts": 21,
       "reason": "bad-launch"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.3.3",
-      "lastTried": "2026-12-17",
-      "attempts": 47,
-      "reason": "initialize-timeout"
     },
     {
       "id": "supercorp-ai-supergateway",
@@ -265,13 +279,6 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "el4cteo-fast-anything",
-      "version": "3.0.0",
-      "lastTried": "2026-12-13",
-      "attempts": 1,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "haris-musa-excel-mcp-server",
       "version": "2.5.4",
       "lastTried": "2026-12-13",
@@ -319,13 +326,6 @@
       "lastTried": "2026-12-09",
       "attempts": 1,
       "reason": "not-mcp-server"
-    },
-    {
-      "id": "goodnight000-api-anything",
-      "version": "0.7.0",
-      "lastTried": "2026-12-09",
-      "attempts": 3,
-      "reason": "exited-no-error"
     },
     {
       "id": "evil0ctal-douyin-tiktok-download-api",
