@@ -14,9 +14,9 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.25.102",
+      "version": "4.25.104",
       "lastTried": "2026-12-18",
-      "attempts": 63,
+      "attempts": 64,
       "reason": "missing-runtime"
     },
     {
@@ -39,6 +39,13 @@
       "lastTried": "2026-12-18",
       "attempts": 49,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.14",
+      "lastTried": "2026-12-18",
+      "attempts": 39,
+      "reason": "missing-runtime"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
@@ -136,13 +143,6 @@
       "version": "1.0.23",
       "lastTried": "2026-12-17",
       "attempts": 8,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.13",
-      "lastTried": "2026-12-17",
-      "attempts": 38,
       "reason": "missing-runtime"
     },
     {
