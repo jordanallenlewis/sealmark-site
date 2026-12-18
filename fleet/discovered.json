@@ -1828,5 +1828,11 @@
     "name": "@areaform/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @areaform/mcp@0.2.0"
+  },
+  {
+    "id": "niroai-niro",
+    "name": "@niroai/niro",
+    "ecosystem": "npm",
+    "launch": "npx -y @niroai/niro@2.6.1 mcp serve"
   }
 ]

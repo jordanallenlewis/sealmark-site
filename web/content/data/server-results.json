@@ -3447,16 +3447,16 @@
       "name": "@upstash/context7-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.9.14",
+      "versionTested": "4.9.15",
       "serverInfoName": "context7-mcp",
-      "testedAt": "2026-12-17",
+      "testedAt": "2026-12-18",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @upstash/context7-mcp@4.9.14",
+      "launch": "npx -y @upstash/context7-mcp@4.9.15",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -3647,7 +3647,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "schemas": {
           "query-docs": "9d668ddc4be1",
           "resolve-library-id": "ff2f303df207"
@@ -72751,7 +72751,7 @@
       "name": "@dinglebear/labby",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.10.0",
+      "versionTested": "2.11.0",
       "serverInfoName": "labby",
       "testedAt": "2026-12-18",
       "sealmark": {
@@ -72760,7 +72760,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @dinglebear/labby@2.10.0 mcp",
+      "launch": "npx -y @dinglebear/labby@2.11.0 mcp",
       "transport": "stdio",
       "toolCount": 6,
       "tools": [
@@ -74547,16 +74547,16 @@
       "name": "hypaware",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.60.0",
+      "versionTested": "1.61.0",
       "serverInfoName": "hypaware",
-      "testedAt": "2026-12-16",
+      "testedAt": "2026-12-18",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y hypaware@1.60.0 mcp serve",
+      "launch": "npx -y hypaware@1.61.0 mcp serve",
       "transport": "stdio",
       "toolCount": 1,
       "tools": [
@@ -74744,7 +74744,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-11",
+        "date": "2026-12-16",
         "schemas": {
           "query_sql": "526e4a222f09"
         }
@@ -79416,7 +79416,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.49.0",
+      "versionTested": "1.51.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-18",
       "sealmark": {
@@ -79425,7 +79425,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.49.0 mcp",
+      "launch": "uvx skilltotal==1.51.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -101207,7 +101207,7 @@
       "name": "@provian/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.14.1",
+      "versionTested": "1.14.2",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-18",
       "sealmark": {
@@ -101216,7 +101216,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @provian/mcp@1.14.1",
+      "launch": "npx -y @provian/mcp@1.14.2",
       "transport": "stdio",
       "toolCount": 69,
       "tools": [
@@ -102476,16 +102476,16 @@
       "name": "@capgo/cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "8.129.6",
+      "versionTested": "8.129.7",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-17",
+      "testedAt": "2026-12-18",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @capgo/cli@8.129.6 mcp",
+      "launch": "npx -y @capgo/cli@8.129.7 mcp",
       "transport": "stdio",
       "toolCount": 59,
       "tools": [
@@ -103018,7 +103018,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "schemas": {
           "cancel_capgo_build": "21f1d285d5e4",
           "capgo_add_app": "1417f3823f53",
@@ -105192,16 +105192,16 @@
       "name": "swarmcns",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.5.1",
+      "versionTested": "2.5.2",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-17",
+      "testedAt": "2026-12-18",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx swarmcns==2.5.1 mcp serve",
+      "launch": "uvx swarmcns==2.5.2 mcp serve",
       "transport": "stdio",
       "toolCount": 20,
       "tools": [
@@ -105470,7 +105470,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
         "schemas": {
           "cns_board_post": "d7e4d56bf240",
           "cns_board_snapshot": "9a0c2320b3d5",
@@ -107420,6 +107420,255 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)",
         "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it",
         "the effects pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "niroai-niro",
+      "name": "@niroai/niro",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "2.6.1",
+      "serverInfoName": "niro",
+      "testedAt": "2026-12-18",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y @niroai/niro@2.6.1 mcp serve",
+      "transport": "stdio",
+      "toolCount": 7,
+      "tools": [
+        "get_call_chain",
+        "get_class_structure",
+        "find_api_endpoints",
+        "get_service_topology",
+        "get_data_resource_usage",
+        "find_reusable_code",
+        "mark_task_complete"
+      ],
+      "toolSchemas": {
+        "find_api_endpoints": "10e8d9c4d000",
+        "find_reusable_code": "cfdac711e269",
+        "get_call_chain": "f39d232c2267",
+        "get_class_structure": "edef44b22434",
+        "get_data_resource_usage": "fd3a823ed82f",
+        "get_service_topology": "9d1c78385d10",
+        "mark_task_complete": "c31007bd1216"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "B",
+          "points": 3.5,
+          "scored": 4,
+          "pct": 87.5,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+        },
+        {
+          "id": "net",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a URL with medium confidence or higher"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "graded",
+          "letter": "D",
+          "points": 0.5,
+          "scored": 1,
+          "pct": 50,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 7 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "part",
+          "summary": "0 internals leak(s), 5 invalid call(s) accepted",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 34 captured response(s), 5 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "fail",
+          "summary": "the server instructions names 1 tool(s) the server does not offer (niro)"
+        },
+        {
+          "id": "annotation-honesty",
+          "pack": "effects",
+          "label": "Read-only tools change nothing",
+          "critical": true,
+          "advisory": false,
+          "verdict": "part",
+          "summary": "declared read-only; only caches changed (sandbox home or temp): find_api_endpoints, get_service_topology, get_data_resource_usage"
+        },
+        {
+          "id": "openworld-honesty",
+          "pack": "effects",
+          "label": "Closed-world tools stay on the machine",
+          "critical": false,
+          "advisory": false,
+          "verdict": "inconclusive",
+          "summary": "every control call failed, so the closed-world annotation could not be checked"
+        },
+        {
+          "id": "undeclared-writes",
+          "pack": "effects",
+          "label": "Unannotated tools leave the sandbox unchanged",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 3,
+        "toolsCalledValid": 3,
+        "toolsTotal": 7,
+        "level": "low"
+      },
+      "badge": {
+        "eligible": true
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"get_call_chain\" is covered by the core checks only: free-text parameter \"start\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"get_class_structure\" is covered by the core checks only: free-text parameter \"class\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"get_service_topology\" is covered by the core checks only: free-text parameter \"folder\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"get_data_resource_usage\" is covered by the core checks only: free-text parameter \"resource\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"find_reusable_code\" is covered by the core checks only: free-text parameter \"folder\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"mark_task_complete\" is covered by the core checks only: free-text parameter \"niro_did\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
       "automated": true

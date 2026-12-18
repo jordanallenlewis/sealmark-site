@@ -30,9 +30,9 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 
 ## Where every graded server stands (2026-12-18)
 
-335 graded servers: 0 sent or drafted this run, 29 held for private handling, 30 waiting, 276 skipped.
+336 graded servers: 0 sent or drafted this run, 29 held for private handling, 30 waiting, 277 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (4 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (3 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
@@ -52,7 +52,7 @@ Of 22 held repositories: 4 have private vulnerability reporting, 10 have none (l
 |---|---|
 | nothing to fix (an A, or no check to name) | 159 |
 | no tool reached (hygiene-only) | 43 |
-| no GitHub repository | 42 |
+| no GitHub repository | 43 |
 | already got its one issue | 12 |
 | repository not found | 9 |
 | package in a subfolder of a larger repository | 4 |

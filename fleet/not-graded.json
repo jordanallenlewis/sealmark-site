@@ -1,11 +1,11 @@
 {
   "count": 171,
   "byReason": {
+    "initialize-timeout": 14,
     "missing-runtime": 15,
     "exited-no-error": 68,
-    "initialize-timeout": 14,
-    "dependency-resolution": 30,
     "bad-launch": 20,
+    "dependency-resolution": 30,
     "needs-service": 4,
     "not-mcp-server": 3,
     "needs-credentials": 15,
@@ -13,10 +13,17 @@
   },
   "servers": [
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.25.104",
+      "id": "ankimcp-anki-mcp-server",
+      "version": "0.28.1",
       "lastTried": "2026-12-18",
-      "attempts": 64,
+      "attempts": 3,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.25.106",
+      "lastTried": "2026-12-18",
+      "attempts": 65,
       "reason": "missing-runtime"
     },
     {
@@ -34,10 +41,24 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.24",
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.5.5",
       "lastTried": "2026-12-18",
-      "attempts": 49,
+      "attempts": 19,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.37",
+      "lastTried": "2026-12-18",
+      "attempts": 50,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "open-webui-mcpo",
+      "version": "0.0.23",
+      "lastTried": "2026-12-18",
+      "attempts": 4,
       "reason": "exited-no-error"
     },
     {
@@ -53,6 +74,20 @@
       "lastTried": "2026-12-18",
       "attempts": 48,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "sansan0-trendradar",
+      "version": "6.13.0",
+      "lastTried": "2026-12-18",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.7.9",
+      "lastTried": "2026-12-18",
+      "attempts": 18,
+      "reason": "bad-launch"
     },
     {
       "id": "apify-apify-mcp-server",
@@ -158,13 +193,6 @@
       "lastTried": "2026-12-17",
       "attempts": 1,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.7.8",
-      "lastTried": "2026-12-17",
-      "attempts": 17,
-      "reason": "bad-launch"
     },
     {
       "id": "arxhr007-aliens-eye",
@@ -277,13 +305,6 @@
       "lastTried": "2026-12-13",
       "attempts": 4,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.5.4",
-      "lastTried": "2026-12-13",
-      "attempts": 18,
-      "reason": "bad-launch"
     },
     {
       "id": "droidrun-mobilerun",
@@ -692,20 +713,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "ankimcp-anki-mcp-server",
-      "version": "0.28.0",
-      "lastTried": "2026-11-29",
-      "attempts": 2,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "open-webui-mcpo",
-      "version": "0.0.22",
-      "lastTried": "2026-11-29",
-      "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "geekjourneyx-md2wechat-skill",
       "version": "3.9.0",
       "lastTried": "2026-11-27",
@@ -767,13 +774,6 @@
       "lastTried": "2026-11-22",
       "attempts": 1,
       "reason": "needs-credentials"
-    },
-    {
-      "id": "sansan0-trendradar",
-      "version": "6.12.0",
-      "lastTried": "2026-11-21",
-      "attempts": 2,
-      "reason": "exited-no-error"
     },
     {
       "id": "funai-mcp",
