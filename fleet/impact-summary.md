@@ -5,12 +5,12 @@ Written 2026-12-19 by `fleet/impact.mjs`. Internal: not published on sealmark.de
 | | Notified | Base rate (never notified) |
 |---|---|---|
 | Servers | 12 | 207 |
-| Released a new version since | 4 (33%) | 74 (36%) |
-| Improved after notice (better letter on a new version) | 2 (17%; 50% of releasers) | 4 (2%; 5% of releasers) |
+| Released a new version since | 5 (42%) | 74 (36%) |
+| Improved after notice (better letter on a new version) | 3 (25%; 60% of releasers) | 4 (2%; 5% of releasers) |
 | Regressed (worse letter on a new version) | 0 | 3 |
-| Median days to first improvement | 17 | 7.5 |
-| Acted on Sealmark (direct evidence) | 2 | not measured |
-| Improved, with direct evidence | 2 | not measured |
+| Median days to first improvement | 9 | 7.5 |
+| Acted on Sealmark (direct evidence) | 3 | not measured |
+| Improved, with direct evidence | 3 | not measured |
 
 "Improved after notice" is correlation: read it against the base rate. "Acted on Sealmark" needs direct evidence (our issue referenced by a commit or PR, a commit message naming Sealmark, a maintainer closing our issue with a fix, or the badge added after the notice). The grader changes too, so a letter can move without the server changing.
 
@@ -26,5 +26,6 @@ None yet (or no per-check data for the versions involved; per-check data starts 
 |---|---|---|---|---|---|
 | `paraplex-mcp` | 2026-11-17 0.3.0 **B** | 1 version(s) | 0.4.2 **B** | new version, no better grade | none |
 | `model-finder-mcp` | 2026-11-17 1.3.7 **B** | 1 version(s) | 1.4.0 **A** | acted on Sealmark | maintainerCommented, issueReferenced, commitMentionsSealmark, releaseMentionsSealmark |
+| `voxell-forge-mcp` | 2026-12-10 0.2.1 **B** | 1 version(s) | 0.3.0 **A** | acted on Sealmark | closedByMaintainer, issueReferenced, releaseMentionsSealmark |
 | `cyanheads-git` | 2026-12-11 3.0.1 **B** | 1 version(s) | 3.0.3 **B** | new version, no better grade | closedByMaintainer, maintainerCommented |
 | `ink-q-agy-fast` | 2026-12-13 0.3.5 **B** | 1 version(s) | 0.4.0 **A** | acted on Sealmark | closedByMaintainer, maintainerCommented, issueReferenced, commitMentionsSealmark, releaseMentionsSealmark |

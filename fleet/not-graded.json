@@ -1,8 +1,8 @@
 {
   "count": 171,
   "byReason": {
-    "exited-no-error": 68,
     "initialize-timeout": 14,
+    "exited-no-error": 68,
     "missing-runtime": 15,
     "bad-launch": 20,
     "dependency-resolution": 30,
@@ -13,10 +13,17 @@
   },
   "servers": [
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.40",
+      "id": "dosco-deeporg",
+      "version": "3.28.51",
       "lastTried": "2026-12-19",
-      "attempts": 51,
+      "attempts": 29,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.42",
+      "lastTried": "2026-12-19",
+      "attempts": 52,
       "reason": "exited-no-error"
     },
     {
@@ -27,10 +34,17 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.4.0",
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.15",
       "lastTried": "2026-12-19",
-      "attempts": 49,
+      "attempts": 40,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.6.0",
+      "lastTried": "2026-12-19",
+      "attempts": 50,
       "reason": "initialize-timeout"
     },
     {
@@ -74,13 +88,6 @@
       "lastTried": "2026-12-18",
       "attempts": 4,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.14",
-      "lastTried": "2026-12-18",
-      "attempts": 39,
-      "reason": "missing-runtime"
     },
     {
       "id": "sansan0-trendradar",
@@ -137,13 +144,6 @@
       "lastTried": "2026-12-17",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "3.28.50",
-      "lastTried": "2026-12-17",
-      "attempts": 28,
-      "reason": "initialize-timeout"
     },
     {
       "id": "enarro-mcp",

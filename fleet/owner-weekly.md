@@ -5,13 +5,13 @@ Written by `fleet/notify-owners.mjs` on 2026-12-19. "Last 7 days" is 2026-12-13 
 | | Last 7 days | All time |
 |---|---|---|
 | Issues opened | 3 | 12 |
-| Repositories that replied | 3 | 3 |
-| Replies from people | 5 | 5 |
+| Repositories that replied | 4 | 4 |
+| Replies from people | 6 | 6 |
 | Removal or recheck requests | 2 | 2 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
-Notified servers, letter now against the letter in the notice: 2 up, 0 down, 10 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
+Notified servers, letter now against the letter in the notice: 3 up, 0 down, 9 same, 0 not graded now. A better letter alone is not proof the notice caused it; fleet/impact-summary.md compares with servers never notified.
 
 ## Replies in the last 7 days
 
@@ -24,6 +24,7 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 
 ### Other replies
 
+- 2026-12-19: @JCorners68 on VoxellInc/forge-mcp#2: https://github.com/VoxellInc/forge-mcp/issues/2#issuecomment-7862715207
 - 2026-12-18: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7828821849
 - 2026-12-16: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7777462021
 - 2026-12-14: @cyanheads on cyanheads/git-mcp-server#76: https://github.com/cyanheads/git-mcp-server/issues/76#issuecomment-7703706132

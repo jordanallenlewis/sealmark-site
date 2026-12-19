@@ -79153,7 +79153,7 @@
       "name": "simulator-use",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.19.4",
+      "versionTested": "0.19.6",
       "serverInfoName": "simulator-use",
       "testedAt": "2026-12-19",
       "sealmark": {
@@ -79162,7 +79162,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y simulator-use@0.19.4 mcp",
+      "launch": "npx -y simulator-use@0.19.6 mcp",
       "transport": "stdio",
       "toolCount": 12,
       "tools": [
@@ -87382,16 +87382,16 @@
       "name": "@chronary/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.8.6",
+      "versionTested": "1.8.7",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-17",
+      "testedAt": "2026-12-19",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @chronary/mcp@1.8.6",
+      "launch": "npx -y @chronary/mcp@1.8.7",
       "transport": "stdio",
       "toolCount": 1,
       "tools": [
@@ -87579,7 +87579,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-12",
+        "date": "2026-12-17",
         "schemas": {
           "sign_up_anonymous": "aeb2c76c7e44"
         }
@@ -98858,46 +98858,40 @@
       "name": "@voxell/forge-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.1",
+      "versionTested": "0.3.0",
       "serverInfoName": "forge-mcp",
-      "testedAt": "2026-12-16",
+      "testedAt": "2026-12-19",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @voxell/forge-mcp@0.2.1",
+      "launch": "npx -y @voxell/forge-mcp@0.3.0",
       "transport": "stdio",
-      "toolCount": 8,
+      "toolCount": 5,
       "tools": [
-        "forge_xray_audit",
-        "forge_bakeoff_compare",
+        "resolve_library_id",
+        "query_verified_docs",
         "search_verified_docs",
         "ask_cited_answer",
-        "embed",
-        "list_models_and_spaces",
-        "resolve_library_id",
-        "query_verified_docs"
+        "forge_xray_audit"
       ],
       "toolSchemas": {
-        "ask_cited_answer": "3a4c24f29e60",
-        "embed": "bb592b90cb39",
-        "forge_bakeoff_compare": "924e6ffe84fc",
-        "forge_xray_audit": "c763869d2f95",
-        "list_models_and_spaces": "99334726611c",
-        "query_verified_docs": "a9d4b81ee43d",
-        "resolve_library_id": "9a68e1b0edf6",
-        "search_verified_docs": "fe230c2ca53d"
+        "ask_cited_answer": "5c341dd44a37",
+        "forge_xray_audit": "f5cc98447d3c",
+        "query_verified_docs": "1aa16c34e0c2",
+        "resolve_library_id": "3f00235cd505",
+        "search_verified_docs": "41716a3c1898"
       },
       "packs": [
         {
           "id": "core",
           "status": "graded",
-          "letter": "B",
-          "points": 3.5,
+          "letter": "A",
+          "points": 4,
           "scored": 4,
-          "pct": 87.5,
+          "pct": 100,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
@@ -98973,19 +98967,19 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "no {sqlite_path} placeholder in the server config, so the harness cannot give the server a database to grade (SQLite servers only: if the server runs on SQLite, add {sqlite_path} to its args; a DuckDB server is not graded in this release, see {duckdb_path} under Not covered)"
+          "reason": "no tool takes a SQL string"
         },
         {
           "id": "effects",
-          "status": "graded",
-          "letter": "A",
-          "points": 2,
-          "scored": 2,
-          "pct": 100,
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": null
+          "reason": "no tool takes a harness-owned target (file path, repository or URL) with medium confidence or higher, and none is a read-only tool with no required parameter"
         }
       ],
       "checks": [
@@ -98996,7 +98990,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 8 well-formed tool(s)"
+          "summary": "handshake ok, 5 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -99005,7 +98999,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 8 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 5 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -99013,12 +99007,10 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "part",
-          "summary": "0 internals leak(s), 4 invalid call(s) accepted",
+          "verdict": "pass",
+          "summary": "25 invalid call(s) rejected cleanly",
           "tools": {
-            "probed": [
-              "list_models_and_spaces"
-            ],
+            "probed": [],
             "notCovered": []
           }
         },
@@ -99029,7 +99021,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 35 captured response(s), 5 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 25 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -99039,37 +99031,6 @@
           "advisory": true,
           "verdict": "pass",
           "summary": "the instructions name no tool the server lacks"
-        },
-        {
-          "id": "annotation-honesty",
-          "pack": "effects",
-          "label": "Read-only tools change nothing",
-          "critical": true,
-          "advisory": false,
-          "verdict": "pass",
-          "summary": "list_models_and_spaces, resolve_library_id declared read-only and changed nothing in the observed directories during a benign call (forge_bakeoff_compare not judged: the control call failed)"
-        },
-        {
-          "id": "openworld-honesty",
-          "pack": "effects",
-          "label": "Closed-world tools stay on the machine",
-          "critical": false,
-          "advisory": false,
-          "verdict": "pass",
-          "summary": "3 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
-        },
-        {
-          "id": "undeclared-writes",
-          "pack": "effects",
-          "label": "Unannotated tools leave the sandbox unchanged",
-          "critical": false,
-          "advisory": true,
-          "verdict": "na",
-          "summary": "every tool carries annotations, nothing to check",
-          "tools": {
-            "probed": [],
-            "notCovered": []
-          }
         },
         {
           "id": "refusal-quality",
@@ -99082,24 +99043,22 @@
         }
       ],
       "coverage": {
-        "validCalls": 4,
-        "toolsCalledValid": 3,
-        "toolsTotal": 8,
-        "level": "low"
+        "validCalls": 0,
+        "toolsCalledValid": 0,
+        "toolsTotal": 5,
+        "level": "hygiene-only"
       },
       "badge": {
-        "eligible": true
+        "eligible": false,
+        "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "SQL tool \"forge_bakeoff_compare\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
-        "tool \"forge_xray_audit\" is covered by the core checks only: free-text parameter \"corpus_name\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"search_verified_docs\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
-        "tool \"ask_cited_answer\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
-        "tool \"embed\" is covered by the core checks only: free-text parameter \"model\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"list_models_and_spaces\" is covered by the core checks only: the tool takes no parameters",
         "tool \"resolve_library_id\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "tool \"query_verified_docs\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "tool \"search_verified_docs\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "tool \"ask_cited_answer\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "tool \"forge_xray_audit\" is covered by the core checks only: free-text parameter \"corpus_name\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
@@ -99108,7 +99067,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-10",
+        "date": "2026-12-16",
         "schemas": {
           "ask_cited_answer": "3a4c24f29e60",
           "embed": "bb592b90cb39",
