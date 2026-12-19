@@ -65058,10 +65058,10 @@
       "name": "doobidoo/mcp-memory-service",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "13.5.0",
-      "versionTested": "13.5.0",
+      "refTested": "13.6.0",
+      "versionTested": "13.6.0",
       "serverInfoName": "mcp-memory-service",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-19",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -65107,7 +65107,7 @@
         "memory_cleanup": "efddc7bd8bbc",
         "memory_commit_session": "0697e1ea9340",
         "memory_conflicts": "c8a1ac469a82",
-        "memory_consolidate": "75885cf92996",
+        "memory_consolidate": "10673d61a946",
         "memory_delete": "a4f1c9dcb677",
         "memory_detail": "24377010a960",
         "memory_distill": "5833dd0fd893",
@@ -65375,7 +65375,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
           "memory_bootstrap_profile": "93890033cf0f",
           "memory_cleanup": "efddc7bd8bbc",
@@ -66040,10 +66040,10 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.558",
-      "versionTested": "1.108.558",
+      "refTested": "1.108.559",
+      "versionTested": "1.108.559",
       "serverInfoName": "jcodemunch-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-19",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -66285,7 +66285,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "schemas": {
           "announce_model": "df1e1614ccd3",
           "jcodemunch_guide": "efddc7bd8bbc",
@@ -77684,16 +77684,16 @@
       "name": "@oddessentials/agent-guild",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.35.0",
+      "versionTested": "1.36.0",
       "serverInfoName": "agent-guild",
-      "testedAt": "2026-12-17",
+      "testedAt": "2026-12-19",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @oddessentials/agent-guild@1.35.0 mcp",
+      "launch": "npx -y @oddessentials/agent-guild@1.36.0 mcp",
       "transport": "stdio",
       "toolCount": 8,
       "tools": [
@@ -77939,7 +77939,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-12",
+        "date": "2026-12-17",
         "schemas": {
           "fireworks": "99334726611c",
           "guild_status": "99334726611c",
@@ -79439,16 +79439,16 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.51.0",
+      "versionTested": "1.53.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-19",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.51.0 mcp",
+      "launch": "uvx skilltotal==1.53.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -98858,7 +98858,7 @@
       "name": "@voxell/forge-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.3.0",
+      "versionTested": "0.3.1",
       "serverInfoName": "forge-mcp",
       "testedAt": "2026-12-19",
       "sealmark": {
@@ -98867,7 +98867,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @voxell/forge-mcp@0.3.0",
+      "launch": "npx -y @voxell/forge-mcp@0.3.1",
       "transport": "stdio",
       "toolCount": 5,
       "tools": [
@@ -104321,7 +104321,7 @@
       "name": "@formyl/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.0",
+      "versionTested": "0.3.0",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-19",
       "sealmark": {
@@ -104330,9 +104330,9 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @formyl/mcp@0.2.0",
+      "launch": "npx -y @formyl/mcp@0.3.0",
       "transport": "stdio",
-      "toolCount": 82,
+      "toolCount": 83,
       "tools": [
         "getMe",
         "listProjects",
@@ -104370,6 +104370,7 @@
         "createRun",
         "getRun",
         "deleteRun",
+        "listComparableRuns",
         "finishRun",
         "listOutputs",
         "createOutputs",
@@ -104450,7 +104451,7 @@
         "estimateComparison": "4604b0b12de5",
         "finishRun": "1663d9681877",
         "getCaseComparison": "c888ec37cb35",
-        "getComparison": "4e9a772f1386",
+        "getComparison": "8e31000bf406",
         "getComputeUsage": "7bea33d723f6",
         "getConversation": "35a74ea83f33",
         "getDailyTotals": "575f7309b61b",
@@ -104470,6 +104471,7 @@
         "listAcceptances": "e3ba9ecfd5b9",
         "listApiKeys": "51b277ddf56b",
         "listCases": "7a6e16c18a89",
+        "listComparableRuns": "07e6dfd2456c",
         "listComputeMachines": "51b277ddf56b",
         "listComputePeriods": "4f0a0b4220e5",
         "listConversations": "a87666106ac5",
@@ -104493,7 +104495,7 @@
         "reportBuiltinPrice": "b6db3f9afcf5",
         "revokeApiKey": "1e7671b84dd7",
         "searchTraces": "67f98b71ccf6",
-        "setMetric": "2585d3bdc8ec",
+        "setMetric": "edc61f22c7ad",
         "setPrice": "70bad8923a34",
         "setPromptLabel": "c07c241e6eaa",
         "unarchiveScorer": "867ff882b15e",
@@ -104607,7 +104609,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 82 well-formed tool(s)"
+          "summary": "handshake ok, 83 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -104640,6 +104642,7 @@
               "createRun",
               "getRun",
               "deleteRun",
+              "listComparableRuns",
               "finishRun",
               "listOutputs",
               "createOutputs",
@@ -104751,7 +104754,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 82,
+        "toolsTotal": 83,
         "level": "hygiene-only"
       },
       "badge": {
@@ -104759,7 +104762,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 82 tools",
+        "malformed-input probes cover the first 25 of 83 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"getMe\" is covered by the core checks only: free-text parameter \"workspace\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"listProjects\" is covered by the core checks only: free-text parameter \"workspace\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -104773,7 +104776,7 @@
         "tool \"listMetrics\" is covered by the core checks only: free-text parameter \"project\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"setMetric\" is covered by the core checks only: generic param \"name\"; parameter description matches /path/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
         "tool \"deleteMetric\" is covered by the core checks only: generic param \"name\"; name matches /delete/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
-        "68 more tool(s) are covered by the core checks only (see the classification)",
+        "69 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"listCases\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"addCasesFromTraces\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"deleteCase\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -104785,6 +104788,7 @@
         "tool \"createRun\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"getRun\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"deleteRun\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"listComparableRuns\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"finishRun\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"listOutputs\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"createOutputs\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
