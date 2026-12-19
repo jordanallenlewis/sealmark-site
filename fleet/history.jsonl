@@ -4424,3 +4424,36 @@
 {"id":"skilltotal","version":"1.51.0","sealmark":"1.0.1","testedAt":"2026-12-18","status":"ok","worst":"D","packs":{"core":"D","effects":"A"}}
 {"id":"swarmcns","version":"2.5.2","sealmark":"1.0.1","testedAt":"2026-12-18","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
 {"id":"zhouxiaoka-autoclip","version":"1.7.9","testedAt":"2026-12-18","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 94 packages in 92ms | usage: autoclip [-h] [--data-dir DATA_DIR] [--version] [-v] |                 {produce,outputs,ingest,render,run,list,show,providers,doctor,mcp,export,publish} ... | autoclip: error: the following arguments are required: cmd)."}
+{"id":"atilaahmettaner-tradingmcp","version":"0.8.0","testedAt":"2026-12-19","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 39 packages in 39ms | An executable named `tradingview-mcp` is not provided by package `tradingmcp`. | The following executables are available: | - tradingmcp)."}
+{"id":"atilaahmettaner-tradingview-mcp","version":"0.8.0","testedAt":"2026-12-19","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 39 packages in 10ms | An executable named `tradingview-mcp` is not provided by package `tradingmcp`. | The following executables are available: | - tradingmcp)."}
+{"id":"callmcp-server","version":"0.1.5","testedAt":"2026-12-19","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"celo-buy","version":"0.8.10","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"F","packs":{"core":"A","net":"F"}}
+{"id":"certscore-mcp","version":"0.2.37","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A","net":"A"}}
+{"id":"deepdna-mcp","version":"0.1.5","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"devglow-mcp","version":"1.10.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"dten-speed","version":"1.4.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"engineering-science-seges-ai","version":"0.4.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"D","packs":{"core":"B","effects":"D"}}
+{"id":"foreverlearning-conversations-mcp","version":"0.1.22","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"foreverlearning-learn-mcp","version":"0.1.22","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"formyl-mcp","version":"0.2.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"googleanalytics-google-analytics-mcp","version":"1.1.1","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"himalayas-mcp","version":"0.1.3","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B","effects":"B"}}
+{"id":"huddoai","version":"1.2.1","testedAt":"2026-12-19","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"hypelens-hypelens-agent-rail","version":"0.2.1","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"impractical-ai-motion","version":"0.1.24","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"kajisho5-ffmpeg-skill","version":"4.40.40","testedAt":"2026-12-19","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"kedimeet-mcp","version":"1.1.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"modelcontextprotocol-python-sdk","version":"2.4.0","testedAt":"2026-12-19","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr:  Downloaded cryptography |       Built mcp-types @ git+https://github.com/modelcontextprotocol/python-sdk@{sha}#subdirectory=src/mcp-types |       Built mcp @ git+https://github.com/modelcontextprotocol/python-sdk@{sha} | Installed 28 packages in 25ms)."}
+{"id":"nace-ai-mcp","version":"0.1.4","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"paraplex-mcp","version":"0.4.2","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"peerfoundry-mcp","version":"0.3.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"promptguard-mcp-server","version":"1.2.6","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"samuelgursky-davinci-resolve-mcp","version":"11.4.0","testedAt":"2026-12-19","status":"failed","error":"the server did not answer initialize within 60 s (--connect-timeout). The first start of an npx or uvx server downloads it: run the command once by hand, pin the version, or raise the limit."}
+{"id":"scenepond","version":"0.2.0","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"securenow","version":"8.29.2","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"D","packs":{"core":"D","effects":"A"}}
+{"id":"simulator-use","version":"0.19.4","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"smartmemory-compose-mcp","version":"0.7.3","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"taylorwilsdon-google-workspace-mcp","version":"2.10.2","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"D","packs":{"core":"B","effects":"D"}}
+{"id":"ttpt-ai-ttpt","version":"0.1.3","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"wpconvert-mcp","version":"0.4.2","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"D","packs":{"core":"D"}}
+{"id":"zils-cli","version":"0.4.31","sealmark":"1.0.1","testedAt":"2026-12-19","status":"ok","worst":"D","packs":{"core":"A","effects":"D"}}

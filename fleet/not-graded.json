@@ -1,9 +1,9 @@
 {
   "count": 171,
   "byReason": {
+    "exited-no-error": 68,
     "initialize-timeout": 14,
     "missing-runtime": 15,
-    "exited-no-error": 68,
     "bad-launch": 20,
     "dependency-resolution": 30,
     "needs-service": 4,
@@ -12,6 +12,27 @@
     "unknown": 2
   },
   "servers": [
+    {
+      "id": "kajisho5-ffmpeg-skill",
+      "version": "4.40.40",
+      "lastTried": "2026-12-19",
+      "attempts": 51,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "modelcontextprotocol-python-sdk",
+      "version": "2.4.0",
+      "lastTried": "2026-12-19",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.4.0",
+      "lastTried": "2026-12-19",
+      "attempts": 49,
+      "reason": "initialize-timeout"
+    },
     {
       "id": "ankimcp-anki-mcp-server",
       "version": "0.28.1",
@@ -48,13 +69,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "kajisho5-ffmpeg-skill",
-      "version": "4.40.37",
-      "lastTried": "2026-12-18",
-      "attempts": 50,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "open-webui-mcpo",
       "version": "0.0.23",
       "lastTried": "2026-12-18",
@@ -67,13 +81,6 @@
       "lastTried": "2026-12-18",
       "attempts": 39,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.3.4",
-      "lastTried": "2026-12-18",
-      "attempts": 48,
-      "reason": "initialize-timeout"
     },
     {
       "id": "sansan0-trendradar",
@@ -589,13 +596,6 @@
     {
       "id": "mocopo",
       "version": "0.8.0",
-      "lastTried": "2026-12-03",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "modelcontextprotocol-python-sdk",
-      "version": "2.3.0",
       "lastTried": "2026-12-03",
       "attempts": 2,
       "reason": "exited-no-error"

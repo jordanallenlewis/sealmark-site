@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "mode": "real",
   "summary": {
     "notified": 12,
     "byChannel": {
       "issue": 12
     },
-    "released": 3,
+    "released": 4,
     "improved": 2,
     "regressed": 0,
     "improvedWithDirectSignal": 2,
@@ -15,7 +15,7 @@
     "topFixedChecks": [],
     "base": {
       "servers": 207,
-      "released": 73,
+      "released": 74,
       "improved": 4,
       "regressed": 3,
       "medianDaysToImprovement": 7.5
@@ -54,7 +54,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -99,7 +99,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -131,14 +131,27 @@
       "url": "https://github.com/Paraplex-AI/paraplex-mcp/issues/1",
       "badgeAtNotice": false,
       "author": "sealmark-bot",
-      "after": [],
-      "released": false,
+      "after": [
+        {
+          "version": "0.4.2",
+          "testedAt": "2026-12-19",
+          "letter": "B",
+          "failing": [
+            "robust-input"
+          ]
+        }
+      ],
+      "released": true,
       "improved": false,
       "firstImprovement": null,
       "regressed": false,
-      "latest": null,
-      "fixed": null,
-      "broke": null,
+      "latest": {
+        "version": "0.4.2",
+        "letter": "B",
+        "testedAt": "2026-12-19"
+      },
+      "fixed": [],
+      "broke": [],
       "evidence": {
         "issueState": "open",
         "closedByMaintainer": false,
@@ -149,7 +162,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -159,7 +172,7 @@
         },
         "actedOnSealmark": false,
         "improvedWithDirectSignal": false,
-        "label": "no new version yet"
+        "label": "new version, no better grade"
       }
     },
     {
@@ -197,7 +210,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -262,7 +275,7 @@
         "commitMentionsSealmark": true,
         "releaseMentionsSealmark": true
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -310,7 +323,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -358,7 +371,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -406,7 +419,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -466,7 +479,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -531,7 +544,7 @@
         "commitMentionsSealmark": true,
         "releaseMentionsSealmark": true
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": true,
@@ -579,7 +592,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,
@@ -627,7 +640,7 @@
         "commitMentionsSealmark": false,
         "releaseMentionsSealmark": false
       },
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "attribution": {
         "direct": {
           "issueReferenced": false,

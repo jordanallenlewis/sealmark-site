@@ -1,12 +1,12 @@
 # Owner-notice impact
 
-Written 2026-12-18 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-18.
+Written 2026-12-19 by `fleet/impact.mjs`. Internal: not published on sealmark.dev. Base-rate window: from the first notice (2026-11-14) to 2026-12-19.
 
 | | Notified | Base rate (never notified) |
 |---|---|---|
 | Servers | 12 | 207 |
-| Released a new version since | 3 (25%) | 73 (35%) |
-| Improved after notice (better letter on a new version) | 2 (17%; 67% of releasers) | 4 (2%; 5% of releasers) |
+| Released a new version since | 4 (33%) | 74 (36%) |
+| Improved after notice (better letter on a new version) | 2 (17%; 50% of releasers) | 4 (2%; 5% of releasers) |
 | Regressed (worse letter on a new version) | 0 | 3 |
 | Median days to first improvement | 17 | 7.5 |
 | Acted on Sealmark (direct evidence) | 2 | not measured |
@@ -24,6 +24,7 @@ None yet (or no per-check data for the versions involved; per-check data starts 
 
 | Server | Notice | Since | Latest | Label | Evidence |
 |---|---|---|---|---|---|
+| `paraplex-mcp` | 2026-11-17 0.3.0 **B** | 1 version(s) | 0.4.2 **B** | new version, no better grade | none |
 | `model-finder-mcp` | 2026-11-17 1.3.7 **B** | 1 version(s) | 1.4.0 **A** | acted on Sealmark | maintainerCommented, issueReferenced, commitMentionsSealmark, releaseMentionsSealmark |
 | `cyanheads-git` | 2026-12-11 3.0.1 **B** | 1 version(s) | 3.0.3 **B** | new version, no better grade | closedByMaintainer, maintainerCommented |
 | `ink-q-agy-fast` | 2026-12-13 0.3.5 **B** | 1 version(s) | 0.4.0 **A** | acted on Sealmark | closedByMaintainer, maintainerCommented, issueReferenced, commitMentionsSealmark, releaseMentionsSealmark |
