@@ -21,16 +21,16 @@
     },
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.0",
+      "version": "4.26.1",
       "lastTried": "2026-12-20",
-      "attempts": 66,
+      "attempts": 67,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.57",
+      "version": "4.15.58",
       "lastTried": "2026-12-20",
-      "attempts": 23,
+      "attempts": 24,
       "reason": "missing-runtime"
     },
     {
@@ -53,6 +53,13 @@
       "lastTried": "2026-12-20",
       "attempts": 24,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.17",
+      "lastTried": "2026-12-20",
+      "attempts": 42,
+      "reason": "missing-runtime"
     },
     {
       "id": "zhouxiaoka-autoclip",
@@ -81,13 +88,6 @@
       "lastTried": "2026-12-19",
       "attempts": 3,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.16",
-      "lastTried": "2026-12-19",
-      "attempts": 41,
-      "reason": "missing-runtime"
     },
     {
       "id": "samanhappy-mcphub",

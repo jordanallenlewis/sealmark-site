@@ -1840,5 +1840,17 @@
     "name": "@engineering-science/seges.ai",
     "ecosystem": "npm",
     "launch": "npx -y @engineering-science/seges.ai@0.4.0"
+  },
+  {
+    "id": "hanria-openrelay-mcp-bridge",
+    "name": "@hanria/openrelay-mcp-bridge",
+    "ecosystem": "npm",
+    "launch": "npx -y @hanria/openrelay-mcp-bridge@0.1.0"
+  },
+  {
+    "id": "wular-coder",
+    "name": "@wular/coder",
+    "ecosystem": "npm",
+    "launch": "npx -y @wular/coder@0.5.16 mcp"
   }
 ]
