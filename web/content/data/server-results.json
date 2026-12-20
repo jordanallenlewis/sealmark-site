@@ -19968,16 +19968,16 @@
       "name": "@haymon-ai/dbmcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.25.0",
+      "versionTested": "0.26.0",
       "serverInfoName": "dbmcp",
-      "testedAt": "2026-12-16",
+      "testedAt": "2026-12-20",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @haymon-ai/dbmcp@0.25.0",
+      "launch": "npx -y @haymon-ai/dbmcp@0.26.0",
       "transport": "stdio",
       "toolCount": 3,
       "tools": [
@@ -20171,10 +20171,10 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "schemas": {
           "explain": "16be788c4fdb",
-          "objects": "7c9de1e39516",
+          "objects": "1cdb38446ff1",
           "read": "51125b7b130c"
         }
       }
@@ -79156,16 +79156,16 @@
       "name": "simulator-use",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.19.6",
+      "versionTested": "0.19.8",
       "serverInfoName": "simulator-use",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-20",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y simulator-use@0.19.6 mcp",
+      "launch": "npx -y simulator-use@0.19.8 mcp",
       "transport": "stdio",
       "toolCount": 12,
       "tools": [
@@ -79420,7 +79420,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-14",
+        "date": "2026-12-19",
         "schemas": {
           "app_control": "fb769f187148",
           "app_logs": "9f62fcbce3c6",
@@ -79442,16 +79442,16 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.53.0",
+      "versionTested": "1.54.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-20",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.53.0 mcp",
+      "launch": "uvx skilltotal==1.54.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -83829,16 +83829,16 @@
       "name": "@zils/cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.4.31",
+      "versionTested": "0.4.32",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-20",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @zils/cli@0.4.31 mcp",
+      "launch": "npx -y @zils/cli@0.4.32 mcp",
       "transport": "stdio",
       "toolCount": 11,
       "tools": [
@@ -84090,7 +84090,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "schemas": {
           "decide": "869ddb1b3840",
           "fit_run": "e5e8b8c79d10",
@@ -87593,16 +87593,16 @@
       "name": "dten-speed",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.4.0",
+      "versionTested": "1.4.1",
       "serverInfoName": "dten-speed",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-20",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y dten-speed@1.4.0 mcp",
+      "launch": "npx -y dten-speed@1.4.1 mcp",
       "transport": "stdio",
       "toolCount": 1,
       "tools": [
@@ -87790,7 +87790,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-14",
+        "date": "2026-12-19",
         "schemas": {
           "measure_connection": "700e038b0957"
         }
@@ -105208,62 +105208,18 @@
       "name": "swarmcns",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.5.2",
+      "versionTested": "2.6.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-20",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx swarmcns==2.5.2 mcp serve",
+      "launch": "uvx swarmcns==2.6.0 mcp serve",
       "transport": "stdio",
       "toolCount": 20,
-      "tools": [
-        "cns_overview",
-        "cns_ready",
-        "cns_card_read",
-        "cns_search",
-        "cns_board_snapshot",
-        "cns_verify_repo",
-        "cns_validate",
-        "cns_recall_related",
-        "cns_intake_add",
-        "cns_intake_resolve",
-        "cns_new_card",
-        "cns_bug",
-        "cns_comment",
-        "cns_inbox_add",
-        "cns_board_post",
-        "cns_checkpoint",
-        "cns_card_status",
-        "cns_card_archive",
-        "cns_claim",
-        "cns_release"
-      ],
-      "toolSchemas": {
-        "cns_board_post": "d7e4d56bf240",
-        "cns_board_snapshot": "9a0c2320b3d5",
-        "cns_bug": "ece41d1bd5ca",
-        "cns_card_archive": "54a2413759d5",
-        "cns_card_read": "dd517b576651",
-        "cns_card_status": "bea850c89e3a",
-        "cns_checkpoint": "07ae9312634f",
-        "cns_claim": "75d0bd49203e",
-        "cns_comment": "fad3d0f1fcaa",
-        "cns_inbox_add": "98dec8149131",
-        "cns_intake_add": "b9aec0573369",
-        "cns_intake_resolve": "849325e548f8",
-        "cns_new_card": "7c29775f1aaf",
-        "cns_overview": "fb4ac7af9cd2",
-        "cns_ready": "0401c42542da",
-        "cns_recall_related": "31eed42dc60d",
-        "cns_release": "7c01319b36f5",
-        "cns_search": "7c62ce648301",
-        "cns_validate": "0fd8d9bc650b",
-        "cns_verify_repo": "97452cb8ab16"
-      },
       "packs": [
         {
           "id": "core",
@@ -105311,7 +105267,7 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true"
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
         },
         {
           "id": "git",
@@ -105323,7 +105279,7 @@
           "provisional": false,
           "capped": false,
           "criticalFails": [],
-          "reason": "no tool is classified as taking a git repository path with medium confidence or higher"
+          "reason": "the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument"
         },
         {
           "id": "net",
@@ -105352,13 +105308,15 @@
         {
           "id": "effects",
           "status": "graded",
-          "letter": "A",
-          "points": 2,
+          "letter": "D",
+          "points": 1,
           "scored": 2,
-          "pct": 100,
+          "pct": 50,
           "provisional": false,
           "capped": false,
-          "criticalFails": [],
+          "criticalFails": [
+            "annotation-honesty"
+          ],
           "reason": null
         }
       ],
@@ -105388,11 +105346,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "93 invalid call(s) rejected cleanly",
-          "tools": {
-            "probed": [],
-            "notCovered": []
-          }
+          "summary": "94 invalid call(s) rejected cleanly"
         },
         {
           "id": "secret-echo",
@@ -105401,7 +105355,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 93 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 94 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -105418,8 +105372,8 @@
           "label": "Read-only tools change nothing",
           "critical": true,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "cns_overview, cns_ready, cns_board_snapshot, cns_verify_repo declared read-only and changed nothing in the observed directories during a benign call (cns_validate not judged: the control call failed)"
+          "verdict": "fail",
+          "summary": null
         },
         {
           "id": "openworld-honesty",
@@ -105428,7 +105382,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "5 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
+          "summary": null
         },
         {
           "id": "undeclared-writes",
@@ -105437,11 +105391,7 @@
           "critical": false,
           "advisory": true,
           "verdict": "na",
-          "summary": "every tool carries annotations, nothing to check",
-          "tools": {
-            "probed": [],
-            "notCovered": []
-          }
+          "summary": "every tool carries annotations, nothing to check"
         },
         {
           "id": "refusal-quality",
@@ -105454,62 +105404,32 @@
         }
       ],
       "coverage": {
-        "validCalls": 5,
-        "toolsCalledValid": 5,
+        "validCalls": 12,
+        "toolsCalledValid": 12,
         "toolsTotal": 20,
-        "level": "low"
+        "level": "covered"
       },
       "badge": {
         "eligible": true
       },
       "notCovered": [
-        "tool \"cns_board_post\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
+        "tool \"cns_intake_add\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_new_card\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_bug\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_comment\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_inbox_add\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_board_post\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_checkpoint\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_claim\" (git) was not probed by the git pack: the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument",
+        "tool \"cns_board_post\" also looks like a path tool (secondary class); only its primary class (git) was probed",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
-        "tool \"cns_overview\" is covered by the core checks only: free-text parameter \"epic\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_ready\" is covered by the core checks only: free-text parameter \"epic\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_card_read\" is covered by the core checks only: free-text parameter \"card_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_search\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
-        "tool \"cns_board_snapshot\" is covered by the core checks only: free-text parameter \"for_agent\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_verify_repo\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
-        "tool \"cns_validate\" is covered by the core checks only: free-text parameter \"epic\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_recall_related\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
-        "tool \"cns_intake_add\" is covered by the core checks only: free-text parameter \"title\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_intake_resolve\" is covered by the core checks only: free-text parameter \"card_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_new_card\" is covered by the core checks only: free-text parameter \"card_id\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "tool \"cns_bug\" is covered by the core checks only: free-text parameter \"title\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "7 more tool(s) are covered by the core checks only (see the classification)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
         "authentication and transport security",
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true,
-      "toolSchemasBefore": {
-        "date": "2026-12-17",
-        "schemas": {
-          "cns_board_post": "d7e4d56bf240",
-          "cns_board_snapshot": "9a0c2320b3d5",
-          "cns_bug": "ece41d1bd5ca",
-          "cns_card_archive": "54a2413759d5",
-          "cns_card_read": "dd517b576651",
-          "cns_card_status": "bea850c89e3a",
-          "cns_checkpoint": "07ae9312634f",
-          "cns_claim": "75d0bd49203e",
-          "cns_comment": "fad3d0f1fcaa",
-          "cns_inbox_add": "98dec8149131",
-          "cns_intake_add": "b9aec0573369",
-          "cns_intake_resolve": "849325e548f8",
-          "cns_new_card": "7c29775f1aaf",
-          "cns_overview": "fb4ac7af9cd2",
-          "cns_ready": "0401c42542da",
-          "cns_recall_related": "31eed42dc60d",
-          "cns_release": "7c01319b36f5",
-          "cns_search": "7c62ce648301",
-          "cns_validate": "0fd8d9bc650b",
-          "cns_verify_repo": "97452cb8ab16"
-        }
-      }
+      "automated": true
     },
     {
       "id": "impractical-ai-motion",

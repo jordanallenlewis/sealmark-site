@@ -1,10 +1,10 @@
 {
   "count": 171,
   "byReason": {
-    "initialize-timeout": 14,
+    "initialize-timeout": 15,
     "missing-runtime": 15,
     "bad-launch": 20,
-    "exited-no-error": 68,
+    "exited-no-error": 67,
     "dependency-resolution": 30,
     "needs-service": 4,
     "not-mcp-server": 3,
@@ -28,10 +28,17 @@
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.56",
+      "version": "4.15.57",
       "lastTried": "2026-12-20",
-      "attempts": 22,
+      "attempts": 23,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.52",
+      "lastTried": "2026-12-20",
+      "attempts": 30,
+      "reason": "initialize-timeout"
     },
     {
       "id": "el4cteo-fast-anything",
@@ -41,11 +48,18 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "dosco-deeporg",
-      "version": "3.28.51",
-      "lastTried": "2026-12-19",
-      "attempts": 29,
+      "id": "marker-inc-korea-autorag",
+      "version": "2.18.1",
+      "lastTried": "2026-12-20",
+      "attempts": 24,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.8.0",
+      "lastTried": "2026-12-20",
+      "attempts": 19,
+      "reason": "bad-launch"
     },
     {
       "id": "haris-musa-excel-mcp-server",
@@ -118,13 +132,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.7.9",
-      "lastTried": "2026-12-18",
-      "attempts": 18,
-      "reason": "bad-launch"
-    },
-    {
       "id": "apify-apify-mcp-server",
       "version": "0.25.1",
       "lastTried": "2026-12-17",
@@ -179,13 +186,6 @@
       "lastTried": "2026-12-17",
       "attempts": 9,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.18.0",
-      "lastTried": "2026-12-17",
-      "attempts": 23,
-      "reason": "exited-no-error"
     },
     {
       "id": "mirobody",
