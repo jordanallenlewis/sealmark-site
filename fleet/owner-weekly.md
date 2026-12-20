@@ -1,10 +1,10 @@
 # Owner notices: week of 2026-12-14
 
-Written by `fleet/notify-owners.mjs` on 2026-12-19. "Last 7 days" is 2026-12-13 to 2026-12-19.
+Written by `fleet/notify-owners.mjs` on 2026-12-20. "Last 7 days" is 2026-12-14 to 2026-12-20.
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 3 | 12 |
+| Issues opened | 2 | 12 |
 | Repositories that replied | 4 | 4 |
 | Replies from people | 6 | 6 |
 | Removal or recheck requests | 2 | 2 |
@@ -29,11 +29,11 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 - 2026-12-16: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7777462021
 - 2026-12-14: @cyanheads on cyanheads/git-mcp-server#76: https://github.com/cyanheads/git-mcp-server/issues/76#issuecomment-7703706132
 
-## Where every graded server stands (2026-12-19)
+## Where every graded server stands (2026-12-20)
 
 337 graded servers: 0 sent or drafted this run, 29 held for private handling, 31 waiting, 277 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (3 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (2 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 22 repositories are held for them. Counts only.
 
