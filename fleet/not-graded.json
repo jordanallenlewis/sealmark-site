@@ -2,8 +2,8 @@
   "count": 171,
   "byReason": {
     "initialize-timeout": 15,
-    "missing-runtime": 15,
     "exited-no-error": 67,
+    "missing-runtime": 15,
     "bad-launch": 20,
     "dependency-resolution": 30,
     "needs-service": 4,
@@ -20,10 +20,31 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "dosco-deeporg",
-      "version": "3.28.53",
+      "id": "brightdata-brightdata-mcp",
+      "version": "5.2.0",
       "lastTried": "2026-12-21",
-      "attempts": 31,
+      "attempts": 9,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.2",
+      "lastTried": "2026-12-21",
+      "attempts": 68,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.60",
+      "lastTried": "2026-12-21",
+      "attempts": 25,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.55",
+      "lastTried": "2026-12-21",
+      "attempts": 32,
       "reason": "initialize-timeout"
     },
     {
@@ -41,25 +62,39 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "xbrlkit",
-      "version": "0.31.0",
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.5.7",
       "lastTried": "2026-12-21",
       "attempts": 21,
       "reason": "bad-launch"
     },
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.1",
-      "lastTried": "2026-12-20",
-      "attempts": 67,
+      "id": "modelcontextprotocol-python-sdk",
+      "version": "2.4.1",
+      "lastTried": "2026-12-21",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.18",
+      "lastTried": "2026-12-21",
+      "attempts": 43,
       "reason": "missing-runtime"
     },
     {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.58",
-      "lastTried": "2026-12-20",
-      "attempts": 24,
-      "reason": "missing-runtime"
+      "id": "samanhappy-mcphub",
+      "version": "1.4.1",
+      "lastTried": "2026-12-21",
+      "attempts": 23,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.31.0",
+      "lastTried": "2026-12-21",
+      "attempts": 21,
+      "reason": "bad-launch"
     },
     {
       "id": "marker-inc-korea-autorag",
@@ -69,24 +104,10 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.17",
-      "lastTried": "2026-12-20",
-      "attempts": 42,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "zhouxiaoka-autoclip",
       "version": "1.8.0",
       "lastTried": "2026-12-20",
       "attempts": 19,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.5.6",
-      "lastTried": "2026-12-19",
-      "attempts": 20,
       "reason": "bad-launch"
     },
     {
@@ -95,20 +116,6 @@
       "lastTried": "2026-12-19",
       "attempts": 53,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "modelcontextprotocol-python-sdk",
-      "version": "2.4.0",
-      "lastTried": "2026-12-19",
-      "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "samanhappy-mcphub",
-      "version": "1.4.0",
-      "lastTried": "2026-12-19",
-      "attempts": 22,
-      "reason": "bad-launch"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
@@ -256,13 +263,6 @@
       "lastTried": "2026-12-16",
       "attempts": 3,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "brightdata-brightdata-mcp",
-      "version": "5.1.0",
-      "lastTried": "2026-12-15",
-      "attempts": 8,
-      "reason": "exited-no-error"
     },
     {
       "id": "kuguai-cli",

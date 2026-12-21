@@ -1858,5 +1858,11 @@
     "name": "payven-mcp",
     "ecosystem": "pypi",
     "launch": "uvx payven-mcp==2.3.1"
+  },
+  {
+    "id": "atlaspad",
+    "name": "atlaspad",
+    "ecosystem": "npm",
+    "launch": "npx -y atlaspad@0.2.4 mcp"
   }
 ]
