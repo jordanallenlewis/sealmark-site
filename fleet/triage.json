@@ -1,22 +1,23 @@
 {
-  "generatedAt": "2026-12-20T21:48:56.855Z",
+  "generatedAt": "2026-12-21T06:03:12.883Z",
   "window": 600,
-  "graded": 456,
-  "failed": 144,
+  "graded": 460,
+  "failed": 140,
   "clusters": [
     {
       "servers": [
         "vaaya-mcp",
         "smartclip-mcp",
-        "himalayas-mcp"
+        "himalayas-mcp",
+        "brick-blue-mcp"
       ],
       "key": "slow:run",
       "kind": "slow-path",
       "labels": [
         "performance"
       ],
-      "title": "Slow runs: 3 servers took over 5 min or timed out",
-      "count": 3,
+      "title": "Slow runs: 5 servers took over 5 min or timed out",
+      "count": 5,
       "detail": "Longest: 420 s. Find which probe or pack dominates and add a per-probe budget."
     }
   ],

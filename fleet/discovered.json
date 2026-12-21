@@ -1852,5 +1852,11 @@
     "name": "@wular/coder",
     "ecosystem": "npm",
     "launch": "npx -y @wular/coder@0.5.16 mcp"
+  },
+  {
+    "id": "payven-mcp",
+    "name": "payven-mcp",
+    "ecosystem": "pypi",
+    "launch": "uvx payven-mcp==2.3.1"
   }
 ]

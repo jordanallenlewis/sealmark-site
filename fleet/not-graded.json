@@ -3,8 +3,8 @@
   "byReason": {
     "initialize-timeout": 15,
     "missing-runtime": 15,
-    "bad-launch": 20,
     "exited-no-error": 67,
+    "bad-launch": 20,
     "dependency-resolution": 30,
     "needs-service": 4,
     "not-mcp-server": 3,
@@ -14,10 +14,38 @@
   "servers": [
     {
       "id": "borealhost-mcp",
-      "version": "0.5.1",
-      "lastTried": "2026-12-20",
-      "attempts": 3,
+      "version": "0.6.0",
+      "lastTried": "2026-12-21",
+      "attempts": 4,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.53",
+      "lastTried": "2026-12-21",
+      "attempts": 31,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "el4cteo-fast-anything",
+      "version": "3.2.0",
+      "lastTried": "2026-12-21",
+      "attempts": 4,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "evalstate-fast-agent",
+      "version": "0.11.0",
+      "lastTried": "2026-12-21",
+      "attempts": 10,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.31.0",
+      "lastTried": "2026-12-21",
+      "attempts": 21,
+      "reason": "bad-launch"
     },
     {
       "id": "chrisryugj-kordoc",
@@ -31,20 +59,6 @@
       "version": "4.15.58",
       "lastTried": "2026-12-20",
       "attempts": 24,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "3.28.52",
-      "lastTried": "2026-12-20",
-      "attempts": 30,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "el4cteo-fast-anything",
-      "version": "3.1.1",
-      "lastTried": "2026-12-20",
-      "attempts": 3,
       "reason": "missing-runtime"
     },
     {
@@ -223,13 +237,6 @@
       "reason": "needs-service"
     },
     {
-      "id": "evalstate-fast-agent",
-      "version": "0.10.85",
-      "lastTried": "2026-12-16",
-      "attempts": 9,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "sinogate-mcp",
       "version": "0.2.24",
       "lastTried": "2026-12-16",
@@ -298,13 +305,6 @@
       "lastTried": "2026-12-14",
       "attempts": 31,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.30.2",
-      "lastTried": "2026-12-14",
-      "attempts": 20,
-      "reason": "bad-launch"
     },
     {
       "id": "d4vinci-scrapling",
