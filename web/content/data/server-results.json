@@ -3447,7 +3447,7 @@
       "name": "@upstash/context7-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "4.9.18",
+      "versionTested": "4.9.19",
       "serverInfoName": "context7-mcp",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -3456,7 +3456,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @upstash/context7-mcp@4.9.18",
+      "launch": "npx -y @upstash/context7-mcp@4.9.19",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -3922,16 +3922,16 @@
       "name": "@cyanheads/git-mcp-server",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "3.0.3",
+      "versionTested": "3.0.4",
       "serverInfoName": "git-mcp-server",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-22",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @cyanheads/git-mcp-server@3.0.3",
+      "launch": "npx -y @cyanheads/git-mcp-server@3.0.4",
       "transport": "stdio",
       "toolCount": 30,
       "tools": [
@@ -3967,30 +3967,30 @@
         "git_worktree"
       ],
       "toolSchemas": {
-        "git_add": "411142fef915",
-        "git_blame": "94d25ec12471",
+        "git_add": "84096824489f",
+        "git_blame": "066cea57e892",
         "git_branch": "3c39a19d3ce7",
-        "git_changelog_analyze": "2db280260e97",
+        "git_changelog_analyze": "dccde3e42019",
         "git_cherry_pick": "d4cd6097cd2e",
         "git_clean": "2ba4a3c1bd0e",
-        "git_clone": "09b8bbefb8bb",
+        "git_clone": "1319e1443044",
         "git_commit": "2c6d599c9f27",
-        "git_diff": "4f8e316908bf",
-        "git_fetch": "ffbaa8b73900",
+        "git_diff": "ea1c2985c758",
+        "git_fetch": "8bc1ccf514d9",
         "git_init": "24eb5dbd6024",
-        "git_list_refs": "81e4ae7a88cf",
-        "git_log": "5c5fb06c07d1",
-        "git_merge": "f0343e41d786",
+        "git_list_refs": "5d8efeae5df8",
+        "git_log": "348eb70621ab",
+        "git_merge": "7e9b1e8bdc66",
         "git_pull": "86d568422db3",
         "git_push": "c7ca22a0b6cb",
-        "git_rebase": "fae1eb380513",
-        "git_reflog": "731831e13969",
+        "git_rebase": "0002fe689eae",
+        "git_reflog": "e4b1d36e6077",
         "git_remote": "789466b04445",
         "git_reset": "7e8962f99dff",
         "git_restore": "82acc758ceeb",
         "git_revert": "4153aec87e18",
         "git_set_working_dir": "20deb2993fd3",
-        "git_show": "1b0757b3be79",
+        "git_show": "f081bf80d7e9",
         "git_stash": "692799507f6d",
         "git_status": "4542f3d4e845",
         "git_switch": "538ed36b73df",
@@ -4294,7 +4294,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "schemas": {
           "git_add": "411142fef915",
           "git_blame": "94d25ec12471",
@@ -45544,7 +45544,7 @@
       "name": "dwelldelta-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.19.0",
+      "versionTested": "0.20.0",
       "serverInfoName": "dwelldelta-mcp",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -45553,7 +45553,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y dwelldelta-mcp@0.19.0",
+      "launch": "npx -y dwelldelta-mcp@0.20.0",
       "transport": "stdio",
       "toolCount": 8,
       "tools": [
@@ -53739,16 +53739,16 @@
       "name": "@percher/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "3.1.0",
+      "versionTested": "3.2.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-22",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @percher/mcp@3.1.0",
+      "launch": "npx -y @percher/mcp@3.2.0",
       "transport": "stdio",
       "toolCount": 61,
       "packs": [
@@ -68658,10 +68658,10 @@
       "name": "taylorwilsdon/google_workspace_mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "2.10.2",
-      "versionTested": "2.10.2",
+      "refTested": "2.11.0",
+      "versionTested": "2.11.0",
       "serverInfoName": "google_workspace_mcp",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-22",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -68872,7 +68872,7 @@
         "manage_doc_tab": "8798e16ba4df",
         "manage_document_comment": "108af7fa326e",
         "manage_drive_access": "f3a62fa111a6",
-        "manage_event": "0e3a152f3792",
+        "manage_event": "9e9b7178abdf",
         "manage_focus_time": "9713de7d20be",
         "manage_gmail_filter": "f704e6c23dca",
         "manage_gmail_label": "98f4c8cc92ae",
@@ -69329,7 +69329,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-14",
+        "date": "2026-12-19",
         "schemas": {
           "append_table_rows": "3812241b2c2b",
           "batch_modify_gmail_message_labels": "ffd6464ef085",
@@ -69354,7 +69354,7 @@
           "find_and_replace_doc": "549bce2cebda",
           "format_sheet_range": "9806bc660a86",
           "generate_trigger_code": "cd4906c5dc7c",
-          "get_contact": "0519b3a02157",
+          "get_contact": "abe2145d20ad",
           "get_contact_group": "0421a6c6c02e",
           "get_doc_as_markdown": "f0c719ea084c",
           "get_doc_content": "91fbe45a6562",
@@ -69362,7 +69362,7 @@
           "get_drive_file_download_url": "111fd2f549c2",
           "get_drive_file_permissions": "0da6e74f4b34",
           "get_drive_shareable_link": "762490cab547",
-          "get_events": "1a33797eb42e",
+          "get_events": "7b08fe50f51f",
           "get_form": "0d6b35e489f2",
           "get_form_response": "0a43227149d5",
           "get_gmail_attachment_content": "44b705d1fd98",
@@ -69370,7 +69370,7 @@
           "get_gmail_messages_content_batch": "fa22496b1821",
           "get_gmail_thread_content": "f14ca48aa53b",
           "get_gmail_threads_content_batch": "86c9b04a739a",
-          "get_messages": "6774fc2c9528",
+          "get_messages": "ba717ce72155",
           "get_presentation": "2d8e778646c4",
           "get_script_activity": "0f08b0de48ba",
           "get_script_project": "02627551ff8a",
@@ -69384,7 +69384,7 @@
           "import_to_google_slides": "f2bd63eb5ec6",
           "insert_doc_elements": "ed4c1fc2ab22",
           "insert_doc_image": "55c51f4d70ca",
-          "inspect_doc_structure": "813cf528a753",
+          "inspect_doc_structure": "f913445d4bae",
           "list_calendars": "377159a70efd",
           "list_contact_groups": "68f03109ee8b",
           "list_contacts": "f0cabcf5c420",
@@ -69404,7 +69404,7 @@
           "list_tasks": "8517181549ee",
           "manage_calendar": "203683eb2f58",
           "manage_conditional_formatting": "8218fa46d07b",
-          "manage_contact": "b8e72f95fa8e",
+          "manage_contact": "171694040670",
           "manage_contact_group": "7f89a37b5931",
           "manage_contacts_batch": "a16126bb74f3",
           "manage_deployment": "a8542a2c0bea",
@@ -69428,7 +69428,7 @@
           "manage_task_list": "f616ed629b03",
           "modify_doc_text": "493cb3124105",
           "modify_gmail_message_labels": "af86127f388b",
-          "modify_sheet_values": "e7a072e8b0b9",
+          "modify_sheet_values": "e13fe84677c8",
           "move_sheet_rows": "6900f8915ce2",
           "query_freebusy": "082a8bb66c3b",
           "read_sheet_values": "c40aa0a94add",
@@ -69439,7 +69439,7 @@
           "search_custom": "749a51f24cf3",
           "search_docs": "0f97e173dea3",
           "search_drive_files": "705e3b5adfd3",
-          "search_gmail_messages": "a7aa32a77dab",
+          "search_gmail_messages": "d97f9df676b7",
           "search_messages": "4bc3e9cc4018",
           "send_gmail_message": "5e41a66cdf28",
           "send_message": "4a701f2ee779",
@@ -71690,7 +71690,7 @@
       "name": "aamio",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.16",
+      "versionTested": "0.8.18",
       "serverInfoName": "aamio",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -71699,9 +71699,9 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y aamio@0.8.16 serve",
+      "launch": "npx -y aamio@0.8.18 serve",
       "transport": "stdio",
-      "toolCount": 29,
+      "toolCount": 31,
       "tools": [
         "aamio_whoami",
         "aamio_partners",
@@ -71719,6 +71719,8 @@
         "aamio_poke_send",
         "aamio_poke_answer",
         "aamio_poke_pair",
+        "aamio_contact_show",
+        "aamio_contact_inspect",
         "aamio_receipt",
         "aamio_open_channel",
         "aamio_channels",
@@ -71741,6 +71743,8 @@
         "aamio_board_withdraw": "96cb60c659d1",
         "aamio_channels": "99334726611c",
         "aamio_close_channel": "0bf927acbce6",
+        "aamio_contact_inspect": "7e5e5b627e8e",
+        "aamio_contact_show": "99334726611c",
         "aamio_open_channel": "afaab81e0c84",
         "aamio_outbox_forget": "86c921538103",
         "aamio_outbox_retry": "86c921538103",
@@ -71870,7 +71874,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 29 well-formed tool(s)"
+          "summary": "handshake ok, 31 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -71879,7 +71883,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 29 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 31 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -71894,11 +71898,13 @@
               "aamio_whoami",
               "aamio_partners",
               "aamio_board_tags",
+              "aamio_contact_show",
               "aamio_channels",
-              "aamio_pending",
-              "aamio_scopes"
+              "aamio_pending"
             ],
             "notCovered": [
+              "aamio_scopes",
+              "aamio_scope_new",
               "aamio_scope_add",
               "aamio_scope_share",
               "aamio_scope_remove",
@@ -71931,7 +71937,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "aamio_whoami, aamio_partners, aamio_presence_lookup, aamio_trace, aamio_board_find, aamio_board_tags, aamio_pokes, aamio_channels, aamio_pending, aamio_scopes declared read-only and changed nothing in the observed directories during a benign call"
+          "summary": "aamio_whoami, aamio_partners, aamio_presence_lookup, aamio_trace, aamio_board_find, aamio_board_tags, aamio_pokes, aamio_contact_show, aamio_channels, aamio_pending, aamio_scopes declared read-only and changed nothing in the observed directories during a benign call"
         },
         {
           "id": "openworld-honesty",
@@ -71940,7 +71946,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "6 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
+          "summary": "7 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
         },
         {
           "id": "undeclared-writes",
@@ -71966,16 +71972,16 @@
         }
       ],
       "coverage": {
-        "validCalls": 16,
-        "toolsCalledValid": 10,
-        "toolsTotal": 29,
+        "validCalls": 17,
+        "toolsCalledValid": 11,
+        "toolsTotal": 31,
         "level": "low"
       },
       "badge": {
         "eligible": true
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 29 tools",
+        "malformed-input probes cover the first 25 of 31 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"aamio_whoami\" is covered by the core checks only: the tool takes no parameters",
         "tool \"aamio_partners\" is covered by the core checks only: the tool takes no parameters",
@@ -71989,7 +71995,9 @@
         "tool \"aamio_board_answer\" is covered by the core checks only: free-text parameter \"post\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"aamio_board_withdraw\" is covered by the core checks only: free-text parameter \"post\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"aamio_board_tags\" is covered by the core checks only: the tool takes no parameters",
-        "17 more tool(s) are covered by the core checks only (see the classification)",
+        "19 more tool(s) are covered by the core checks only (see the classification)",
+        "tool \"aamio_scopes\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"aamio_scope_new\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"aamio_scope_add\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"aamio_scope_share\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"aamio_scope_remove\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -79652,7 +79660,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.58.0",
+      "versionTested": "1.60.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -79661,7 +79669,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.58.0 mcp",
+      "launch": "uvx skilltotal==1.60.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -81798,16 +81806,16 @@
       "name": "tenjin-cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.0-alpha.38",
+      "versionTested": "0.1.0-alpha.39",
       "serverInfoName": "tenjin-cli",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-22",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y tenjin-cli@0.1.0-alpha.38 mcp",
+      "launch": "npx -y tenjin-cli@0.1.0-alpha.39 mcp",
       "transport": "stdio",
       "toolCount": 4,
       "tools": [
@@ -82038,7 +82046,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "schemas": {
           "hook": "dd59e650ae60",
           "request": "ca35dd5914ad",
@@ -82052,7 +82060,7 @@
       "name": "toolaby",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.18.0",
+      "versionTested": "1.18.1",
       "serverInfoName": "toolaby",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -82061,7 +82069,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y toolaby@1.18.0 mcp",
+      "launch": "npx -y toolaby@1.18.1 mcp",
       "transport": "stdio",
       "toolCount": 31,
       "tools": [
@@ -102680,7 +102688,7 @@
       "name": "@capgo/cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "8.131.0",
+      "versionTested": "8.132.3",
       "serverInfoName": "cli",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -102689,7 +102697,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @capgo/cli@8.131.0 mcp",
+      "launch": "npx -y @capgo/cli@8.132.3 mcp",
       "transport": "stdio",
       "toolCount": 60,
       "tools": [
@@ -105432,7 +105440,7 @@
       "name": "swarmcns",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.7.2",
+      "versionTested": "2.7.3",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-22",
       "sealmark": {
@@ -105441,7 +105449,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx swarmcns==2.7.2 mcp serve",
+      "launch": "uvx swarmcns==2.7.3 mcp serve",
       "transport": "stdio",
       "toolCount": 20,
       "packs": [

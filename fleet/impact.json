@@ -479,6 +479,12 @@
           "testedAt": "2026-12-16",
           "letter": "B",
           "failing": []
+        },
+        {
+          "version": "3.0.4",
+          "testedAt": "2026-12-22",
+          "letter": "B",
+          "failing": []
         }
       ],
       "released": true,
@@ -486,9 +492,9 @@
       "firstImprovement": null,
       "regressed": false,
       "latest": {
-        "version": "3.0.3",
+        "version": "3.0.4",
         "letter": "B",
-        "testedAt": "2026-12-16"
+        "testedAt": "2026-12-22"
       },
       "fixed": [],
       "broke": [],
