@@ -1,13 +1,13 @@
 # Owner notices: week of 2026-12-21
 
-Written by `fleet/notify-owners.mjs` on 2026-12-21. "Last 7 days" is 2026-12-15 to 2026-12-21.
+Written by `fleet/notify-owners.mjs` on 2026-12-22. "Last 7 days" is 2026-12-16 to 2026-12-22.
 
 | | Last 7 days | All time |
 |---|---|---|
 | Issues opened | 2 | 12 |
-| Repositories that replied | 3 | 4 |
-| Replies from people | 5 | 6 |
-| Removal or recheck requests | 2 | 2 |
+| Repositories that replied | 2 | 4 |
+| Replies from people | 4 | 6 |
+| Removal or recheck requests | 1 | 2 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
@@ -20,7 +20,6 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 ### Removal or recheck requests
 
 - 2026-12-16 **recheck**: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7786508687
-- 2026-12-15 **recheck**: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7725617596
 
 ### Other replies
 
@@ -28,7 +27,7 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 - 2026-12-18: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7828821849
 - 2026-12-16: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7777462021
 
-## Where every graded server stands (2026-12-21)
+## Where every graded server stands (2026-12-22)
 
 341 graded servers: 0 sent or drafted this run, 30 held for private handling, 31 waiting, 280 skipped.
 
@@ -36,7 +35,7 @@ Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 ho
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 23 repositories are held for them. Counts only.
 
-Of 23 held repositories: 4 have private vulnerability reporting, 11 have none (look for SECURITY.md), 2 unknown, 6 no repository known. Held with no confirmed private channel: 19.
+Of 23 held repositories: 4 have private vulnerability reporting, 12 have none (look for SECURITY.md), 2 unknown, 5 no repository known. Held with no confirmed private channel: 19.
 
 ### Waiting (a later run may send)
 
