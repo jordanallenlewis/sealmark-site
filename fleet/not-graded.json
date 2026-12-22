@@ -2,10 +2,10 @@
   "count": 172,
   "byReason": {
     "missing-runtime": 15,
-    "initialize-timeout": 16,
-    "bad-launch": 20,
     "dependency-resolution": 30,
-    "exited-no-error": 67,
+    "initialize-timeout": 15,
+    "bad-launch": 20,
+    "exited-no-error": 68,
     "needs-service": 4,
     "not-mcp-server": 3,
     "needs-credentials": 15,
@@ -13,10 +13,24 @@
   },
   "servers": [
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.3",
+      "id": "apify-apify-mcp-server",
+      "version": "0.25.2",
       "lastTried": "2026-12-22",
-      "attempts": 69,
+      "attempts": 17,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "bourdon",
+      "version": "0.32.7",
+      "lastTried": "2026-12-22",
+      "attempts": 6,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.4",
+      "lastTried": "2026-12-22",
+      "attempts": 70,
       "reason": "missing-runtime"
     },
     {
@@ -35,9 +49,9 @@
     },
     {
       "id": "dosco-deeporg",
-      "version": "3.28.56",
+      "version": "3.28.58",
       "lastTried": "2026-12-22",
-      "attempts": 33,
+      "attempts": 34,
       "reason": "initialize-timeout"
     },
     {
@@ -55,10 +69,59 @@
       "reason": "dependency-resolution"
     },
     {
+      "id": "marker-inc-korea-autorag",
+      "version": "2.18.2",
+      "lastTried": "2026-12-22",
+      "attempts": 25,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.19",
+      "lastTried": "2026-12-22",
+      "attempts": 44,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "repowise-dev-repowise",
+      "version": "0.65.0",
+      "lastTried": "2026-12-22",
+      "attempts": 3,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.88.1",
+      "lastTried": "2026-12-22",
+      "attempts": 32,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.7.0",
+      "lastTried": "2026-12-22",
+      "attempts": 51,
+      "reason": "initialize-timeout"
+    },
+    {
       "id": "sparfenyuk-mcp-proxy",
       "version": "0.15.3",
       "lastTried": "2026-12-22",
       "attempts": 4,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.32.0",
+      "lastTried": "2026-12-22",
+      "attempts": 22,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.8.1",
+      "lastTried": "2026-12-22",
+      "attempts": 20,
       "reason": "bad-launch"
     },
     {
@@ -97,38 +160,10 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.18",
-      "lastTried": "2026-12-21",
-      "attempts": 43,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "samanhappy-mcphub",
       "version": "1.4.1",
       "lastTried": "2026-12-21",
       "attempts": 23,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.31.0",
-      "lastTried": "2026-12-21",
-      "attempts": 21,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.18.1",
-      "lastTried": "2026-12-20",
-      "attempts": 24,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.8.0",
-      "lastTried": "2026-12-20",
-      "attempts": 19,
       "reason": "bad-launch"
     },
     {
@@ -137,13 +172,6 @@
       "lastTried": "2026-12-19",
       "attempts": 53,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.6.0",
-      "lastTried": "2026-12-19",
-      "attempts": 50,
-      "reason": "initialize-timeout"
     },
     {
       "id": "ankimcp-anki-mcp-server",
@@ -172,20 +200,6 @@
       "lastTried": "2026-12-18",
       "attempts": 3,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "apify-apify-mcp-server",
-      "version": "0.25.1",
-      "lastTried": "2026-12-17",
-      "attempts": 16,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "bourdon",
-      "version": "0.32.6",
-      "lastTried": "2026-12-17",
-      "attempts": 5,
-      "reason": "dependency-resolution"
     },
     {
       "id": "chromedevtools-chrome-devtools-mcp",
@@ -314,13 +328,6 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.88.0",
-      "lastTried": "2026-12-14",
-      "attempts": 31,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "d4vinci-scrapling",
       "version": "0.5.4",
       "lastTried": "2026-12-13",
@@ -340,13 +347,6 @@
       "lastTried": "2026-12-11",
       "attempts": 4,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "repowise-dev-repowise",
-      "version": "0.64.1",
-      "lastTried": "2026-12-11",
-      "attempts": 2,
-      "reason": "bad-launch"
     },
     {
       "id": "54yyyu-zotero-mcp",
