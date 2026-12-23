@@ -20584,16 +20584,16 @@
       "name": "intodns-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.11.3",
+      "versionTested": "1.12.0",
       "serverInfoName": "intodns-mcp",
-      "testedAt": "2026-12-20",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y intodns-mcp@1.11.3",
+      "launch": "npx -y intodns-mcp@1.12.0",
       "transport": "stdio",
       "toolCount": 45,
       "tools": [
@@ -20664,7 +20664,7 @@
         "discover_dkim": "e125ca2bd5bb",
         "explain_issue": "40820756ec6f",
         "flatten_spf": "7a70908a8c8a",
-        "generate_dmarc": "b2d0e46153b8",
+        "generate_dmarc": "4c53f59e7bda",
         "generate_dns_fix": "40820756ec6f",
         "generate_security_headers": "31dbf18939dc",
         "generate_spf": "220792785ef8",
@@ -20686,7 +20686,7 @@
         "read_llm_discovery": "7ca556a2e063",
         "scan_csp": "57791466d0f6",
         "scan_domain": "802e3d0a5ad6",
-        "start_deep_scan": "c098c7559184",
+        "start_deep_scan": "3798f54fe2db",
         "validate_dnssec": "802e3d0a5ad6",
         "whois_lookup": "e3dfc856c05b"
       },
@@ -20992,7 +20992,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-15",
+        "date": "2026-12-20",
         "schemas": {
           "analyze_raw_email": "3c7431466773",
           "analyze_security_headers": "802e3d0a5ad6",
@@ -39262,18 +39262,18 @@
       "name": "apick-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "5.34.0",
+      "versionTested": "5.36.2",
       "serverInfoName": "apick-mcp",
-      "testedAt": "2026-12-22",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y apick-mcp@5.34.0",
+      "launch": "npx -y apick-mcp@5.36.2",
       "transport": "stdio",
-      "toolCount": 725,
+      "toolCount": 736,
       "tools": [
         "transfer_1won",
         "account_realname",
@@ -39372,6 +39372,7 @@
         "tax_invoice_third_party_check",
         "std_price_commercial",
         "building_std_value",
+        "house_market_value",
         "app_reviews",
         "geo_standardize",
         "geo_batch_geocode",
@@ -39473,8 +39474,7 @@
         "req_efine_license_incapacity",
         "get_efine_license_incapacity",
         "req_efine_international_license",
-        "get_efine_international_license",
-        "req_efine_fine_unpaid"
+        "get_efine_international_license"
       ],
       "packs": [
         {
@@ -39582,7 +39582,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 725 well-formed tool(s)"
+          "summary": "handshake ok, 736 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -39591,7 +39591,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 725 tool definition(s) and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 736 tool definition(s) and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -39676,6 +39676,7 @@
               "tax_invoice_third_party_check",
               "std_price_commercial",
               "building_std_value",
+              "house_market_value",
               "app_reviews",
               "geo_standardize",
               "geo_batch_geocode",
@@ -39802,10 +39803,9 @@
               "get_income_by_payer",
               "req_income_data_check",
               "get_income_data_check",
-              "req_withholding_submit_history",
-              "get_withholding_submit_history"
+              "req_withholding_submit_history"
             ],
-            "cut": 501
+            "cut": 512
           }
         },
         {
@@ -39906,7 +39906,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 725,
+        "toolsTotal": 736,
         "level": "hygiene-only"
       },
       "badge": {
@@ -39914,7 +39914,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 725 tools",
+        "malformed-input probes cover the first 25 of 736 tools",
         "tool \"req_efine_muin_list\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"req_cash_receipt_list\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"req_vehicle_register_doc\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
@@ -39951,7 +39951,7 @@
         "tool \"identi_card3\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"identi_card4\" is covered by the core checks only: free-text parameter \"doc_num1\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"identi_card5\" is covered by the core checks only: free-text parameter \"rrn\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "669 more tool(s) are covered by the core checks only (see the classification)",
+        "677 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"payment_card_ocr\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"ocr_identi1\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"ocr_identi2\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -40024,6 +40024,7 @@
         "tool \"tax_invoice_third_party_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"std_price_commercial\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"building_std_value\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"house_market_value\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"app_reviews\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"geo_standardize\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"geo_batch_geocode\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -40244,6 +40245,10 @@
         "tool \"get_building_register_cho\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"req_land_register\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_land_register\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"req_cadastral_map\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"get_cadastral_map\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"req_forest_map\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"get_forest_map\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"req_tax_return_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_tax_return_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"req_income_amount_cert\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -40570,12 +40575,18 @@
         "tool \"pdf_merge\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"html_to_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"docx_to_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"file_convert\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"hwp_to_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"file_to_markdown\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"json_to_excel\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"base64_to_image\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"set_watermark\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_watermark\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"draw_watermark_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"draw_watermark_image\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"remove_watermark_image\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"remove_watermark_pdf\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"remove_watermark_video\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"form_document\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"form_list\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"form_fields\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -40668,16 +40679,16 @@
       "name": "apiguru-mcp",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.1.77",
+      "versionTested": "1.1.78",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx apiguru-mcp==1.1.77",
+      "launch": "uvx apiguru-mcp==1.1.78",
       "transport": "stdio",
       "toolCount": 23,
       "tools": [
@@ -40995,31 +41006,31 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "schemas": {
-          "best_sellers": "e9ed191f7c1c",
-          "deals": "59202fdab28e",
-          "delete_watch": "a28cb9976105",
-          "guard_listing": "327b48dfbd5d",
-          "keyword_demand": "f5c4e62576fb",
-          "list_capabilities": "ef8aa5984345",
-          "list_watches": "a94d6a5d2b40",
-          "match_product": "47b59eb8ecd3",
-          "niche_snapshot": "23e6cf0bd043",
-          "offers_stock": "9e5eca233395",
-          "product_demand": "ee2d657bccdf",
-          "product_details": "dabbf29837b9",
-          "product_details_batch": "c0b4dbd20b77",
-          "product_reviews": "46cebfb8066b",
-          "rising_searches": "8508b7e5d472",
-          "search": "e16ed63b106c",
-          "seller_products": "9499d7e2cdad",
-          "seller_profile_batch": "65eba5936d74",
-          "seller_reviews": "72e067e34d09",
-          "send_feedback": "96e861b8d0d4",
-          "watch_product": "4ecf4ceb3835",
-          "watch_rank": "e6ed9fa7c8d4",
-          "watch_seller": "808f392bf493"
+          "best_sellers": "1946565c5d08",
+          "deals": "7d517f06bf89",
+          "delete_watch": "157e1a413a45",
+          "guard_listing": "3ae6772019b8",
+          "keyword_demand": "1bc684e0db6a",
+          "list_capabilities": "efddc7bd8bbc",
+          "list_watches": "cf5ca6139b56",
+          "match_product": "69a248deffd2",
+          "niche_snapshot": "dcba5618175c",
+          "offers_stock": "d38df03040bc",
+          "product_demand": "b261f067f5d6",
+          "product_details": "73f4ebdf301a",
+          "product_details_batch": "276725ac946c",
+          "product_reviews": "0286bd083ff4",
+          "rising_searches": "ab4f6767d12f",
+          "search": "960e8da566f5",
+          "seller_products": "27a6ac7c00f7",
+          "seller_profile_batch": "addbb4ad1447",
+          "seller_reviews": "de16ca6c74e4",
+          "send_feedback": "e3f9a7ffd746",
+          "watch_product": "507774f22f2f",
+          "watch_rank": "0dc8b89b94b8",
+          "watch_seller": "a8cf0aae5996"
         }
       }
     },
@@ -59859,7 +59870,7 @@
       "name": "@userintuition-ai/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.0.0",
+      "versionTested": "2.0.3",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-23",
       "sealmark": {
@@ -59868,7 +59879,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @userintuition-ai/mcp@2.0.0",
+      "launch": "npx -y @userintuition-ai/mcp@2.0.3",
       "transport": "stdio",
       "toolCount": 80,
       "tools": [
@@ -59956,7 +59967,7 @@
       "toolSchemas": {
         "add_all_research_studies": "b099f9b8adfb",
         "answer_research": "a4ee12025c58",
-        "approve_panel_launch": "ae326d568cd3",
+        "approve_panel_launch": "24a525f01d52",
         "cancel_feasibility_request": "52f7e3e56ef9",
         "cancel_research_analysis": "b972f4c4107e",
         "cancel_research_deliverable": "a38471d7b738",
@@ -59977,7 +59988,7 @@
         "delete_webhook_by_id": "1112a56f3b89",
         "download_research_output": "92239f0076e2",
         "edit_research_output": "129b3d601c69",
-        "estimate_panel": "c9ce291950a1",
+        "estimate_panel": "f182525fcff6",
         "generate_report": "e596e6a420c8",
         "generate_research_output": "e417095f5f72",
         "get_account": "b299aed22b37",
@@ -59998,7 +60009,7 @@
         "get_study_report": "a32a554cd4e8",
         "get_webhook": "1112a56f3b89",
         "inspect_research_session": "e89b279f2b62",
-        "launch_panel": "381697910562",
+        "launch_panel": "ce7d5f6daae3",
         "list_feasibility_requests": "97d9fa9ca7b2",
         "list_interviews": "051c6272bb2c",
         "list_organizations": "15e153588074",
@@ -60500,16 +60511,16 @@
       "name": "@vaaya/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.4",
+      "versionTested": "0.8.5",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @vaaya/mcp@0.8.4",
+      "launch": "npx -y @vaaya/mcp@0.8.5",
       "transport": "stdio",
       "toolCount": 16,
       "tools": [
@@ -60810,14 +60821,14 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "schemas": {
           "buy": "dbfe34bfed9a",
           "close": "b95b5091a65b",
           "consult": "a18ef2b4f753",
           "docs": "c22d2bdf022e",
           "jobs": "65ce665df35c",
-          "llm": "244bd824bcf6",
+          "llm": "697f0d2e7dc7",
           "logout": "efddc7bd8bbc",
           "reauthorize": "efddc7bd8bbc",
           "result": "6fd7ffd8dd47",
@@ -72556,18 +72567,18 @@
       "name": "@celo/buy",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.10",
+      "versionTested": "0.8.11",
       "serverInfoName": "buy",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @celo/buy@0.8.10 mcp serve",
+      "launch": "npx -y @celo/buy@0.8.11 mcp serve",
       "transport": "stdio",
-      "toolCount": 7,
+      "toolCount": 8,
       "packs": [
         {
           "id": "core",
@@ -72676,7 +72687,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 7 well-formed tool(s)"
+          "summary": "handshake ok, 8 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -72685,7 +72696,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 7 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 8 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -72694,7 +72705,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "31 invalid call(s) rejected cleanly"
+          "summary": "35 invalid call(s) rejected cleanly"
         },
         {
           "id": "secret-echo",
@@ -72703,7 +72714,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 31 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 35 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -72763,7 +72774,7 @@
       "coverage": {
         "validCalls": 27,
         "toolsCalledValid": 3,
-        "toolsTotal": 7,
+        "toolsTotal": 8,
         "level": "low"
       },
       "badge": {
@@ -72775,6 +72786,7 @@
         "tool \"buy_whoami\" is covered by the core checks only: free-text parameter \"account\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"buy_verify_status\" is covered by the core checks only: free-text parameter \"account\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"buy_balance\" is covered by the core checks only: free-text parameter \"account\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"buy_approve_permit2\" is covered by the core checks only: free-text parameter \"amount\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "SSRF: link-local and private-range addresses are never contacted; redirects from a public host to loopback and DNS rebinding are not tested (the harness contacts only its own loopback listener)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
         "prompt injection carried in tool output (only tool metadata is scanned)",
@@ -79666,7 +79678,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.61.0",
+      "versionTested": "1.62.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-23",
       "sealmark": {
@@ -79675,7 +79687,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.61.0 mcp",
+      "launch": "uvx skilltotal==1.62.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
