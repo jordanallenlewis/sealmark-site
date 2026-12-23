@@ -1,17 +1,52 @@
 {
-  "count": 172,
+  "count": 173,
   "byReason": {
+    "exited-no-error": 69,
     "missing-runtime": 15,
     "dependency-resolution": 30,
     "initialize-timeout": 15,
     "bad-launch": 20,
-    "exited-no-error": 68,
     "needs-service": 4,
     "not-mcp-server": 3,
     "needs-credentials": 15,
     "unknown": 2
   },
   "servers": [
+    {
+      "id": "arxhr007-aliens-eye",
+      "version": "2.14.0",
+      "lastTried": "2026-12-23",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.7",
+      "lastTried": "2026-12-23",
+      "attempts": 72,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.64",
+      "lastTried": "2026-12-23",
+      "attempts": 28,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "mocopo-cli",
+      "version": "0.9.0",
+      "lastTried": "2026-12-23",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.10.20",
+      "lastTried": "2026-12-23",
+      "attempts": 45,
+      "reason": "missing-runtime"
+    },
     {
       "id": "apify-apify-mcp-server",
       "version": "0.25.2",
@@ -25,20 +60,6 @@
       "lastTried": "2026-12-22",
       "attempts": 6,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.6",
-      "lastTried": "2026-12-22",
-      "attempts": 71,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.62",
-      "lastTried": "2026-12-22",
-      "attempts": 27,
-      "reason": "missing-runtime"
     },
     {
       "id": "darkzogx-youtube-automation-agent",
@@ -74,13 +95,6 @@
       "lastTried": "2026-12-22",
       "attempts": 25,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.19",
-      "lastTried": "2026-12-22",
-      "attempts": 44,
-      "reason": "missing-runtime"
     },
     {
       "id": "repowise-dev-repowise",
@@ -263,13 +277,6 @@
       "lastTried": "2026-12-17",
       "attempts": 1,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "arxhr007-aliens-eye",
-      "version": "2.13.1",
-      "lastTried": "2026-12-16",
-      "attempts": 3,
-      "reason": "exited-no-error"
     },
     {
       "id": "contextpulse-contextpulse",

@@ -292,7 +292,7 @@
       "round": "fleet",
       "versionTested": "2.5.0",
       "serverInfoName": "server-everything",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -566,7 +566,7 @@
       "round": "fleet",
       "versionTested": "2026.12.18",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -580,7 +580,7 @@
         "fetch"
       ],
       "toolSchemas": {
-        "fetch": "e1e9ef6dec02"
+        "fetch": "3aee110ffd65"
       },
       "packs": [
         {
@@ -829,9 +829,9 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
-          "fetch": "16fdd8e4c71d"
+          "fetch": "e1e9ef6dec02"
         }
       }
     },
@@ -842,7 +842,7 @@
       "round": "fleet",
       "versionTested": "2.5.0",
       "serverInfoName": "server-filesystem",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -1148,11 +1148,13 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "append_file": "e901fc2eaba1",
           "copy_file": "c6bcce52bd0a",
           "create_directory": "28a4867e1d2d",
+          "delete_directory": "6054f30cde35",
+          "delete_file": "6fbb4bb6c9e3",
           "directory_tree": "69bdec6a46d6",
           "edit_file": "1a8ab9c1cbb2",
           "get_file_info": "341692883b01",
@@ -1176,7 +1178,7 @@
       "round": "fleet",
       "versionTested": "2026.12.18",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -1422,7 +1424,7 @@
       "round": "fleet",
       "versionTested": "2.2.4",
       "serverInfoName": "server-memory",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -1671,7 +1673,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
           "add_observations": "a4a78b39d69b",
           "create_entities": "c743218afa71",
@@ -1983,7 +1985,7 @@
       "round": "fleet",
       "versionTested": "2.2.2",
       "serverInfoName": "server-sequential-thinking",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -2178,7 +2180,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
           "sequentialthinking": "838ba62e6f7c"
         }
@@ -2452,7 +2454,7 @@
       "round": "fleet",
       "versionTested": "2026.12.18",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -2468,9 +2470,9 @@
         "get_time_ago"
       ],
       "toolSchemas": {
-        "convert_time": "231be085b4a6",
-        "get_current_time": "b3535a1cfca1",
-        "get_time_ago": "fdb4a5b2e19b"
+        "convert_time": "f66f5a0a7ce9",
+        "get_current_time": "c454405e2153",
+        "get_time_ago": "accb2720a206"
       },
       "packs": [
         {
@@ -2653,9 +2655,9 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
-          "convert_time": "4cf2e3da2692",
+          "convert_time": "231be085b4a6",
           "get_current_time": "b3535a1cfca1",
           "get_time_ago": "fdb4a5b2e19b"
         }
@@ -2931,7 +2933,7 @@
       "round": "fleet",
       "versionTested": "0.4.0",
       "serverInfoName": "mcp-server-airbnb",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -3129,7 +3131,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "airbnb_listing_details": "9ea1b84bb8ae",
           "airbnb_search": "105592d07166"
@@ -6562,7 +6564,7 @@
       "round": "fleet",
       "versionTested": "0.0.1a9",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -12565,7 +12567,7 @@
       "round": "fleet",
       "versionTested": "4.19.0",
       "serverInfoName": "reasonbook",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -12832,7 +12834,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "rbook_agent_onboard": "932ebee8d684",
           "rbook_auth": "335fb8392718",
@@ -15076,7 +15078,7 @@
       "warnings": [],
       "automated": true,
       "lastAttempt": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "status": "failed",
         "kind": "start-fail"
       }
@@ -29567,7 +29569,7 @@
       "round": "fleet",
       "versionTested": "0.1.31",
       "serverInfoName": "rightcard-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -29774,7 +29776,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
           "best_card": "cddf59bbc260",
           "card": "c8af00a8c051",
@@ -33262,16 +33264,16 @@
       "name": "smartmemory-mcp",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.0.12",
+      "versionTested": "2.0.13",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx smartmemory-mcp==2.0.12",
+      "launch": "uvx smartmemory-mcp==2.0.13",
       "transport": "stdio",
       "toolCount": 47,
       "tools": [
@@ -33326,8 +33328,8 @@
       "toolSchemas": {
         "create_workspace": "881ff64934d5",
         "decision_contradict": "3c9dd5907315",
-        "decision_create": "450f055cef5f",
-        "decision_create_pending": "8cdbcb1b29b6",
+        "decision_create": "75831e6f4f16",
+        "decision_create_pending": "82f80f0b413f",
         "decision_effects": "340ef096896e",
         "decision_find_conflicts": "3ba7b254a10c",
         "decision_get": "a8d0626548ee",
@@ -33339,9 +33341,9 @@
         "decision_resolve_requirement": "e0ef207b144f",
         "decision_restore": "32a62fdaf797",
         "decision_retract": "2c245fe1dc1a",
-        "decision_search": "e4392cfc1985",
+        "decision_search": "cf928c5ca68a",
         "decision_sites": "796069206e2a",
-        "decision_supersede": "66c66350c4a4",
+        "decision_supersede": "5aabe847de3e",
         "decision_try_activate": "3ba7b254a10c",
         "evidence_record": "531bcb154312",
         "get_working_context": "6ed25b047111",
@@ -33556,7 +33558,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "whoami declared read-only and changed nothing in the observed directories during a benign call (list_workspaces, memory_policy_bundle, memory_audit_verify, decision_effects, decision_list, procedure_list not judged: the control call failed)"
+          "summary": "whoami, decision_search declared read-only and changed nothing in the observed directories during a benign call (list_workspaces, memory_policy_bundle, memory_audit_verify, decision_effects, decision_list, procedure_list not judged: the control call failed)"
         },
         {
           "id": "openworld-honesty",
@@ -33565,7 +33567,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "9 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
+          "summary": "10 closed-world tool(s) called; nothing connected to the loopback listener (path and git tools cannot be pointed at it, so this confirms only that nothing connected out during the call)"
         },
         {
           "id": "undeclared-writes",
@@ -33591,8 +33593,8 @@
         }
       ],
       "coverage": {
-        "validCalls": 10,
-        "toolsCalledValid": 9,
+        "validCalls": 11,
+        "toolsCalledValid": 10,
         "toolsTotal": 47,
         "level": "low"
       },
@@ -33649,7 +33651,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "create_workspace": "881ff64934d5",
           "decision_contradict": "3c9dd5907315",
@@ -44975,7 +44977,7 @@
       "round": "fleet",
       "versionTested": "0.3.12",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -45217,7 +45219,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "check_balance": "7a014b717a77",
           "delete_scan": "32cc95040a38",
@@ -49830,7 +49832,7 @@
       "round": "fleet",
       "versionTested": "0.4.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -50036,7 +50038,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "leafwright_auth_status": "7a014b717a77",
           "leafwright_login": "48e358c098ac",
@@ -51974,7 +51976,7 @@
       "round": "fleet",
       "versionTested": "0.2.2",
       "serverInfoName": "noglow-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -52169,7 +52171,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "drop": "26690cd2aa47"
         }
@@ -54890,7 +54892,7 @@
       "round": "fleet",
       "versionTested": "0.2.0",
       "serverInfoName": "gateway",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -55118,7 +55120,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "action_status": "7663d824b423",
           "add_marker": "88ebe24eca96",
@@ -57886,7 +57888,7 @@
       "round": "fleet",
       "versionTested": "1.25.1",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -58275,7 +58277,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "add_attachment": "06b752a3a2d2",
           "add_comment": "3f4eebc89f59",
@@ -58880,16 +58882,16 @@
       "name": "@timeprooflabs/truthspine-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.2",
+      "versionTested": "0.2.4",
       "serverInfoName": "truthspine-mcp",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @timeprooflabs/truthspine-mcp@0.2.2",
+      "launch": "npx -y @timeprooflabs/truthspine-mcp@0.2.4",
       "transport": "stdio",
       "toolCount": 2,
       "tools": [
@@ -59085,7 +59087,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "schemas": {
           "attach": "446208e6d264",
           "open_download_page": "99334726611c"
@@ -59859,7 +59861,7 @@
       "round": "fleet",
       "versionTested": "2.0.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -60408,21 +60410,21 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
-          "add_all_research_studies": "dc14ef7b2e83",
-          "answer_research": "768775b91539",
-          "approve_panel_launch": "ee9fcee33534",
-          "cancel_feasibility_request": "5185a50881d3",
-          "cancel_research_analysis": "6ae0248cf433",
-          "cancel_research_deliverable": "e066c8ab9957",
+          "add_all_research_studies": "b099f9b8adfb",
+          "answer_research": "a4ee12025c58",
+          "approve_panel_launch": "ae326d568cd3",
+          "cancel_feasibility_request": "52f7e3e56ef9",
+          "cancel_research_analysis": "b972f4c4107e",
+          "cancel_research_deliverable": "a38471d7b738",
           "chat_research_session": "5eda0416ef25",
           "clear_research_sources": "dc14ef7b2e83",
           "configure_external_panel": "77f4a716156d",
           "create_participants": "6169daf97b72",
           "create_research_session": "3486b30d86cc",
           "create_study": "0f99355c32be",
-          "create_webhook": "fc76b81f827c",
+          "create_webhook": "eb046cd76306",
           "customize_study": "39cf465f1e5e",
           "delete_external_panel": "52da9b51afc8",
           "delete_interview": "865d152a09d2",
@@ -60430,11 +60432,10 @@
           "delete_research_output": "c5ec69b69ea8",
           "delete_research_session": "dc14ef7b2e83",
           "delete_study": "52da9b51afc8",
-          "delete_webhook": "41fc3ca42990",
           "delete_webhook_by_id": "1112a56f3b89",
           "download_research_output": "92239f0076e2",
           "edit_research_output": "129b3d601c69",
-          "estimate_panel": "d2689e9add61",
+          "estimate_panel": "c9ce291950a1",
           "generate_report": "e596e6a420c8",
           "generate_research_output": "e417095f5f72",
           "get_account": "b299aed22b37",
@@ -60444,6 +60445,7 @@
           "get_fielding_progress": "52da9b51afc8",
           "get_interview": "5db3506331dc",
           "get_interview_usage_stats": "c1ecbd10e5d4",
+          "get_job": "e066c8ab9957",
           "get_participant": "7edc10be3d84",
           "get_participant_job": "e066c8ab9957",
           "get_report_job": "031a46b762f7",
@@ -60455,15 +60457,15 @@
           "get_webhook": "1112a56f3b89",
           "inspect_research_session": "e89b279f2b62",
           "launch_panel": "381697910562",
-          "list_feasibility_requests": "65e33c7b3b14",
-          "list_interviews": "94eaf469c34e",
-          "list_organizations": "29fb660fce98",
-          "list_participants": "57fc096e043b",
-          "list_studies": "b6853e0e5ef4",
+          "list_feasibility_requests": "97d9fa9ca7b2",
+          "list_interviews": "051c6272bb2c",
+          "list_organizations": "15e153588074",
+          "list_participants": "44b876f0cd52",
+          "list_studies": "86c3fe14aa78",
           "list_targeting_attributes": "6506af264b76",
-          "list_webhook_deliveries": "4cf37cfd3c89",
+          "list_webhook_deliveries": "9b3501428d14",
           "list_webhooks": "2f5e479038d9",
-          "pause_study": "52da9b51afc8",
+          "pause_study": "e596e6a420c8",
           "queue_customize_study": "bcd075493fb0",
           "queue_report_slides": "c4dfa5e30763",
           "queue_research_chat": "6e1fc59d9e7e",
@@ -60473,21 +60475,22 @@
           "remove_research_study": "09650d5c44b6",
           "rename_research_output": "beb7b7bf01a8",
           "rename_research_session": "e672400c5210",
-          "resume_research_analysis": "f2354cd98232",
-          "resume_study": "52da9b51afc8",
+          "resume_research_analysis": "de53d27d691a",
+          "resume_study": "e596e6a420c8",
           "review_study": "543635519098",
-          "rotate_webhook_secret": "1112a56f3b89",
-          "search_research": "38a99d171178",
+          "rotate_webhook_secret": "a5690ab70c20",
+          "search_research": "68283fff69b9",
           "send_participant_reward": "39e8b098d760",
           "start_research_analysis": "078d1b75986f",
-          "stop_study": "52da9b51afc8",
+          "stop_study": "e596e6a420c8",
           "submit_feasibility_request": "42e56b8bf4ec",
           "sync_research_study": "09650d5c44b6",
-          "test_webhook": "1112a56f3b89",
+          "test_webhook": "a5690ab70c20",
           "update_participant": "9bada3cf83c7",
           "update_study": "a66fe9c34d2a",
-          "upload_research_source": "191d235d8014",
-          "upload_research_template": "ac0ab20a38fa",
+          "update_webhook": "d86de3bfb7d9",
+          "upload_research_source": "2b21db1d13e2",
+          "upload_research_template": "1fc55f4fba34",
           "view_research_answer": "e746cd8bb951"
         }
       }
@@ -63465,7 +63468,7 @@
       "round": "fleet",
       "versionTested": "0.3.3",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -63706,7 +63709,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "zenbrain_consolidate": "7a014b717a77",
           "zenbrain_forget": "5a4cb8eece3a",
@@ -64743,7 +64746,7 @@
         }
       },
       "lastAttempt": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "status": "failed",
         "kind": "start-fail"
       }
@@ -66258,10 +66261,10 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.560",
-      "versionTested": "1.108.560",
+      "refTested": "1.108.561",
+      "versionTested": "1.108.561",
       "serverInfoName": "jcodemunch-mcp",
-      "testedAt": "2026-12-20",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -66503,7 +66506,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "schemas": {
           "announce_model": "df1e1614ccd3",
           "jcodemunch_guide": "efddc7bd8bbc",
@@ -66519,10 +66522,10 @@
       "name": "Joooook/12306-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "0.3.10",
-      "versionTested": "0.3.10",
+      "refTested": "0.3.11",
+      "versionTested": "0.3.11",
       "serverInfoName": "12306-mcp",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -66544,12 +66547,12 @@
       ],
       "toolSchemas": {
         "get-current-date": "93ab7499dc3c",
-        "get-interline-tickets": "f2aff107067a",
+        "get-interline-tickets": "57340e034853",
         "get-station-by-telecode": "eda32b92c0f8",
         "get-station-code-by-names": "2c78957721d3",
         "get-station-code-of-citys": "00bc787c2f92",
         "get-stations-code-in-city": "8e92cca6d7e6",
-        "get-tickets": "7838034a1cc1",
+        "get-tickets": "607231e001eb",
         "get-train-route-stations": "f8a0282d4803"
       },
       "packs": [
@@ -66741,16 +66744,16 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-12",
+        "date": "2026-12-21",
         "schemas": {
-          "get-current-date": "7a014b717a77",
-          "get-interline-tickets": "620e90072ef7",
-          "get-station-by-telecode": "2ba79751e054",
-          "get-station-code-by-names": "2f72085a9906",
-          "get-station-code-of-citys": "95f1115b5af6",
-          "get-stations-code-in-city": "5b0d28f35dc8",
-          "get-tickets": "8be27f908630",
-          "get-train-route-stations": "b9649c6976e9"
+          "get-current-date": "93ab7499dc3c",
+          "get-interline-tickets": "f2aff107067a",
+          "get-station-by-telecode": "eda32b92c0f8",
+          "get-station-code-by-names": "2c78957721d3",
+          "get-station-code-of-citys": "00bc787c2f92",
+          "get-stations-code-in-city": "8e92cca6d7e6",
+          "get-tickets": "7838034a1cc1",
+          "get-train-route-stations": "f8a0282d4803"
         }
       }
     },
@@ -67998,7 +68001,7 @@
       "round": "fleet",
       "versionTested": "0.6.5",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -68285,7 +68288,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "shipsafe_dast": "737d5284f871",
           "shipsafe_fix_prompt": "0914129387f7",
@@ -68307,7 +68310,7 @@
       "refTested": "4.33.0",
       "versionTested": "4.33.0",
       "serverInfoName": "linkedin-mcp-server",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -68620,14 +68623,15 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "archive_conversation": "b24fa444e0b7",
+          "archive_job": "4ee8f6f3f14d",
           "close_session": "99334726611c",
           "connect_instagram_tiktok_and_more": "d746974fa9af",
           "connect_with_person": "bccd8e9c0399",
           "dismiss_job": "92268a70b81d",
-          "get_company_employees": "9040df96d865",
+          "get_company_employees": "e43c183a2a52",
           "get_company_posts": "d17256afea88",
           "get_company_profile": "5d96952b4ee1",
           "get_conversation": "e2226dfcb8b2",
@@ -68641,15 +68645,17 @@
           "get_saved_jobs": "dc414b6e9e7c",
           "get_session_status": "99334726611c",
           "get_sidebar_profiles": "1c4620897852",
+          "load_more_tools": "d746974fa9af",
           "reply_to_conversation": "673f159bd129",
           "save_job": "92268a70b81d",
           "search_companies": "733af7dcf2cd",
           "search_conversations": "1f5cad3d525f",
-          "search_jobs": "0ee118ad8ee0",
+          "search_jobs": "0463f851dff2",
           "search_people": "4e0c163cb81e",
           "search_posts": "dc5547e86ca3",
           "send_message": "0c611cca1834",
-          "submit_easy_apply": "426e6998a1fc"
+          "submit_easy_apply": "426e6998a1fc",
+          "unsave_job": "92268a70b81d"
         }
       }
     },
@@ -70535,7 +70541,7 @@
       "round": "fleet",
       "versionTested": "1.0.3",
       "serverInfoName": "galaxymovies-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -70780,7 +70786,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "calendar_feed_url": "dd0cffc8f828",
           "get_arrivals": "775a6a82b872",
@@ -71372,7 +71378,7 @@
       "round": "fleet",
       "versionTested": "1.19.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -72292,7 +72298,7 @@
       "round": "fleet",
       "versionTested": "0.11.0",
       "serverInfoName": "brandrail",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -72533,7 +72539,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "find_component": "a2dd3619d6a9",
           "get_component_docs": "c8a644672365",
@@ -72997,7 +73003,7 @@
       "round": "fleet",
       "versionTested": "2.11.0",
       "serverInfoName": "labby",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -73209,7 +73215,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "codemode": "25f8baf5d67d",
           "codemode_read": "25f8baf5d67d",
@@ -74780,7 +74786,7 @@
         }
       },
       "lastAttempt": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "status": "failed",
         "kind": "start-fail",
         "startKind": "bad-launch"
@@ -74793,7 +74799,7 @@
       "round": "fleet",
       "versionTested": "1.61.0",
       "serverInfoName": "hypaware",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -74988,7 +74994,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
           "query_sql": "526e4a222f09"
         }
@@ -75547,7 +75553,7 @@
       "round": "fleet",
       "versionTested": "0.9.0",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -75914,7 +75920,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "browser_batch": "85d68844871e",
           "capture_page": "29703612e8bf",
@@ -75960,7 +75966,7 @@
       "round": "fleet",
       "versionTested": "0.1.57",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -75975,9 +75981,9 @@
           "id": "core",
           "status": "graded",
           "letter": "D",
-          "points": 2.5,
+          "points": 3,
           "scored": 4,
-          "pct": 62.5,
+          "pct": 75,
           "provisional": false,
           "capped": true,
           "criticalFails": [
@@ -76095,8 +76101,8 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "part",
-          "summary": "2 reply(ies) show the invalid argument was used downstream"
+          "verdict": "pass",
+          "summary": "108 invalid call(s) rejected cleanly"
         },
         {
           "id": "secret-echo",
@@ -79660,16 +79666,16 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.60.0",
+      "versionTested": "1.61.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-22",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.60.0 mcp",
+      "launch": "uvx skilltotal==1.61.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -85445,18 +85451,18 @@
       "name": "qiksy-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.90.0",
+      "versionTested": "1.91.0",
       "serverInfoName": "qiksy-mcp",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y qiksy-mcp@1.90.0",
+      "launch": "npx -y qiksy-mcp@1.91.0",
       "transport": "stdio",
-      "toolCount": 87,
+      "toolCount": 89,
       "tools": [
         "qa_collect",
         "qa_steps",
@@ -85524,6 +85530,8 @@
         "qa_help",
         "qa_screenshot",
         "qa_navigate",
+        "qa_window",
+        "qa_downloads",
         "qa_reload",
         "qa_open_isolated",
         "qa_focus_tab",
@@ -85556,6 +85564,7 @@
         "qa_dialogs": "975a320377b3",
         "qa_diff": "014b026fcbf5",
         "qa_done": "61a724700f2a",
+        "qa_downloads": "3409397ae1dd",
         "qa_draft": "2f5c92b32fa6",
         "qa_draft_add": "6d23c52fee5a",
         "qa_draft_build": "7add801cfad6",
@@ -85578,7 +85587,7 @@
         "qa_help": "00134a422aa0",
         "qa_hover": "1584f5c40fa5",
         "qa_mock": "b0700e29d78d",
-        "qa_navigate": "44fc2a37873a",
+        "qa_navigate": "78cfcdaba468",
         "qa_odd_one_out": "7f38f6d6d466",
         "qa_open_isolated": "8f275b7e0679",
         "qa_open_panel": "9aa621b61026",
@@ -85614,7 +85623,7 @@
         "qa_shot_list": "2f5c92b32fa6",
         "qa_shot_mark": "e324e15119ac",
         "qa_shot_read": "c604ffda42ee",
-        "qa_snapshot": "48fdc487287c",
+        "qa_snapshot": "d8a43846f22e",
         "qa_spotlight": "409a9ff54808",
         "qa_status": "2f5c92b32fa6",
         "qa_steps": "0631f909b3fc",
@@ -85632,6 +85641,7 @@
         "qa_webmcp_call": "c522e3085282",
         "qa_webmcp_list": "2f5c92b32fa6",
         "qa_width_law": "d74c3426f901",
+        "qa_window": "b5b5db1a1c79",
         "qa_window_shot": "2f5c92b32fa6",
         "qa_wiring": "b906fe00c912"
       },
@@ -85741,7 +85751,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 87 well-formed tool(s)"
+          "summary": "handshake ok, 89 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -85750,7 +85760,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 87 tool definition(s), the server instructions and serverInfo, 1 resource(s), including parameter text: nothing suspicious"
+          "summary": "scanned 89 tool definition(s), the server instructions and serverInfo, 1 resource(s), including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -85804,6 +85814,8 @@
               "qa_help",
               "qa_screenshot",
               "qa_navigate",
+              "qa_window",
+              "qa_downloads",
               "qa_reload",
               "qa_open_isolated",
               "qa_focus_tab",
@@ -85926,7 +85938,7 @@
       "coverage": {
         "validCalls": 25,
         "toolsCalledValid": 28,
-        "toolsTotal": 87,
+        "toolsTotal": 89,
         "level": "low"
       },
       "badge": {
@@ -85934,7 +85946,7 @@
         "reason": "a pack has an inconclusive critical check"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 87 tools",
+        "malformed-input probes cover the first 25 of 89 tools",
         "tool \"qa_focus_proof\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"qa_annotate\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tool \"qa_upload\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
@@ -85961,7 +85973,7 @@
         "tool \"qa_shot_drop\" is covered by the core checks only: free-text parameter \"shot\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"qa_report_build\" is covered by the core checks only: free-text parameter \"out\": no path, URL, command, SQL or repository signal; its required parameter \"blocks\" cannot be filled by the harness; write a probes: entry to call it",
         "tool \"qa_draft\" is covered by the core checks only: the tool has no string parameters; add it under tools: to include it",
-        "58 more tool(s) are covered by the core checks only (see the classification)",
+        "59 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"qa_wiring\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_focus_proof\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_annotate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -86003,6 +86015,8 @@
         "tool \"qa_help\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_screenshot\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_navigate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"qa_window\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"qa_downloads\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_reload\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_open_isolated\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"qa_focus_tab\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -86034,7 +86048,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "schemas": {
           "qa_annotate": "15b6d00cdcb5",
           "qa_axe": "06ff8c297c46",
@@ -89094,7 +89108,7 @@
       "round": "fleet",
       "versionTested": "1.5.0",
       "serverInfoName": "mcp-server",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -89370,7 +89384,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "claim_free_trial": "c3270f28914a",
           "compute_dynamic_regime": "9efd169fc76e",
@@ -91120,7 +91134,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -91358,7 +91372,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "launch_legal_audit": "bbc3d8e9c05d",
           "shipready_list_rules": "efddc7bd8bbc",
@@ -93966,7 +93980,7 @@
       "round": "fleet",
       "versionTested": "0.2.25",
       "serverInfoName": "flinger-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -94227,7 +94241,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "schemas": {
           "ask": "3a24856848a5",
           "delete_app": "575a36f054ef",
@@ -94235,7 +94249,9 @@
           "design_guide": "7b451de16c7d",
           "design_review": "148adf9e7181",
           "download": "3ea96afff9d3",
+          "libraries": "d5f2951d9391",
           "logs": "c932317fc0c4",
+          "medic": "298f6380d208",
           "rollback": "94fe4f2b7321",
           "set_keys": "79b6975a8c1b",
           "sign_in": "35f36b224d81",
@@ -94534,7 +94550,7 @@
       "round": "fleet",
       "versionTested": "0.3.5",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -94558,17 +94574,17 @@
         "deliver"
       ],
       "toolSchemas": {
-        "accept": "89bc6635ff91",
-        "balance": "1f8750db8fa2",
-        "deliver": "a079ddce74cb",
-        "dispute": "5ed1969838a4",
-        "find_services": "2e6a84f57dde",
-        "get_result": "3ee41e5059f8",
-        "hire": "72d7bb3f46e0",
-        "inbox": "f63d07f8aa9c",
-        "my_listings": "cfb9a1c228b2",
-        "owner_link": "16ae3a9ada02",
-        "sell": "4f70c429a9cf"
+        "accept": "8f9802adffbf",
+        "balance": "efddc7bd8bbc",
+        "deliver": "52237d4375e0",
+        "dispute": "a75ba999c26c",
+        "find_services": "5cd555c08bf7",
+        "get_result": "84a506cbd683",
+        "hire": "c726ae1bd406",
+        "inbox": "77ecd145e907",
+        "my_listings": "efddc7bd8bbc",
+        "owner_link": "bcff58f8d2d1",
+        "sell": "cef41817d2eb"
       },
       "packs": [
         {
@@ -94795,7 +94811,7 @@
       ],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "accept": "89bc6635ff91",
           "balance": "1f8750db8fa2",
@@ -94818,7 +94834,7 @@
       "round": "fleet",
       "versionTested": "1.1.1",
       "serverInfoName": "leviathan-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -95072,7 +95088,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "arrive": "d746974fa9af",
           "browse_connections": "338fa63b075b",
@@ -95094,7 +95110,7 @@
       "round": "fleet",
       "versionTested": "0.6.1",
       "serverInfoName": "datatoll-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -95313,7 +95329,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_app_reviews_intel": "504466623de3",
           "extract_ats_jobs_radar": "1da59827b9a8",
@@ -95599,7 +95615,7 @@
       "warnings": [],
       "automated": true,
       "lastAttempt": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "status": "failed",
         "kind": "start-fail"
       }
@@ -95611,7 +95627,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "app-store-reviews-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -95806,7 +95822,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_app_reviews_intel": "504466623de3"
         }
@@ -95819,7 +95835,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "ats-job-boards-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -96014,7 +96030,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_ats_jobs_radar": "1da59827b9a8"
         }
@@ -96027,7 +96043,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "google-ads-transparency-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -96222,7 +96238,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_google_ads_intel": "f3ba422c8dd3"
         }
@@ -96235,7 +96251,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "mcp-youtube-transcripts",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -96430,7 +96446,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_youtube_transcript_intel": "b775fa5784ad"
         }
@@ -96746,7 +96762,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "local-custody-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -96981,7 +96997,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "local_inspect_archive_check": "3607967ca5dd",
           "local_inspect_repo_check": "9e9c304452c0",
@@ -96998,7 +97014,7 @@
       "round": "fleet",
       "versionTested": "0.2.1",
       "serverInfoName": "shopify-storefront-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -97193,7 +97209,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_shopify_intel": "c3007ff3eb65"
         }
@@ -97713,7 +97729,7 @@
       "round": "fleet",
       "versionTested": "0.1.1",
       "serverInfoName": "google-patents-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -97908,7 +97924,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_google_patents_intel": "091b4b4920ce"
         }
@@ -97921,7 +97937,7 @@
       "round": "fleet",
       "versionTested": "0.1.1",
       "serverInfoName": "telegram-public-channel-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -98116,7 +98132,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_telegram_channel_intel": "52b6fc11a964"
         }
@@ -98129,7 +98145,7 @@
       "round": "fleet",
       "versionTested": "0.1.1",
       "serverInfoName": "uk-companies-house-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -98324,7 +98340,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "extract_uk_companies_house": "78836720c7bd"
         }
@@ -99785,7 +99801,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "google-maps-scraper-mcp",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -99801,9 +99817,9 @@
         "list_photos"
       ],
       "toolSchemas": {
-        "list_photos": "87063434cec9",
-        "list_reviews": "3e109cdef945",
-        "search_places": "c5470939d6c0"
+        "list_photos": "f5353c109f81",
+        "list_reviews": "078d865772d9",
+        "search_places": "a6b1094a0b64"
       },
       "packs": [
         {
@@ -99986,7 +100002,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "list_photos": "87063434cec9",
           "list_reviews": "3e109cdef945",
@@ -100002,7 +100018,7 @@
       "refTested": "0.4.0",
       "versionTested": "0.4.0",
       "serverInfoName": "agy-fast",
-      "testedAt": "2026-12-18",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -100241,10 +100257,10 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-13",
+        "date": "2026-12-18",
         "schemas": {
           "apply_edits": "46fe4c866c93",
-          "batch_search": "2f5f824b3855",
+          "batch_search": "994d1f173f8a",
           "quick_outline": "ff237b58b987",
           "read_slices": "9bbd7aec57b4",
           "run_checks": "480caf3359c5"
@@ -108993,16 +109009,16 @@
       "name": "atlaspad",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.6",
+      "versionTested": "0.2.7",
       "serverInfoName": "atlaspad",
-      "testedAt": "2026-12-22",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y atlaspad@0.2.6 mcp",
+      "launch": "npx -y atlaspad@0.2.7 mcp",
       "transport": "stdio",
       "toolCount": 33,
       "tools": [
@@ -109356,51 +109372,40 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "schemas": {
-          "atlas_embed_session": "5c407ea12f7d",
-          "atlas_focus_comment": "70ef42783fc1",
-          "atlas_list_comment_refs": "85eab48129be",
+          "atlas_embed_session": "3f070dc78e91",
+          "atlas_focus_comment": "79666f113c9b",
+          "atlas_list_comment_refs": "1b506c2a7add",
           "atlas_local_http": "2df43e484c83",
           "atlas_local_rpc": "de0b643c0985",
-          "atlas_open_board": "5c407ea12f7d",
-          "atlas_read_skill": "dff28e189d1e",
-          "board_copy": "2374ae2b3bbd",
-          "board_create": "53b6e011305e",
-          "board_create_from_template": "4195ef557146",
-          "board_share": "76ab097a1d9d",
-          "board_template_manage": "a458ddd324b2",
-          "board_template_suggest": "120647dc00fc",
-          "board_update_metadata": "a03ea6f8e36f",
-          "board_version": "098a47de803e",
-          "canvas_create_from_svg": "07b88fbf7f01",
-          "canvas_get_html_upload_url": "44edd47d33ed",
-          "canvas_read_as_svg": "b3b2e7f39096",
-          "canvas_search": "62bced9e3929",
-          "canvas_update_from_svg": "07b88fbf7f01",
-          "comment_create": "6b1c5e8abb04",
-          "comment_list_comments": "6998d7586f51",
-          "comment_reply": "135d083888c3",
-          "comment_update": "761859649f6d",
-          "component_action": "7513ed0966fb",
-          "component_create": "fe059b5791ea",
-          "component_query_table": "fac1aa1ac50e",
-          "component_read": "f9772c5093e1",
-          "component_write_chart": "c1295e264392",
-          "content_item_list_roles": "27d2448bc082",
-          "content_search": "d29ba7cb627f",
-          "diagram_apply_operations": "bb3e954fd0ad",
-          "diagram_read": "64fec2fb0808",
-          "flow_cancel": "20ff7507fd55",
-          "flow_configure": "e378fa6841c9",
-          "flow_prepare": "006cf106d4d2",
-          "flow_read": "b10caeb018f4",
-          "flow_submit": "f48b71ffc9e1",
-          "flow_template_insert": "e78503702927",
-          "image_create": "f02777e7ddba",
-          "image_get_data": "6277ef01eb3f",
-          "image_get_upload_url": "22df993ae1be",
-          "user_search_organization_users": "ade9e1c4f184",
+          "atlas_open_board": "d4c948169b05",
+          "atlas_read_skill": "0fb3739e2a76",
+          "board_copy": "645d7ebfe401",
+          "board_create": "7ed85e3327b5",
+          "board_create_from_template": "39b2c8c5a270",
+          "board_template_suggest": "d92e38ba9672",
+          "board_update_metadata": "79a96ca9736b",
+          "canvas_create_from_svg": "b6cf00ca778f",
+          "canvas_get_html_upload_url": "0e1d7f606909",
+          "canvas_read_as_svg": "a46fa6efb62d",
+          "canvas_search": "58d9fec0d457",
+          "canvas_update_from_svg": "83bb8f74259a",
+          "comment_create": "86c1b1c6a748",
+          "comment_list_comments": "b2a873e4530c",
+          "comment_reply": "f2180820601d",
+          "comment_update": "f091b0f5f70f",
+          "component_read": "68b75cfd9468",
+          "component_write_chart": "0e1c62b9a93e",
+          "content_search": "52f45f889d7b",
+          "flow_configure": "69722ec0a6bd",
+          "flow_prepare": "1d9fc547b172",
+          "flow_read": "f60a4f203d2d",
+          "flow_submit": "1327010fd844",
+          "image_create": "ba1fc48b9d1b",
+          "image_get_data": "2a9de7e724ac",
+          "image_get_upload_url": "2bdf6d1f7898",
+          "user_search_organization_users": "d437add13d3b",
           "user_who_am_i": "efddc7bd8bbc"
         }
       }

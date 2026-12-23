@@ -1,13 +1,13 @@
 # Owner notices: week of 2026-12-21
 
-Written by `fleet/notify-owners.mjs` on 2026-12-22. "Last 7 days" is 2026-12-16 to 2026-12-22.
+Written by `fleet/notify-owners.mjs` on 2026-12-23. "Last 7 days" is 2026-12-17 to 2026-12-23.
 
 | | Last 7 days | All time |
 |---|---|---|
-| Issues opened | 2 | 12 |
-| Repositories that replied | 2 | 4 |
-| Replies from people | 4 | 6 |
-| Removal or recheck requests | 1 | 2 |
+| Issues opened | 0 | 12 |
+| Repositories that replied | 1 | 4 |
+| Replies from people | 2 | 6 |
+| Removal or recheck requests | 0 | 2 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
 
@@ -19,15 +19,14 @@ All of them are also in the "Owner replies to Sealmark issues" issue of this rep
 
 ### Removal or recheck requests
 
-- 2026-12-16 **recheck**: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7786508687
+None.
 
 ### Other replies
 
 - 2026-12-19: @JCorners68 on VoxellInc/forge-mcp#2: https://github.com/VoxellInc/forge-mcp/issues/2#issuecomment-7862715207
 - 2026-12-18: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7828821849
-- 2026-12-16: @Abhiindigloo on Abhiindigloo/EvalHarness#15: https://github.com/Abhiindigloo/EvalHarness/issues/15#issuecomment-7777462021
 
-## Where every graded server stands (2026-12-22)
+## Where every graded server stands (2026-12-23)
 
 341 graded servers: 0 sent or drafted this run, 30 held for private handling, 33 waiting, 278 skipped.
 
