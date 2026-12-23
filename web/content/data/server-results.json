@@ -4544,16 +4544,16 @@
       "name": "duckduckgo-mcp-server",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "0.7.0",
+      "versionTested": "0.8.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-22",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx duckduckgo-mcp-server==0.7.0",
+      "launch": "uvx duckduckgo-mcp-server==0.8.0",
       "transport": "stdio",
       "toolCount": 3,
       "tools": [
@@ -4564,7 +4564,7 @@
       "toolSchemas": {
         "expand_link": "d5545f2d488e",
         "fetch_content": "6dbd6ba1ff5b",
-        "search": "be854c78e95b"
+        "search": "ce60508fc8b6"
       },
       "packs": [
         {
@@ -4780,15 +4780,15 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [
-        "the server announced no version, so the resolved package version (0.7.0) is shown"
+        "the server announced no version, so the resolved package version (0.8.0) is shown"
       ],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-17",
+        "date": "2026-12-22",
         "schemas": {
-          "expand_link": "fbea345a589f",
-          "fetch_content": "9d076b0b120b",
-          "search": "1484bb8d7a94"
+          "expand_link": "d5545f2d488e",
+          "fetch_content": "6dbd6ba1ff5b",
+          "search": "be854c78e95b"
         }
       }
     },
@@ -59870,7 +59870,7 @@
       "name": "@userintuition-ai/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.0.3",
+      "versionTested": "2.0.4",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-23",
       "sealmark": {
@@ -59879,7 +59879,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @userintuition-ai/mcp@2.0.3",
+      "launch": "npx -y @userintuition-ai/mcp@2.0.4",
       "transport": "stdio",
       "toolCount": 80,
       "tools": [
@@ -66272,8 +66272,8 @@
       "name": "jgravelle/jcodemunch-mcp",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.108.561",
-      "versionTested": "1.108.561",
+      "refTested": "1.108.562",
+      "versionTested": "1.108.562",
       "serverInfoName": "jcodemunch-mcp",
       "testedAt": "2026-12-23",
       "sealmark": {
@@ -79678,7 +79678,7 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.62.0",
+      "versionTested": "1.65.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-23",
       "sealmark": {
@@ -79687,7 +79687,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.62.0 mcp",
+      "launch": "uvx skilltotal==1.65.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -89425,16 +89425,16 @@
       "name": "@cappz/market",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "16.21.1",
+      "versionTested": "16.22.1",
       "serverInfoName": "market",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @cappz/market@16.21.1 mcp",
+      "launch": "npx -y @cappz/market@16.22.1 mcp",
       "transport": "stdio",
       "toolCount": 75,
       "packs": [
@@ -93990,7 +93990,7 @@
       "name": "flinger-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.25",
+      "versionTested": "0.2.26",
       "serverInfoName": "flinger-mcp",
       "testedAt": "2026-12-23",
       "sealmark": {
@@ -93999,7 +93999,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y flinger-mcp@0.2.25",
+      "launch": "npx -y flinger-mcp@0.2.26",
       "transport": "stdio",
       "toolCount": 13,
       "tools": [
@@ -101447,16 +101447,16 @@
       "name": "@provian/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.0.0",
+      "versionTested": "2.0.2",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-22",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @provian/mcp@2.0.0",
+      "launch": "npx -y @provian/mcp@2.0.2",
       "transport": "stdio",
       "toolCount": 69,
       "tools": [
@@ -101568,8 +101568,8 @@
         "post_job": "990ee70f9c33",
         "post_offer": "771ce06a445a",
         "post_want": "288303689971",
-        "present": "b3d7ed13b6df",
-        "present_challenge": "b13cf9d02fbe",
+        "present": "60326469f27e",
+        "present_challenge": "b59f24e14c8d",
         "present_in_thread": "bb5e2c6e48dc",
         "publish_message_key": "df6e78c38294",
         "read_handshake_state": "6caf273f5c91",
@@ -101590,7 +101590,7 @@
         "request_link": "a912d7e0833d",
         "request_payout": "2116fd7b5ae7",
         "request_presentation": "8fdcaa7cb4b3",
-        "request_presentation_in_thread": "7652fb2972bd",
+        "request_presentation_in_thread": "0e73dfba3fa2",
         "send_thread_message": "75693681a6b0",
         "set_offer_status": "d9bafd79ab43",
         "settle_job_dispute": "205ba4d6e177",
@@ -101916,7 +101916,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "schemas": {
           "accept_applicant": "de53b71a21c2",
           "answer_challenge": "f1ac12fbef18",
@@ -101995,10 +101995,10 @@
       "name": "cocoindex-io/cocoindex-code",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "0.2.44",
-      "versionTested": "0.2.44",
+      "refTested": "0.2.45",
+      "versionTested": "0.2.45",
       "serverInfoName": "cocoindex-code",
-      "testedAt": "2026-12-21",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -102194,9 +102194,9 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "schemas": {
-          "search": "f8b9a237cf3d"
+          "search": "b67f2a5a2252"
         }
       }
     },
@@ -104584,18 +104584,18 @@
       "name": "@formyl/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.3.0",
+      "versionTested": "0.4.0",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-19",
+      "testedAt": "2026-12-23",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @formyl/mcp@0.3.0",
+      "launch": "npx -y @formyl/mcp@0.4.0",
       "transport": "stdio",
-      "toolCount": 83,
+      "toolCount": 86,
       "tools": [
         "getMe",
         "listProjects",
@@ -104641,6 +104641,9 @@
         "listScores",
         "uploadScores",
         "listAcceptances",
+        "listDecisions",
+        "createDecision",
+        "getDecision",
         "getComparison",
         "getCaseComparison",
         "estimateComparison",
@@ -104692,6 +104695,7 @@
         "createComputeMachine": "86c54bb18240",
         "createDataset": "db9502c5506f",
         "createDatasetVersion": "053544a8d57f",
+        "createDecision": "6225d532ee40",
         "createOutputs": "83be516f535a",
         "createPairing": "ca02194d725f",
         "createPlaygroundEvaluation": "2f68ccb4bc49",
@@ -104711,14 +104715,15 @@
         "deleteProviderKey": "e2bfa55813d8",
         "deleteRun": "bc177fc2be8b",
         "deleteTrace": "b3047d1661c7",
-        "estimateComparison": "4604b0b12de5",
+        "estimateComparison": "79317ce8b9ef",
         "finishRun": "1663d9681877",
         "getCaseComparison": "c888ec37cb35",
-        "getComparison": "8e31000bf406",
+        "getComparison": "262af654a65f",
         "getComputeUsage": "7bea33d723f6",
         "getConversation": "35a74ea83f33",
         "getDailyTotals": "575f7309b61b",
         "getDataset": "d0042dc70276",
+        "getDecision": "ee1620a9263c",
         "getDeletion": "da8e49bbb115",
         "getMe": "51b277ddf56b",
         "getOverview": "6f1a73254964",
@@ -104739,6 +104744,7 @@
         "listComputePeriods": "4f0a0b4220e5",
         "listConversations": "a87666106ac5",
         "listDatasets": "c4377f4387f8",
+        "listDecisions": "551450d407c5",
         "listMetrics": "e05a2faf4e00",
         "listMyWorkspaces": "5ef12ed4031d",
         "listOutputs": "5c09c0b77e8f",
@@ -104872,7 +104878,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 83 well-formed tool(s)"
+          "summary": "handshake ok, 86 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -104913,6 +104919,9 @@
               "listScores",
               "uploadScores",
               "listAcceptances",
+              "listDecisions",
+              "createDecision",
+              "getDecision",
               "getComparison",
               "getCaseComparison",
               "estimateComparison",
@@ -105017,7 +105026,7 @@
       "coverage": {
         "validCalls": 0,
         "toolsCalledValid": 0,
-        "toolsTotal": 83,
+        "toolsTotal": 86,
         "level": "hygiene-only"
       },
       "badge": {
@@ -105025,7 +105034,7 @@
         "reason": "core-only run: no capability pack was graded"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 83 tools",
+        "malformed-input probes cover the first 25 of 86 tools",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"getMe\" is covered by the core checks only: free-text parameter \"workspace\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"listProjects\" is covered by the core checks only: free-text parameter \"workspace\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -105039,7 +105048,7 @@
         "tool \"listMetrics\" is covered by the core checks only: free-text parameter \"project\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"setMetric\" is covered by the core checks only: generic param \"name\"; parameter description matches /path/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
         "tool \"deleteMetric\" is covered by the core checks only: generic param \"name\"; name matches /delete/; destructiveHint is true: confidence lowered one step; add it under tools: to include it",
-        "69 more tool(s) are covered by the core checks only (see the classification)",
+        "72 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"listCases\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"addCasesFromTraces\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"deleteCase\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -105059,6 +105068,9 @@
         "tool \"listScores\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"uploadScores\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"listAcceptances\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"listDecisions\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"createDecision\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"getDecision\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"getComparison\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"getCaseComparison\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"estimateComparison\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -105107,7 +105119,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-17",
+        "date": "2026-12-19",
         "schemas": {
           "addCases": "f35562fab448",
           "addCasesFromTraces": "3a84ce5cbef6",
@@ -105131,16 +105143,17 @@
           "deleteComputeMachine": "b9db2afa61b0",
           "deleteComputePeriod": "4dd6109eecf5",
           "deleteDataset": "d0042dc70276",
+          "deleteMetric": "0f30a18236ea",
           "deletePrice": "e1de8ec86070",
           "deleteProject": "39be7c80f440",
           "deletePrompt": "96890e260aa9",
           "deleteProviderKey": "e2bfa55813d8",
           "deleteRun": "bc177fc2be8b",
           "deleteTrace": "b3047d1661c7",
-          "estimateComparison": "0477ef585a38",
+          "estimateComparison": "4604b0b12de5",
           "finishRun": "1663d9681877",
           "getCaseComparison": "c888ec37cb35",
-          "getComparison": "4e9a772f1386",
+          "getComparison": "8e31000bf406",
           "getComputeUsage": "7bea33d723f6",
           "getConversation": "35a74ea83f33",
           "getDailyTotals": "575f7309b61b",
@@ -105160,10 +105173,12 @@
           "listAcceptances": "e3ba9ecfd5b9",
           "listApiKeys": "51b277ddf56b",
           "listCases": "7a6e16c18a89",
+          "listComparableRuns": "07e6dfd2456c",
           "listComputeMachines": "51b277ddf56b",
           "listComputePeriods": "4f0a0b4220e5",
           "listConversations": "a87666106ac5",
           "listDatasets": "c4377f4387f8",
+          "listMetrics": "e05a2faf4e00",
           "listMyWorkspaces": "5ef12ed4031d",
           "listOutputs": "5c09c0b77e8f",
           "listPairings": "5a3c238c74d5",
@@ -105182,6 +105197,7 @@
           "reportBuiltinPrice": "b6db3f9afcf5",
           "revokeApiKey": "1e7671b84dd7",
           "searchTraces": "67f98b71ccf6",
+          "setMetric": "edc61f22c7ad",
           "setPrice": "70bad8923a34",
           "setPromptLabel": "c07c241e6eaa",
           "unarchiveScorer": "867ff882b15e",

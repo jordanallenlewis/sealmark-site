@@ -21,16 +21,16 @@
     },
     {
       "id": "arxhr007-aliens-eye",
-      "version": "2.14.0",
+      "version": "2.15.0",
       "lastTried": "2026-12-23",
-      "attempts": 4,
+      "attempts": 5,
       "reason": "exited-no-error"
     },
     {
       "id": "bourdon",
-      "version": "0.32.8",
+      "version": "0.32.9",
       "lastTried": "2026-12-23",
-      "attempts": 7,
+      "attempts": 8,
       "reason": "dependency-resolution"
     },
     {
@@ -62,6 +62,13 @@
       "reason": "initialize-timeout"
     },
     {
+      "id": "goodnight000-api-anything",
+      "version": "0.10.0",
+      "lastTried": "2026-12-23",
+      "attempts": 5,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "marker-inc-korea-autorag",
       "version": "2.18.3",
       "lastTried": "2026-12-23",
@@ -77,16 +84,16 @@
     },
     {
       "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.20",
+      "version": "bla-agents-3.10.21",
       "lastTried": "2026-12-23",
-      "attempts": 45,
+      "attempts": 46,
       "reason": "missing-runtime"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.9.0",
+      "version": "11.11.0",
       "lastTried": "2026-12-23",
-      "attempts": 52,
+      "attempts": 53,
       "reason": "initialize-timeout"
     },
     {
@@ -200,13 +207,6 @@
       "lastTried": "2026-12-18",
       "attempts": 3,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "goodnight000-api-anything",
-      "version": "0.8.0",
-      "lastTried": "2026-12-18",
-      "attempts": 4,
-      "reason": "exited-no-error"
     },
     {
       "id": "open-webui-mcpo",
