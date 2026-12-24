@@ -1,11 +1,11 @@
 {
-  "count": 173,
+  "count": 174,
   "byReason": {
     "missing-runtime": 15,
-    "exited-no-error": 68,
+    "exited-no-error": 69,
+    "initialize-timeout": 16,
     "needs-credentials": 15,
     "dependency-resolution": 30,
-    "initialize-timeout": 16,
     "bad-launch": 20,
     "needs-service": 4,
     "not-mcp-server": 3,
@@ -14,23 +14,23 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.10",
+      "version": "4.26.12",
       "lastTried": "2026-12-24",
-      "attempts": 74,
+      "attempts": 75,
       "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.73",
+      "version": "4.15.74",
       "lastTried": "2026-12-24",
-      "attempts": 29,
+      "attempts": 30,
       "reason": "missing-runtime"
     },
     {
       "id": "el4cteo-fast-anything",
-      "version": "3.5.0",
+      "version": "4.0.1",
       "lastTried": "2026-12-24",
-      "attempts": 5,
+      "attempts": 6,
       "reason": "missing-runtime"
     },
     {
@@ -39,6 +39,41 @@
       "lastTried": "2026-12-24",
       "attempts": 6,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "marker-inc-korea-autorag",
+      "version": "2.18.5",
+      "lastTried": "2026-12-24",
+      "attempts": 27,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "mobile-next-mobile-mcp",
+      "version": "1.0.24",
+      "lastTried": "2026-12-24",
+      "attempts": 9,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "monkeytestai-monkeytester",
+      "version": "0.7.2-beta.12",
+      "lastTried": "2026-12-24",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.13.1",
+      "lastTried": "2026-12-24",
+      "attempts": 47,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.12.0",
+      "lastTried": "2026-12-24",
+      "attempts": 54,
+      "reason": "initialize-timeout"
     },
     {
       "id": "tokonomix-council-mcp",
@@ -83,32 +118,11 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.18.3",
-      "lastTried": "2026-12-23",
-      "attempts": 26,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "mocopo-cli",
       "version": "0.9.0",
       "lastTried": "2026-12-23",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.10.21",
-      "lastTried": "2026-12-23",
-      "attempts": 46,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.11.0",
-      "lastTried": "2026-12-23",
-      "attempts": 53,
-      "reason": "initialize-timeout"
     },
     {
       "id": "xbrlkit",
@@ -270,13 +284,6 @@
       "lastTried": "2026-12-17",
       "attempts": 7,
       "reason": "bad-launch"
-    },
-    {
-      "id": "mobile-next-mobile-mcp",
-      "version": "1.0.23",
-      "lastTried": "2026-12-17",
-      "attempts": 8,
-      "reason": "missing-runtime"
     },
     {
       "id": "supercorp-ai-supergateway",

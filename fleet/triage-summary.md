@@ -1,6 +1,6 @@
 ## Fleet triage
 
-Window: 600 results (445 graded, 155 failed). 1 issue cluster(s).
+Window: 600 results (439 graded, 161 failed). 1 issue cluster(s).
 
 | kind | cluster | servers |
 |---|---|---|
