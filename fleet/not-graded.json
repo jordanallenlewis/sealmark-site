@@ -3,15 +3,50 @@
   "byReason": {
     "missing-runtime": 15,
     "exited-no-error": 68,
+    "needs-credentials": 15,
     "dependency-resolution": 30,
     "initialize-timeout": 16,
     "bad-launch": 20,
     "needs-service": 4,
     "not-mcp-server": 3,
-    "needs-credentials": 15,
     "unknown": 2
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.10",
+      "lastTried": "2026-12-24",
+      "attempts": 74,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.73",
+      "lastTried": "2026-12-24",
+      "attempts": 29,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "el4cteo-fast-anything",
+      "version": "3.5.0",
+      "lastTried": "2026-12-24",
+      "attempts": 5,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "goodnight000-api-anything",
+      "version": "0.10.1",
+      "lastTried": "2026-12-24",
+      "attempts": 6,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "tokonomix-council-mcp",
+      "version": "1.14.3",
+      "lastTried": "2026-12-24",
+      "attempts": 4,
+      "reason": "needs-credentials"
+    },
     {
       "id": "apify-apify-mcp-server",
       "version": "0.25.3",
@@ -34,20 +69,6 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.9",
-      "lastTried": "2026-12-23",
-      "attempts": 73,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.64",
-      "lastTried": "2026-12-23",
-      "attempts": 28,
-      "reason": "missing-runtime"
-    },
-    {
       "id": "czlonkowski-n8n-mcp",
       "version": "2.109.0",
       "lastTried": "2026-12-23",
@@ -60,13 +81,6 @@
       "lastTried": "2026-12-23",
       "attempts": 35,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "goodnight000-api-anything",
-      "version": "0.10.0",
-      "lastTried": "2026-12-23",
-      "attempts": 5,
-      "reason": "exited-no-error"
     },
     {
       "id": "marker-inc-korea-autorag",
@@ -165,13 +179,6 @@
       "lastTried": "2026-12-21",
       "attempts": 9,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "el4cteo-fast-anything",
-      "version": "3.2.0",
-      "lastTried": "2026-12-21",
-      "attempts": 4,
-      "reason": "missing-runtime"
     },
     {
       "id": "evalstate-fast-agent",
@@ -774,13 +781,6 @@
       "lastTried": "2026-11-24",
       "attempts": 10,
       "reason": "bad-launch"
-    },
-    {
-      "id": "tokonomix-council-mcp",
-      "version": "1.14.2",
-      "lastTried": "2026-11-23",
-      "attempts": 3,
-      "reason": "needs-credentials"
     },
     {
       "id": "plune-ai-cli",

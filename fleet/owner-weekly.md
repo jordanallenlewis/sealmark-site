@@ -1,6 +1,6 @@
 # Owner notices: week of 2026-12-21
 
-Written by `fleet/notify-owners.mjs` on 2026-12-23. "Last 7 days" is 2026-12-17 to 2026-12-23.
+Written by `fleet/notify-owners.mjs` on 2026-12-24. "Last 7 days" is 2026-12-18 to 2026-12-24.
 
 | | Last 7 days | All time |
 |---|---|---|
@@ -26,9 +26,9 @@ None.
 - 2026-12-19: @JCorners68 on VoxellInc/forge-mcp#2: https://github.com/VoxellInc/forge-mcp/issues/2#issuecomment-7862715207
 - 2026-12-18: @INK-Q on INK-Q/agy-fast#206: https://github.com/INK-Q/agy-fast/issues/206#issuecomment-7828821849
 
-## Where every graded server stands (2026-12-23)
+## Where every graded server stands (2026-12-24)
 
-341 graded servers: 0 sent or drafted this run, 30 held for private handling, 33 waiting, 278 skipped.
+341 graded servers: 0 sent or drafted this run, 30 held for private handling, 32 waiting, 279 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (0 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
@@ -42,7 +42,7 @@ Of 23 held repositories: 4 have private vulnerability reporting, 12 have none (l
 |---|---|
 | weak signals only | 25 |
 | stale grade or failed re-test | 4 |
-| graded once; waits for a repeat run | 3 |
+| graded once; waits for a repeat run | 2 |
 | flaky across repeat runs | 1 |
 
 ### Skipped (until something changes)
@@ -53,7 +53,7 @@ Of 23 held repositories: 4 have private vulnerability reporting, 12 have none (l
 | no tool reached (hygiene-only) | 44 |
 | no GitHub repository | 44 |
 | already got its one issue | 12 |
-| repository not found | 6 |
+| repository not found | 7 |
 | package in a subfolder of a larger repository | 4 |
 | launch line not reproducible as written | 3 |
 | archived | 2 |
