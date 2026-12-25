@@ -1,23 +1,58 @@
 {
-  "count": 174,
+  "count": 175,
   "byReason": {
-    "missing-runtime": 15,
-    "exited-no-error": 69,
     "dependency-resolution": 30,
+    "exited-no-error": 71,
+    "missing-runtime": 15,
+    "not-mcp-server": 3,
     "initialize-timeout": 16,
     "needs-credentials": 15,
-    "bad-launch": 20,
+    "bad-launch": 19,
     "needs-service": 4,
-    "not-mcp-server": 3,
     "unknown": 2
   },
   "servers": [
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.14",
+      "id": "bourdon",
+      "version": "0.32.10",
       "lastTried": "2026-12-25",
-      "attempts": 76,
+      "attempts": 9,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "boxfor",
+      "version": "1.2.1",
+      "lastTried": "2026-12-25",
+      "attempts": 1,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.15",
+      "lastTried": "2026-12-25",
+      "attempts": 77,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.75",
+      "lastTried": "2026-12-25",
+      "attempts": 31,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "evil0ctal-douyin-tiktok-download-api",
+      "version": "5.2.1",
+      "lastTried": "2026-12-25",
+      "attempts": 6,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "geekjourneyx-md2wechat-skill",
+      "version": "3.10.0",
+      "lastTried": "2026-12-25",
+      "attempts": 3,
+      "reason": "not-mcp-server"
     },
     {
       "id": "goodnight000-api-anything",
@@ -34,18 +69,25 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.12.1",
+      "id": "marker-inc-korea-autorag",
+      "version": "2.19.0",
       "lastTried": "2026-12-25",
-      "attempts": 55,
+      "attempts": 28,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "samanhappy-mcphub",
+      "version": "1.4.2",
+      "lastTried": "2026-12-25",
+      "attempts": 24,
       "reason": "initialize-timeout"
     },
     {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.74",
-      "lastTried": "2026-12-24",
-      "attempts": 30,
-      "reason": "missing-runtime"
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.14.0",
+      "lastTried": "2026-12-25",
+      "attempts": 56,
+      "reason": "initialize-timeout"
     },
     {
       "id": "el4cteo-fast-anything",
@@ -53,13 +95,6 @@
       "lastTried": "2026-12-24",
       "attempts": 6,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.18.5",
-      "lastTried": "2026-12-24",
-      "attempts": 27,
-      "reason": "initialize-timeout"
     },
     {
       "id": "mobile-next-mobile-mcp",
@@ -102,13 +137,6 @@
       "lastTried": "2026-12-23",
       "attempts": 5,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "bourdon",
-      "version": "0.32.9",
-      "lastTried": "2026-12-23",
-      "attempts": 8,
-      "reason": "dependency-resolution"
     },
     {
       "id": "czlonkowski-n8n-mcp",
@@ -214,13 +242,6 @@
       "lastTried": "2026-12-21",
       "attempts": 4,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "samanhappy-mcphub",
-      "version": "1.4.1",
-      "lastTried": "2026-12-21",
-      "attempts": 23,
-      "reason": "bad-launch"
     },
     {
       "id": "kajisho5-ffmpeg-skill",
@@ -389,13 +410,6 @@
       "lastTried": "2026-12-09",
       "attempts": 1,
       "reason": "not-mcp-server"
-    },
-    {
-      "id": "evil0ctal-douyin-tiktok-download-api",
-      "version": "5.2.0",
-      "lastTried": "2026-12-06",
-      "attempts": 5,
-      "reason": "exited-no-error"
     },
     {
       "id": "positif-ai",
@@ -739,13 +753,6 @@
       "lastTried": "2026-11-30",
       "attempts": 1,
       "reason": "bad-launch"
-    },
-    {
-      "id": "geekjourneyx-md2wechat-skill",
-      "version": "3.9.0",
-      "lastTried": "2026-11-27",
-      "attempts": 2,
-      "reason": "not-mcp-server"
     },
     {
       "id": "yusufkaraaslan-skill-seekers",
