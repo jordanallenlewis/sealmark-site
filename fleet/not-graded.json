@@ -3,9 +3,9 @@
   "byReason": {
     "missing-runtime": 15,
     "exited-no-error": 69,
+    "dependency-resolution": 30,
     "initialize-timeout": 16,
     "needs-credentials": 15,
-    "dependency-resolution": 30,
     "bad-launch": 20,
     "needs-service": 4,
     "not-mcp-server": 3,
@@ -14,10 +14,31 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.12",
-      "lastTried": "2026-12-24",
-      "attempts": 75,
+      "version": "4.26.14",
+      "lastTried": "2026-12-25",
+      "attempts": 76,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "goodnight000-api-anything",
+      "version": "0.12.0",
+      "lastTried": "2026-12-25",
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "huangjunsen0406-py-xiaozhi",
+      "version": "2.2.5",
+      "lastTried": "2026-12-25",
+      "attempts": 5,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.12.1",
+      "lastTried": "2026-12-25",
+      "attempts": 55,
+      "reason": "initialize-timeout"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -32,13 +53,6 @@
       "lastTried": "2026-12-24",
       "attempts": 6,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "goodnight000-api-anything",
-      "version": "0.10.1",
-      "lastTried": "2026-12-24",
-      "attempts": 6,
-      "reason": "exited-no-error"
     },
     {
       "id": "marker-inc-korea-autorag",
@@ -67,13 +81,6 @@
       "lastTried": "2026-12-24",
       "attempts": 47,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.12.0",
-      "lastTried": "2026-12-24",
-      "attempts": 54,
-      "reason": "initialize-timeout"
     },
     {
       "id": "tokonomix-council-mcp",
@@ -361,13 +368,6 @@
       "lastTried": "2026-12-12",
       "attempts": 1,
       "reason": "bad-launch"
-    },
-    {
-      "id": "huangjunsen0406-py-xiaozhi",
-      "version": "2.2.4",
-      "lastTried": "2026-12-11",
-      "attempts": 4,
-      "reason": "dependency-resolution"
     },
     {
       "id": "54yyyu-zotero-mcp",

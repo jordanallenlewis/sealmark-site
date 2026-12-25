@@ -1864,5 +1864,11 @@
     "name": "atlaspad",
     "ecosystem": "npm",
     "launch": "npx -y atlaspad@0.2.4 mcp"
+  },
+  {
+    "id": "kport-mcp",
+    "name": "kport-mcp",
+    "ecosystem": "pypi",
+    "launch": "uvx kport-mcp==1.0.0"
   }
 ]
