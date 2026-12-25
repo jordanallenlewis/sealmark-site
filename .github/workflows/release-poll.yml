@@ -4,9 +4,11 @@ name: release-poll
 # busy periods; the real gaps on this repo were 3 to 9 hours (checked 2026-11-19: run starts are immediate and the job takes
 # seconds, so the delay is GitHub's schedule, not a slow runner). A scheduled trigger cannot keep a cadence.
 #
-# This workflow keeps the cadence another way, with no new secret: one run polls npm every 5 minutes for about 50 minutes,
-# starts release-sync when npm is ahead of the pin on main, then starts the next poll run itself (workflow_dispatch made with
-# the workflow's own token is allowed to start a run). The hourly schedule only restarts the chain if it was ever broken.
+# This workflow keeps the cadence another way, with no new secret: one run starts release-sync once (so a failed deploy is
+# repaired even when the pin on main is already right), polls npm every 5 minutes for about 50 minutes and starts
+# release-sync again when npm is ahead of the pin, then starts the next poll run itself (workflow_dispatch made with the
+# workflow's own token is allowed to start a run). The hourly schedule only restarts the chain if it was ever broken.
+# It never starts release-sync while a release-sync run is unfinished.
 # It deploys nothing and changes nothing: it only asks release-sync to run.
 on:
   schedule:
@@ -30,15 +32,37 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
     steps:
+      # No version input: release-sync reads npm itself and does nothing when the site is in sync.
+      - name: start release-sync once
+        id: once
+        continue-on-error: true # the poll and the next poll run must happen whatever this step does
+        timeout-minutes: 2
+        run: |
+          BUSY=$(gh run list -R "$REPO" -w release-sync.yml --json status -q '[.[] | select(.status!="completed")] | length' || echo 1)
+          if [ "$BUSY" = "0" ]; then
+            if gh workflow run release-sync.yml -R "$REPO"; then
+              echo "started=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "::warning::could not start release-sync"
+            fi
+          else
+            echo "a release-sync run is unfinished, or the run list could not be read: not starting one"
+          fi
+
       - name: poll npm against the pin on main
+        env:
+          STARTED: ${{ steps.once.outputs.started }}
         run: |
           end=$(( $(date +%s) + 50*60 ))
+          # the run list can lag a few seconds behind a start, so after the step above start nothing for 10 minutes
+          hold=0
+          if [ "$STARTED" = "true" ]; then hold=$(( $(date +%s) + 600 )); fi
           while [ "$(date +%s)" -lt "$end" ]; do
             LATEST=$(npm view sealmark version 2>/dev/null || true)
             PINNED=$(gh api "repos/$REPO/contents/web/package.json?ref=main" -H "Accept: application/vnd.github.raw" 2>/dev/null | jq -r '.devDependencies.sealmark' || true)
             case "$LATEST" in [0-9]*.[0-9]*.[0-9]*) ;; *) LATEST="" ;; esac
-            if [ -n "$LATEST" ] && [ -n "$PINNED" ] && [ "$PINNED" != "null" ] && [ "$LATEST" != "$PINNED" ]; then
-              BUSY=$(gh run list -R "$REPO" -w release-sync.yml --json status -q '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="waiting")] | length' || echo 1)
+            if [ -n "$LATEST" ] && [ -n "$PINNED" ] && [ "$PINNED" != "null" ] && [ "$LATEST" != "$PINNED" ] && [ "$(date +%s)" -ge "$hold" ]; then
+              BUSY=$(gh run list -R "$REPO" -w release-sync.yml --json status -q '[.[] | select(.status!="completed")] | length' || echo 1)
               if [ "$BUSY" = "0" ]; then
                 echo "npm has $LATEST, main pins $PINNED: starting release-sync"
                 gh workflow run release-sync.yml -R "$REPO" -f version="$LATEST" || true
