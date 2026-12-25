@@ -9,6 +9,8 @@ on:
       - "web/lib/retest.mjs"
       - ".github/workflows/fleet.yml"
       - ".github/workflows/fleet-check.yml"
+      - ".github/workflows/release-poll.yml"
+      - ".github/workflows/release-sync.yml"
 
 permissions:
   contents: read
