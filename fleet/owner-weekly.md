@@ -1,12 +1,12 @@
 # Owner notices: week of 2026-12-21
 
-Written by `fleet/notify-owners.mjs` on 2026-12-25. "Last 7 days" is 2026-12-19 to 2026-12-25.
+Written by `fleet/notify-owners.mjs` on 2026-12-26. "Last 7 days" is 2026-12-20 to 2026-12-26.
 
 | | Last 7 days | All time |
 |---|---|---|
 | Issues opened | 0 | 12 |
-| Repositories that replied | 1 | 4 |
-| Replies from people | 1 | 6 |
+| Repositories that replied | 0 | 4 |
+| Replies from people | 0 | 6 |
 | Removal or recheck requests | 0 | 2 |
 | Opted out | 0 | 0 |
 | Grade-change emails (notices) | 0 | 0 |
@@ -23,9 +23,9 @@ None.
 
 ### Other replies
 
-- 2026-12-19: @JCorners68 on VoxellInc/forge-mcp#2: https://github.com/VoxellInc/forge-mcp/issues/2#issuecomment-7862715207
+None.
 
-## Where every graded server stands (2026-12-25)
+## Where every graded server stands (2026-12-26)
 
 342 graded servers: 0 sent or drafted this run, 30 held for private handling, 33 waiting, 279 skipped.
 

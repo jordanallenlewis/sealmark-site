@@ -1,17 +1,45 @@
 {
   "count": 175,
   "byReason": {
-    "dependency-resolution": 30,
-    "exited-no-error": 71,
     "missing-runtime": 15,
-    "not-mcp-server": 3,
     "initialize-timeout": 16,
-    "needs-credentials": 15,
+    "dependency-resolution": 30,
     "bad-launch": 19,
+    "exited-no-error": 71,
+    "not-mcp-server": 3,
+    "needs-credentials": 15,
     "needs-service": 4,
     "unknown": 2
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.16",
+      "lastTried": "2026-12-26",
+      "attempts": 78,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "3.28.66",
+      "lastTried": "2026-12-26",
+      "attempts": 36,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "vitali87-code-graph-rag",
+      "version": "0.9.1",
+      "lastTried": "2026-12-26",
+      "attempts": 9,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.8.3",
+      "lastTried": "2026-12-26",
+      "attempts": 22,
+      "reason": "bad-launch"
+    },
     {
       "id": "bourdon",
       "version": "0.32.10",
@@ -25,13 +53,6 @@
       "lastTried": "2026-12-25",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.15",
-      "lastTried": "2026-12-25",
-      "attempts": 77,
-      "reason": "missing-runtime"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -146,13 +167,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "dosco-deeporg",
-      "version": "3.28.59",
-      "lastTried": "2026-12-23",
-      "attempts": 35,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "mocopo-cli",
       "version": "0.9.0",
       "lastTried": "2026-12-23",
@@ -164,13 +178,6 @@
       "version": "0.33.0",
       "lastTried": "2026-12-23",
       "attempts": 23,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.8.2",
-      "lastTried": "2026-12-23",
-      "attempts": 21,
       "reason": "bad-launch"
     },
     {
@@ -333,13 +340,6 @@
       "lastTried": "2026-12-16",
       "attempts": 2,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "vitali87-code-graph-rag",
-      "version": "0.7.294",
-      "lastTried": "2026-12-16",
-      "attempts": 8,
-      "reason": "dependency-resolution"
     },
     {
       "id": "zhizhuodemao-js-reverse-mcp",

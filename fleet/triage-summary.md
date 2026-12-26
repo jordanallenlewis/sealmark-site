@@ -1,7 +1,7 @@
 ## Fleet triage
 
-Window: 600 results (454 graded, 146 failed). 1 issue cluster(s).
+Window: 600 results (465 graded, 135 failed). 1 issue cluster(s).
 
 | kind | cluster | servers |
 |---|---|---|
-| slow-path | Slow runs: 6 servers took over 5 min or timed out | 6 |
+| slow-path | Slow runs: 5 servers took over 5 min or timed out | 5 |
