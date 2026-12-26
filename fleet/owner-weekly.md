@@ -39,8 +39,8 @@ Of 23 held repositories: 4 have private vulnerability reporting, 12 have none (l
 
 | Reason | Servers |
 |---|---|
-| weak signals only | 25 |
-| stale grade or failed re-test | 4 |
+| weak signals only | 24 |
+| stale grade or failed re-test | 5 |
 | graded once; waits for a repeat run | 3 |
 | flaky across repeat runs | 1 |
 
