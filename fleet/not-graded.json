@@ -2,21 +2,21 @@
   "count": 175,
   "byReason": {
     "missing-runtime": 15,
-    "initialize-timeout": 17,
+    "initialize-timeout": 16,
     "bad-launch": 19,
-    "dependency-resolution": 30,
+    "needs-credentials": 15,
+    "dependency-resolution": 31,
     "exited-no-error": 70,
     "not-mcp-server": 3,
-    "needs-credentials": 15,
     "needs-service": 4,
     "unknown": 2
   },
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.17",
+      "version": "4.26.20",
       "lastTried": "2026-12-26",
-      "attempts": 79,
+      "attempts": 80,
       "reason": "missing-runtime"
     },
     {
@@ -39,6 +39,27 @@
       "lastTried": "2026-12-26",
       "attempts": 29,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "plune-ai-cli",
+      "version": "0.55.1",
+      "lastTried": "2026-12-26",
+      "attempts": 2,
+      "reason": "needs-credentials"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.14.0",
+      "lastTried": "2026-12-26",
+      "attempts": 48,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.15.4",
+      "lastTried": "2026-12-26",
+      "attempts": 57,
+      "reason": "dependency-resolution"
     },
     {
       "id": "vitali87-code-graph-rag",
@@ -111,13 +132,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.14.0",
-      "lastTried": "2026-12-25",
-      "attempts": 56,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "el4cteo-fast-anything",
       "version": "4.0.1",
       "lastTried": "2026-12-24",
@@ -137,13 +151,6 @@
       "lastTried": "2026-12-24",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.13.1",
-      "lastTried": "2026-12-24",
-      "attempts": 47,
-      "reason": "missing-runtime"
     },
     {
       "id": "tokonomix-council-mcp",
@@ -795,13 +802,6 @@
       "lastTried": "2026-11-24",
       "attempts": 10,
       "reason": "bad-launch"
-    },
-    {
-      "id": "plune-ai-cli",
-      "version": "0.39.8",
-      "lastTried": "2026-11-22",
-      "attempts": 1,
-      "reason": "needs-credentials"
     },
     {
       "id": "funai-mcp",

@@ -15,7 +15,7 @@
     "topFixedChecks": [],
     "base": {
       "servers": 207,
-      "released": 84,
+      "released": 85,
       "improved": 5,
       "regressed": 3,
       "medianDaysToImprovement": 8
@@ -485,6 +485,12 @@
           "testedAt": "2026-12-22",
           "letter": "B",
           "failing": []
+        },
+        {
+          "version": "3.0.5",
+          "testedAt": "2026-12-26",
+          "letter": "B",
+          "failing": []
         }
       ],
       "released": true,
@@ -492,9 +498,9 @@
       "firstImprovement": null,
       "regressed": false,
       "latest": {
-        "version": "3.0.4",
+        "version": "3.0.5",
         "letter": "B",
-        "testedAt": "2026-12-22"
+        "testedAt": "2026-12-26"
       },
       "fixed": [],
       "broke": [],
@@ -545,6 +551,12 @@
           "testedAt": "2026-12-18",
           "letter": "A",
           "failing": []
+        },
+        {
+          "version": "0.4.1",
+          "testedAt": "2026-12-26",
+          "letter": "A",
+          "failing": []
         }
       ],
       "released": true,
@@ -557,9 +569,9 @@
       },
       "regressed": false,
       "latest": {
-        "version": "0.4.0",
+        "version": "0.4.1",
         "letter": "A",
-        "testedAt": "2026-12-18"
+        "testedAt": "2026-12-26"
       },
       "fixed": [],
       "broke": [],
