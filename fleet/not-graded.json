@@ -2,11 +2,11 @@
   "count": 175,
   "byReason": {
     "missing-runtime": 15,
+    "exited-no-error": 71,
     "initialize-timeout": 16,
     "bad-launch": 19,
     "needs-credentials": 15,
-    "dependency-resolution": 31,
-    "exited-no-error": 70,
+    "dependency-resolution": 30,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 2
@@ -14,17 +14,31 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.20",
-      "lastTried": "2026-12-26",
-      "attempts": 80,
+      "version": "4.26.21",
+      "lastTried": "2026-12-27",
+      "attempts": 81,
       "reason": "missing-runtime"
     },
     {
       "id": "dosco-deeporg",
-      "version": "4.0.0",
-      "lastTried": "2026-12-26",
-      "attempts": 37,
+      "version": "4.0.2",
+      "lastTried": "2026-12-27",
+      "attempts": 38,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.18.0",
+      "lastTried": "2026-12-27",
+      "attempts": 58,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.33.2",
+      "lastTried": "2026-12-27",
+      "attempts": 24,
+      "reason": "bad-launch"
     },
     {
       "id": "haris-musa-excel-mcp-server",
@@ -53,13 +67,6 @@
       "lastTried": "2026-12-26",
       "attempts": 48,
       "reason": "missing-runtime"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.15.4",
-      "lastTried": "2026-12-26",
-      "attempts": 57,
-      "reason": "dependency-resolution"
     },
     {
       "id": "vitali87-code-graph-rag",
@@ -186,13 +193,6 @@
       "lastTried": "2026-12-23",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.33.0",
-      "lastTried": "2026-12-23",
-      "attempts": 23,
-      "reason": "bad-launch"
     },
     {
       "id": "darkzogx-youtube-automation-agent",

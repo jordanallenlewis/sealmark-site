@@ -1870,5 +1870,17 @@
     "name": "kport-mcp",
     "ecosystem": "pypi",
     "launch": "uvx kport-mcp==1.0.0"
+  },
+  {
+    "id": "instabids-home-calculators",
+    "name": "@instabids/home-calculators",
+    "ecosystem": "npm",
+    "launch": "npx -y @instabids/home-calculators@1.0.2"
+  },
+  {
+    "id": "sato-agent",
+    "name": "sato-agent",
+    "ecosystem": "npm",
+    "launch": "npx -y sato-agent@0.7.2 mcp"
   }
 ]
