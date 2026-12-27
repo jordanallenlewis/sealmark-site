@@ -1,12 +1,12 @@
 {
-  "count": 175,
+  "count": 176,
   "byReason": {
     "missing-runtime": 15,
-    "exited-no-error": 71,
     "initialize-timeout": 16,
     "bad-launch": 19,
+    "exited-no-error": 71,
+    "dependency-resolution": 31,
     "needs-credentials": 15,
-    "dependency-resolution": 30,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 2
@@ -14,45 +14,52 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.21",
+      "version": "4.26.22",
       "lastTried": "2026-12-27",
-      "attempts": 81,
+      "attempts": 82,
       "reason": "missing-runtime"
     },
     {
       "id": "dosco-deeporg",
-      "version": "4.0.2",
+      "version": "4.0.4",
       "lastTried": "2026-12-27",
-      "attempts": 38,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.18.0",
-      "lastTried": "2026-12-27",
-      "attempts": 58,
+      "attempts": 39,
       "reason": "initialize-timeout"
     },
     {
-      "id": "xbrlkit",
-      "version": "0.33.2",
+      "id": "feder-cr-jobs-applier-ai-agent",
+      "version": "jobs-latest",
+      "lastTried": "2026-12-27",
+      "attempts": 1,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.6.2",
       "lastTried": "2026-12-27",
       "attempts": 24,
       "reason": "bad-launch"
     },
     {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.6.1",
-      "lastTried": "2026-12-26",
-      "attempts": 23,
-      "reason": "bad-launch"
+      "id": "marker-inc-korea-autorag",
+      "version": "2.20.0",
+      "lastTried": "2026-12-27",
+      "attempts": 30,
+      "reason": "exited-no-error"
     },
     {
-      "id": "marker-inc-korea-autorag",
-      "version": "2.19.4",
-      "lastTried": "2026-12-26",
-      "attempts": 29,
-      "reason": "initialize-timeout"
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.18.3",
+      "lastTried": "2026-12-27",
+      "attempts": 59,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.33.3",
+      "lastTried": "2026-12-27",
+      "attempts": 25,
+      "reason": "bad-launch"
     },
     {
       "id": "plune-ai-cli",

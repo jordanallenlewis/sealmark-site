@@ -6,9 +6,9 @@ Written 2026-12-27 by `fleet/impact.mjs`. Internal: not published on sealmark.de
 |---|---|---|
 | Servers | 12 | 207 |
 | Released a new version since | 5 (42%) | 85 (41%) |
-| Improved after notice (better letter on a new version) | 3 (25%; 60% of releasers) | 5 (2%; 6% of releasers) |
+| Improved after notice (better letter on a new version) | 3 (25%; 60% of releasers) | 6 (3%; 7% of releasers) |
 | Regressed (worse letter on a new version) | 0 | 3 |
-| Median days to first improvement | 9 | 8 |
+| Median days to first improvement | 9 | 20 |
 | Acted on Sealmark (direct evidence) | 3 | not measured |
 | Improved, with direct evidence | 3 | not measured |
 

@@ -48,9 +48,9 @@ Of 23 held repositories: 4 have private vulnerability reporting, 12 have none (l
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 162 |
+| nothing to fix (an A, or no check to name) | 163 |
 | no GitHub repository | 44 |
-| no tool reached (hygiene-only) | 43 |
+| no tool reached (hygiene-only) | 42 |
 | already got its one issue | 12 |
 | repository not found | 9 |
 | package in a subfolder of a larger repository | 4 |
