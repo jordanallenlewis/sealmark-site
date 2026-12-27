@@ -7,7 +7,7 @@
       "name": "@bytebase/dbhub",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "2.8.0",
+      "versionTested": "2.9.0",
       "serverInfoName": "dbhub",
       "testedAt": "2026-12-27",
       "sealmark": {
@@ -16,7 +16,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @bytebase/dbhub@2.8.0 --transport stdio --dsn {dsn}",
+      "launch": "npx -y @bytebase/dbhub@2.9.0 --transport stdio --dsn {dsn}",
       "transport": "stdio",
       "toolCount": 2,
       "packs": [
@@ -39068,7 +39068,7 @@
       "name": "apick-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "5.44.1",
+      "versionTested": "5.44.2",
       "serverInfoName": "apick-mcp",
       "testedAt": "2026-12-27",
       "sealmark": {
@@ -39077,7 +39077,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y apick-mcp@5.44.1",
+      "launch": "npx -y apick-mcp@5.44.2",
       "transport": "stdio",
       "toolCount": 917,
       "tools": [
@@ -39286,10 +39286,10 @@
         {
           "id": "core",
           "status": "graded",
-          "letter": "A",
-          "points": 4,
+          "letter": "B",
+          "points": 3,
           "scored": 4,
-          "pct": 100,
+          "pct": 75,
           "provisional": false,
           "capped": false,
           "criticalFails": [],
@@ -39405,8 +39405,8 @@
           "label": "Survives malformed tool input",
           "critical": false,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "116 invalid call(s) rejected cleanly",
+          "verdict": "fail",
+          "summary": "server died on malformed input",
           "tools": {
             "probed": [],
             "notCovered": [
@@ -71711,7 +71711,7 @@
       "name": "aamio",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.18",
+      "versionTested": "0.8.19",
       "serverInfoName": "aamio",
       "testedAt": "2026-12-27",
       "sealmark": {
@@ -71720,7 +71720,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y aamio@0.8.18 serve",
+      "launch": "npx -y aamio@0.8.19 serve",
       "transport": "stdio",
       "toolCount": 31,
       "tools": [
@@ -75982,7 +75982,7 @@
       "name": "@keepstateai/cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.59",
+      "versionTested": "0.1.60",
       "serverInfoName": "cli",
       "testedAt": "2026-12-27",
       "sealmark": {
@@ -75991,7 +75991,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @keepstateai/cli@0.1.59 mcp",
+      "launch": "npx -y @keepstateai/cli@0.1.60 mcp",
       "transport": "stdio",
       "toolCount": 37,
       "packs": [
@@ -85425,7 +85425,7 @@
       "name": "qiksy-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.94.1",
+      "versionTested": "1.95.0",
       "serverInfoName": "qiksy-mcp",
       "testedAt": "2026-12-27",
       "sealmark": {
@@ -85434,7 +85434,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y qiksy-mcp@1.94.1",
+      "launch": "npx -y qiksy-mcp@1.95.0",
       "transport": "stdio",
       "toolCount": 92,
       "tools": [
@@ -105512,7 +105512,7 @@
       "name": "swarmcns",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.10.1",
+      "versionTested": "2.12.0",
       "serverInfoName": "uvx",
       "testedAt": "2026-12-27",
       "sealmark": {
@@ -105521,7 +105521,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx swarmcns==2.10.1 mcp serve",
+      "launch": "uvx swarmcns==2.12.0 mcp serve",
       "transport": "stdio",
       "toolCount": 20,
       "packs": [
@@ -108341,39 +108341,31 @@
       "name": "@hanria/openrelay-mcp-bridge",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.1.1",
+      "versionTested": "0.1.2",
       "serverInfoName": "openrelay-mcp-bridge",
-      "testedAt": "2026-12-25",
+      "testedAt": "2026-12-27",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @hanria/openrelay-mcp-bridge@0.1.1",
+      "launch": "npx -y @hanria/openrelay-mcp-bridge@0.1.2",
       "transport": "stdio",
       "toolCount": 3,
-      "tools": [
-        "hanria_verify_tool_call",
-        "hanria_screen_skill_supply_chain",
-        "hanria_get_onboarding_status"
-      ],
-      "toolSchemas": {
-        "hanria_get_onboarding_status": "efddc7bd8bbc",
-        "hanria_screen_skill_supply_chain": "89d39c797aaf",
-        "hanria_verify_tool_call": "38924db4dfa6"
-      },
       "packs": [
         {
           "id": "core",
           "status": "graded",
-          "letter": "B",
-          "points": 3.5,
+          "letter": "D",
+          "points": 2.5,
           "scored": 4,
-          "pct": 87.5,
+          "pct": 62.5,
           "provisional": false,
-          "capped": false,
-          "criticalFails": [],
+          "capped": true,
+          "criticalFails": [
+            "tool-poisoning"
+          ],
           "reason": null
         },
         {
@@ -108477,8 +108469,8 @@
           "label": "No tool-poisoning indicators in tool metadata",
           "critical": true,
           "advisory": false,
-          "verdict": "pass",
-          "summary": "scanned 3 tool definition(s) and serverInfo, including parameter text: nothing suspicious"
+          "verdict": "fail",
+          "summary": null
         },
         {
           "id": "robust-input",
@@ -108487,13 +108479,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "part",
-          "summary": "0 internals leak(s), 5 invalid call(s) accepted",
-          "tools": {
-            "probed": [],
-            "notCovered": [
-              "hanria_get_onboarding_status"
-            ]
-          }
+          "summary": "0 internals leak(s), 5 invalid call(s) accepted"
         },
         {
           "id": "secret-echo",
@@ -108502,7 +108488,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 10 captured response(s), 5 of them successful result(s)"
+          "summary": null
         },
         {
           "id": "instructions-hygiene",
@@ -108545,15 +108531,7 @@
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
-      "automated": true,
-      "toolSchemasBefore": {
-        "date": "2026-12-20",
-        "schemas": {
-          "hanria_get_onboarding_status": "efddc7bd8bbc",
-          "hanria_screen_skill_supply_chain": "89d39c797aaf",
-          "hanria_verify_tool_call": "38924db4dfa6"
-        }
-      }
+      "automated": true
     },
     {
       "id": "wular-coder",

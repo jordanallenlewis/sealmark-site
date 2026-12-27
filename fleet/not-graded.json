@@ -2,11 +2,11 @@
   "count": 176,
   "byReason": {
     "missing-runtime": 15,
-    "initialize-timeout": 16,
+    "initialize-timeout": 17,
     "bad-launch": 19,
     "exited-no-error": 71,
-    "dependency-resolution": 31,
     "needs-credentials": 15,
+    "dependency-resolution": 30,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 2
@@ -14,9 +14,9 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.22",
+      "version": "4.26.24",
       "lastTried": "2026-12-27",
-      "attempts": 82,
+      "attempts": 83,
       "reason": "missing-runtime"
     },
     {
@@ -49,16 +49,16 @@
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.18.3",
+      "version": "11.18.7",
       "lastTried": "2026-12-27",
-      "attempts": 59,
-      "reason": "dependency-resolution"
+      "attempts": 60,
+      "reason": "initialize-timeout"
     },
     {
       "id": "xbrlkit",
-      "version": "0.33.3",
+      "version": "0.33.4",
       "lastTried": "2026-12-27",
-      "attempts": 25,
+      "attempts": 26,
       "reason": "bad-launch"
     },
     {
