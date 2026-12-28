@@ -1882,5 +1882,17 @@
     "name": "sato-agent",
     "ecosystem": "npm",
     "launch": "npx -y sato-agent@0.7.2 mcp"
+  },
+  {
+    "id": "albert-weasker-niubigeo",
+    "name": "Albert-Weasker/niubigeo",
+    "ecosystem": "github",
+    "launch": "npx -y --package github:Albert-Weasker/niubigeo niubigeo-mcp"
+  },
+  {
+    "id": "humanbased",
+    "name": "humanbased",
+    "ecosystem": "npm",
+    "launch": "npx -y humanbased@0.1.9 mcp serve --stdio"
   }
 ]
