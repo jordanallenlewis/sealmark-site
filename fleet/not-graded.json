@@ -1,10 +1,10 @@
 {
   "count": 176,
   "byReason": {
+    "exited-no-error": 71,
     "missing-runtime": 15,
     "initialize-timeout": 17,
     "bad-launch": 19,
-    "exited-no-error": 71,
     "needs-credentials": 15,
     "dependency-resolution": 30,
     "not-mcp-server": 3,
@@ -13,11 +13,39 @@
   },
   "servers": [
     {
+      "id": "boxfor",
+      "version": "1.3.0",
+      "lastTried": "2026-12-28",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.24",
-      "lastTried": "2026-12-27",
-      "attempts": 83,
+      "version": "4.26.25",
+      "lastTried": "2026-12-28",
+      "attempts": 84,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.15.0",
+      "lastTried": "2026-12-28",
+      "attempts": 49,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.18.13",
+      "lastTried": "2026-12-28",
+      "attempts": 61,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.33.5",
+      "lastTried": "2026-12-28",
+      "attempts": 27,
+      "reason": "bad-launch"
     },
     {
       "id": "dosco-deeporg",
@@ -48,32 +76,11 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.18.7",
-      "lastTried": "2026-12-27",
-      "attempts": 60,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.33.4",
-      "lastTried": "2026-12-27",
-      "attempts": 26,
-      "reason": "bad-launch"
-    },
-    {
       "id": "plune-ai-cli",
       "version": "0.55.1",
       "lastTried": "2026-12-26",
       "attempts": 2,
       "reason": "needs-credentials"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.14.0",
-      "lastTried": "2026-12-26",
-      "attempts": 48,
-      "reason": "missing-runtime"
     },
     {
       "id": "vitali87-code-graph-rag",
@@ -95,13 +102,6 @@
       "lastTried": "2026-12-25",
       "attempts": 9,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "boxfor",
-      "version": "1.2.1",
-      "lastTried": "2026-12-25",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "chrisryugj-korean-law-mcp",

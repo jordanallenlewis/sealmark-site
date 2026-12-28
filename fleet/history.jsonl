@@ -5391,3 +5391,63 @@
 {"id":"samuelgursky-davinci-resolve-mcp","version":"11.18.7","testedAt":"2026-12-27","status":"failed","error":"the server did not answer initialize within 60 s (--connect-timeout). The first start of an npx or uvx server downloads it: run the command once by hand, pin the version, or raise the limit."}
 {"id":"swarmcns","version":"2.12.0","sealmark":"1.0.1","testedAt":"2026-12-27","status":"ok","worst":"D","packs":{"core":"A","effects":"D"}}
 {"id":"xbrlkit","version":"0.33.4","testedAt":"2026-12-27","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 43 packages in 31ms | usage: xbrlkit [-h] [--user-agent USER_AGENT] |                {build,fetch,query,validate,databook,workbook,cache,serve,view} ... | xbrlkit: error: the following arguments are required: command)."}
+{"id":"app-store-reviews-mcp","version":"0.2.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"aquex-reasonbook","version":"4.19.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"atilaahmettaner-tradingmcp","version":"0.8.0","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 39 packages in 34ms | An executable named `tradingview-mcp` is not provided by package `tradingmcp`. | The following executables are available: | - tradingmcp)."}
+{"id":"atilaahmettaner-tradingview-mcp","version":"0.8.0","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 39 packages in 36ms | An executable named `tradingview-mcp` is not provided by package `tradingmcp`. | The following executables are available: | - tradingmcp)."}
+{"id":"atlaspad","version":"0.2.17","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"A","effects":"B"}}
+{"id":"ats-job-boards-mcp","version":"0.2.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"bethington-ghidra-mcp","version":"7.3.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"boxfor","version":"1.3.0","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"brandrail","version":"0.11.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"callmcp-server","version":"0.1.5","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"cappz-market","version":"16.22.1","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"F","packs":{"core":"B","net":"F"}}
+{"id":"catalystdesk-mcp-server","version":"1.5.0","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Gateway request failed."}
+{"id":"celo-buy","version":"0.8.11","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"F","packs":{"core":"A","net":"F"}}
+{"id":"chrisryugj-kordoc","version":"4.26.25","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"cocoindex-io-cocoindex-code","version":"0.2.45","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"datatoll-mcp","version":"0.6.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"dinglebear-labby","version":"2.11.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"doc-cheap-mcp","version":"0.3.12","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"duckduckgo","version":"0.8.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","net":"A"}}
+{"id":"flinger-mcp","version":"0.2.26","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"formyl-mcp","version":"0.4.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"galaxymovies-mcp","version":"1.0.3","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"google-ads-transparency-mcp","version":"0.2.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"google-maps-scraper-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"google-patents-mcp","version":"0.1.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"huddoai","version":"1.2.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"hypaware","version":"1.61.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"instabids-home-calculators","version":"1.1.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"intodns-mcp","version":"1.12.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"jgravelle-jcodemunch-mcp","version":"1.108.572","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"A","effects":"B"}}
+{"id":"joooook-12306-mcp","version":"0.3.11","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"kadmo-cli","version":"0.9.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"leafwright-mcp","version":"0.4.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"lhub-kit","version":"0.3.5","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"markitdown","version":"0.0.1a9","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"F","packs":{"core":"A","net":"F"}}
+{"id":"mcp-youtube-transcripts","version":"0.2.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"memory","version":"2.2.4","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"noglow-mcp","version":"0.2.2","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"pidgeon-ai-mcp","version":"1.19.2","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"D","packs":{"core":"D","effects":"A"}}
+{"id":"provian-mcp","version":"2.0.2","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"qybaihe-bla","version":"bla-agents-3.15.0","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: npm notice New major version of npm available! 11.21.3 -> 12.2.3 | npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3 | npm notice To update run: npm install -g npm@12.2.3 | npm notice)."}
+{"id":"rightcard-mcp","version":"0.1.31","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"rightmark-local-custody-mcp","version":"1.0.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"samuelgursky-davinci-resolve-mcp","version":"11.18.13","testedAt":"2026-12-28","status":"failed","error":"the server did not answer initialize within 60 s (--connect-timeout). The first start of an npx or uvx server downloads it: run the command once by hand, pin the version, or raise the limit."}
+{"id":"sato-agent","version":"0.7.3","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"sequential-thinking","version":"2.2.2","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"ship-safe-mcp","version":"0.6.5","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B","effects":"A"}}
+{"id":"shipready-mcp","version":"0.2.1","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"shopify-storefront-mcp","version":"0.2.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"stickerdaniel-linkedin-mcp-server","version":"4.33.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"stratta-mcp","version":"1.25.1","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"swarmcns","version":"2.13.0","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"D","packs":{"core":"A","effects":"D"}}
+{"id":"talmbout-leviathan-mcp","version":"1.1.1","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
+{"id":"telegram-public-channel-mcp","version":"0.1.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"timeprooflabs-truthspine-mcp","version":"0.2.4","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A"}}
+{"id":"uk-companies-house-mcp","version":"0.1.1","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32603: fetch failed."}
+{"id":"userintuition-ai-mcp","version":"2.0.4","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"B","packs":{"core":"B"}}
+{"id":"vaaya-mcp","version":"0.8.5","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"C","packs":{"core":"C"}}
+{"id":"xbrlkit","version":"0.33.5","testedAt":"2026-12-28","status":"failed","error":"could not start or talk to the server: MCP error -32000: Connection closed (server stderr: Installed 43 packages in 37ms | usage: xbrlkit [-h] [--user-agent USER_AGENT] |                {build,fetch,query,validate,databook,workbook,cache,serve,view} ... | xbrlkit: error: the following arguments are required: command)."}
+{"id":"zensation-mcp","version":"0.3.3","sealmark":"1.0.1","testedAt":"2026-12-28","status":"ok","worst":"A","packs":{"core":"A","effects":"A"}}
