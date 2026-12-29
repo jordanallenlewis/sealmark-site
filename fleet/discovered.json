@@ -1894,5 +1894,11 @@
     "name": "humanbased",
     "ecosystem": "npm",
     "launch": "npx -y humanbased@0.1.9 mcp serve --stdio"
+  },
+  {
+    "id": "threadscanner-mcp",
+    "name": "@threadscanner/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @threadscanner/mcp@1.0.2"
   }
 ]
