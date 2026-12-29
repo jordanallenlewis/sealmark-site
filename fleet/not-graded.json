@@ -1,30 +1,65 @@
 {
   "count": 177,
   "byReason": {
-    "exited-no-error": 71,
     "missing-runtime": 15,
-    "bad-launch": 19,
+    "bad-launch": 21,
+    "exited-no-error": 72,
     "dependency-resolution": 30,
-    "initialize-timeout": 18,
+    "initialize-timeout": 16,
     "needs-credentials": 15,
     "not-mcp-server": 3,
     "needs-service": 4,
-    "unknown": 2
+    "unknown": 1
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.30",
+      "lastTried": "2026-12-29",
+      "attempts": 86,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "deedy5-ddgs",
+      "version": "9.16.3",
+      "lastTried": "2026-12-29",
+      "attempts": 2,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "4.0.12",
+      "lastTried": "2026-12-29",
+      "attempts": 40,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.15.1",
+      "lastTried": "2026-12-29",
+      "attempts": 50,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "samanhappy-mcphub",
+      "version": "1.4.3",
+      "lastTried": "2026-12-29",
+      "attempts": 25,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "speedyapply-jobspy",
+      "version": "1.5.1",
+      "lastTried": "2026-12-29",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
     {
       "id": "boxfor",
       "version": "1.3.1",
       "lastTried": "2026-12-28",
       "attempts": 3,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.29",
-      "lastTried": "2026-12-28",
-      "attempts": 85,
-      "reason": "missing-runtime"
     },
     {
       "id": "haris-musa-excel-mcp-server",
@@ -53,13 +88,6 @@
       "lastTried": "2026-12-28",
       "attempts": 1,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.15.0",
-      "lastTried": "2026-12-28",
-      "attempts": 49,
-      "reason": "missing-runtime"
     },
     {
       "id": "repowise-dev-repowise",
@@ -109,13 +137,6 @@
       "lastTried": "2026-12-28",
       "attempts": 23,
       "reason": "bad-launch"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "4.0.4",
-      "lastTried": "2026-12-27",
-      "attempts": 39,
-      "reason": "initialize-timeout"
     },
     {
       "id": "feder-cr-jobs-applier-ai-agent",
@@ -172,13 +193,6 @@
       "lastTried": "2026-12-25",
       "attempts": 5,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "samanhappy-mcphub",
-      "version": "1.4.2",
-      "lastTried": "2026-12-25",
-      "attempts": 24,
-      "reason": "initialize-timeout"
     },
     {
       "id": "el4cteo-fast-anything",
@@ -720,13 +734,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "speedyapply-jobspy",
-      "version": "1.5.0",
-      "lastTried": "2026-12-03",
-      "attempts": 3,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "takara-ai-miru-code",
       "version": "1.10.1",
       "lastTried": "2026-12-03",
@@ -1033,13 +1040,6 @@
       "lastTried": "2026-11-09",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "deedy5-ddgs",
-      "version": "9.16.1",
-      "lastTried": "2026-11-09",
-      "attempts": 1,
-      "reason": "unknown"
     },
     {
       "id": "easylabs-mcp-server",
