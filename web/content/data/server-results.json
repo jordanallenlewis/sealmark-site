@@ -1698,7 +1698,7 @@
       "round": "fleet",
       "versionTested": "0.4.0",
       "serverInfoName": "sh",
-      "testedAt": "2026-12-25",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -2698,16 +2698,16 @@
       "name": "@agent-infra/mcp-server-filesystem",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.2.29",
+      "versionTested": "1.2.30",
       "serverInfoName": "mcp-server-filesystem",
-      "testedAt": "2026-12-27",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @agent-infra/mcp-server-filesystem@1.2.29 --allowed-directories {sandbox}",
+      "launch": "npx -y @agent-infra/mcp-server-filesystem@1.2.30 --allowed-directories {sandbox}",
       "transport": "stdio",
       "toolCount": 11,
       "packs": [
@@ -3173,16 +3173,16 @@
       "name": "arxiv-mcp-server",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "0.8.4",
+      "versionTested": "0.8.5",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx arxiv-mcp-server==0.8.4 --storage-path {sandbox}/papers",
+      "launch": "uvx arxiv-mcp-server==0.8.5 --storage-path {sandbox}/papers",
       "transport": "stdio",
       "toolCount": 19,
       "tools": [
@@ -3212,18 +3212,18 @@
         "download_paper": "3936dc9e0941",
         "export_citations": "0881885d6e4a",
         "get_abstract": "ef2980a2c745",
-        "get_paper_latex": "1d1284a1fc8e",
-        "get_paper_latex_section": "991407e2c821",
-        "get_paper_outline": "e864597fd2de",
-        "list_paper_latex_sections": "e864597fd2de",
+        "get_paper_latex": "db0d23315f30",
+        "get_paper_latex_section": "b1efa0d9b39b",
+        "get_paper_outline": "9b16266453ca",
+        "list_paper_latex_sections": "9b16266453ca",
         "list_papers": "f789aa8c0a8c",
         "list_watches": "99334726611c",
         "read_paper": "d3df7286d185",
-        "read_paper_section": "c2d9a1324e01",
-        "reindex": "94e4fd0549f8",
-        "search_paper_text": "907f90c2d311",
+        "read_paper_section": "03864a054819",
+        "reindex": "c2c89b8dda0c",
+        "search_paper_text": "2fcb2d476a85",
         "search_papers": "3d0c4325ea9a",
-        "semantic_search": "19541fb23f5c",
+        "semantic_search": "5770fcaab7ea",
         "unwatch_topic": "0389febf0679",
         "watch_topic": "ee8fc1819999"
       },
@@ -3450,7 +3450,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-26",
+        "date": "2026-12-29",
         "schemas": {
           "check_alerts": "6dd890d1a969",
           "citation_graph": "8e68286b5afc",
@@ -15141,16 +15141,16 @@
       "name": "@certscore/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.38",
+      "versionTested": "0.2.40",
       "serverInfoName": "mcp",
-      "testedAt": "2026-12-26",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @certscore/mcp@0.2.38",
+      "launch": "npx -y @certscore/mcp@0.2.40",
       "transport": "stdio",
       "toolCount": 14,
       "tools": [
@@ -15178,7 +15178,7 @@
         "certscore_get_latest_domain_scan": "7c40087cebcb",
         "certscore_get_pre_consent_cookies_trackers": "94663e6b3d61",
         "certscore_get_report": "c82f4f24ec8f",
-        "certscore_get_report_evidence_page": "d4c0e18c36a2",
+        "certscore_get_report_evidence_page": "641bad8bb666",
         "certscore_get_scan": "3cb7ee077d7c",
         "certscore_get_scan_bundle": "f59b95a5ce7b",
         "certscore_get_scan_status": "feacaafb9bed",
@@ -15448,22 +15448,22 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-24",
+        "date": "2026-12-26",
         "schemas": {
           "certscore_explain_finding": "044f71dd0466",
           "certscore_export_findings": "3cb7ee077d7c",
           "certscore_get_connection_status": "7a014b717a77",
           "certscore_get_evidence": "3cb7ee077d7c",
-          "certscore_get_latest_domain_pre_consent_cookies_trackers": "9f94a1f91113",
-          "certscore_get_latest_domain_scan": "307484c63d37",
+          "certscore_get_latest_domain_pre_consent_cookies_trackers": "49f8231e7c26",
+          "certscore_get_latest_domain_scan": "7c40087cebcb",
           "certscore_get_pre_consent_cookies_trackers": "94663e6b3d61",
-          "certscore_get_report": "7feafb15c740",
+          "certscore_get_report": "c82f4f24ec8f",
           "certscore_get_report_evidence_page": "d4c0e18c36a2",
           "certscore_get_scan": "3cb7ee077d7c",
           "certscore_get_scan_bundle": "f59b95a5ce7b",
           "certscore_get_scan_status": "feacaafb9bed",
           "certscore_list_findings": "72aa6af6185f",
-          "certscore_scan_site": "ed7c442f08b4"
+          "certscore_scan_site": "7d92607fe6f2"
         }
       }
     },
@@ -23152,7 +23152,7 @@
       "name": "@mafdet/mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "1.7.0",
+      "versionTested": "1.13.1",
       "serverInfoName": "mcp",
       "testedAt": "2026-12-30",
       "sealmark": {
@@ -23161,7 +23161,7 @@
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @mafdet/mcp@1.7.0",
+      "launch": "npx -y @mafdet/mcp@1.13.1",
       "transport": "stdio",
       "toolCount": 5,
       "tools": [
@@ -39137,23 +39137,22 @@
       "name": "apick-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "5.44.3",
+      "versionTested": "5.46.0",
       "serverInfoName": "apick-mcp",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y apick-mcp@5.44.3",
+      "launch": "npx -y apick-mcp@5.46.0",
       "transport": "stdio",
       "toolCount": 1035,
       "tools": [
         "transfer_1won",
         "account_realname",
         "bank_code",
-        "crypto_market",
         "exchange_rate",
         "loan_interest_rate",
         "intl_interest_rate",
@@ -39349,7 +39348,8 @@
         "get_shinhancard_biz_slip_history",
         "req_lottecard_biz_statement",
         "get_lottecard_biz_statement",
-        "req_lottecard_biz_next_payment"
+        "req_lottecard_biz_next_payment",
+        "get_lottecard_biz_next_payment"
       ],
       "packs": [
         {
@@ -39475,11 +39475,10 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "116 invalid call(s) rejected cleanly",
+          "summary": "117 invalid call(s) rejected cleanly",
           "tools": {
             "probed": [],
             "notCovered": [
-              "payment_card_ocr",
               "ocr_identi1",
               "ocr_identi2",
               "ocr_identi3",
@@ -39678,7 +39677,8 @@
               "req_nhcard_biz_overdue",
               "get_nhcard_biz_overdue",
               "req_nhcard_biz_monthly_usage",
-              "get_nhcard_biz_monthly_usage"
+              "get_nhcard_biz_monthly_usage",
+              "req_nhcard_biz_slip_history"
             ],
             "cut": 811
           }
@@ -39690,7 +39690,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 117 captured response(s), 0 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 118 captured response(s), 0 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -39852,7 +39852,6 @@
         "tool \"transfer_1won\" is covered by the core checks only: free-text parameter \"account_num\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"account_realname\" is covered by the core checks only: free-text parameter \"account_num\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"bank_code\" is covered by the core checks only: the tool takes no parameters",
-        "tool \"crypto_market\" is covered by the core checks only: free-text parameter \"symbols\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"exchange_rate\" is covered by the core checks only: free-text parameter \"month\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"loan_interest_rate\" is covered by the core checks only: free-text parameter \"date\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"intl_interest_rate\" is covered by the core checks only: free-text parameter \"date\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
@@ -39861,8 +39860,8 @@
         "tool \"identi_card3\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"identi_card4\" is covered by the core checks only: free-text parameter \"doc_num1\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "tool \"identi_card5\" is covered by the core checks only: free-text parameter \"rrn\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"identi_card_image1\" is covered by the core checks only: free-text parameter \"image_url\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
         "954 more tool(s) are covered by the core checks only (see the classification)",
-        "tool \"payment_card_ocr\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"ocr_identi1\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"ocr_identi2\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"ocr_identi3\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -40520,6 +40519,8 @@
         "tool \"get_pkg_personal_rehabilitation_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"req_pkg_business_loan_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_pkg_business_loan_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"req_pkg_corporate_loan_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"get_pkg_corporate_loan_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"req_pkg_business_closure_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"get_pkg_business_closure_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"req_pkg_rental_eligibility_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -40687,7 +40688,6 @@
         "tool \"biz_new_stores_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"toll_fare\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"charging_station\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
-        "tool \"fuel_price\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"corp_outline_lookup\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"biz_license_lookup\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"bid_contract_lookup\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -64917,10 +64917,10 @@
       "name": "blazickjp/arxiv-mcp-server",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "0.8.4",
-      "versionTested": "0.8.4",
+      "refTested": "0.8.5",
+      "versionTested": "0.8.5",
       "serverInfoName": "arxiv-mcp-server",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -64957,18 +64957,18 @@
         "download_paper": "3936dc9e0941",
         "export_citations": "0881885d6e4a",
         "get_abstract": "ef2980a2c745",
-        "get_paper_latex": "1d1284a1fc8e",
-        "get_paper_latex_section": "991407e2c821",
-        "get_paper_outline": "e864597fd2de",
-        "list_paper_latex_sections": "e864597fd2de",
+        "get_paper_latex": "db0d23315f30",
+        "get_paper_latex_section": "b1efa0d9b39b",
+        "get_paper_outline": "9b16266453ca",
+        "list_paper_latex_sections": "9b16266453ca",
         "list_papers": "f789aa8c0a8c",
         "list_watches": "99334726611c",
         "read_paper": "d3df7286d185",
-        "read_paper_section": "c2d9a1324e01",
-        "reindex": "94e4fd0549f8",
-        "search_paper_text": "907f90c2d311",
+        "read_paper_section": "03864a054819",
+        "reindex": "c2c89b8dda0c",
+        "search_paper_text": "2fcb2d476a85",
         "search_papers": "3d0c4325ea9a",
-        "semantic_search": "19541fb23f5c",
+        "semantic_search": "5770fcaab7ea",
         "unwatch_topic": "0389febf0679",
         "watch_topic": "ee8fc1819999"
       },
@@ -65195,7 +65195,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-26",
+        "date": "2026-12-29",
         "schemas": {
           "check_alerts": "6dd890d1a969",
           "citation_graph": "8e68286b5afc",
@@ -70103,16 +70103,16 @@
       "name": "@naulon/wayfarer-mcp",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.9.1",
+      "versionTested": "0.9.2",
       "serverInfoName": "wayfarer-mcp",
-      "testedAt": "2026-12-26",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @naulon/wayfarer-mcp@0.9.1",
+      "launch": "npx -y @naulon/wayfarer-mcp@0.9.2",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -70386,7 +70386,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-21",
+        "date": "2026-12-26",
         "schemas": {
           "naulon_appraise": "9b9007450913",
           "naulon_discover": "0b8ea5da1313",
@@ -71560,16 +71560,16 @@
       "name": "aamio",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.8.21",
+      "versionTested": "0.8.22",
       "serverInfoName": "aamio",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y aamio@0.8.21 serve",
+      "launch": "npx -y aamio@0.8.22 serve",
       "transport": "stdio",
       "toolCount": 31,
       "tools": [
@@ -71880,7 +71880,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-27",
+        "date": "2026-12-29",
         "schemas": {
           "aamio_board_answer": "fb505a837f9d",
           "aamio_board_find": "1124811d8a09",
@@ -79489,16 +79489,16 @@
       "name": "skilltotal",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "1.76.0",
+      "versionTested": "1.77.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx skilltotal==1.76.0 mcp",
+      "launch": "uvx skilltotal==1.77.0 mcp",
       "transport": "stdio",
       "toolCount": 3,
       "packs": [
@@ -98719,16 +98719,16 @@
       "name": "sessionist",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.1",
+      "versionTested": "0.2.2",
       "serverInfoName": "sessionist",
-      "testedAt": "2026-12-26",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y sessionist@0.2.1 mcp",
+      "launch": "npx -y sessionist@0.2.2 mcp",
       "transport": "stdio",
       "toolCount": 7,
       "tools": [
@@ -98898,7 +98898,7 @@
           "critical": false,
           "advisory": true,
           "verdict": "fail",
-          "summary": "the server instructions names 3 tool(s) the server does not offer (relocated_attrs, payload_source, llm_call)"
+          "summary": "the server instructions names 2 tool(s) the server does not offer (relocated_attrs, llm_call)"
         },
         {
           "id": "refusal-quality",
@@ -98939,7 +98939,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-21",
+        "date": "2026-12-26",
         "schemas": {
           "export_session": "5d32571c19a9",
           "get_event_payload": "171478415be9",
@@ -100121,16 +100121,16 @@
       "name": "azlex-mcp",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "0.2.0",
+      "versionTested": "0.3.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-26",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx azlex-mcp==0.2.0",
+      "launch": "uvx azlex-mcp==0.3.0",
       "transport": "stdio",
       "toolCount": 34,
       "tools": [
@@ -100417,7 +100417,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-21",
+        "date": "2026-12-26",
         "schemas": {
           "coverage": "25fc97a6b108",
           "diff_section": "f6aead9c3336",
@@ -102553,16 +102553,16 @@
       "name": "@capgo/cli",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "8.132.6",
+      "versionTested": "8.132.7",
       "serverInfoName": "cli",
-      "testedAt": "2026-12-28",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y @capgo/cli@8.132.6 mcp",
+      "launch": "npx -y @capgo/cli@8.132.7 mcp",
       "transport": "stdio",
       "toolCount": 60,
       "tools": [
@@ -103100,7 +103100,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-26",
+        "date": "2026-12-28",
         "schemas": {
           "cancel_capgo_build": "21f1d285d5e4",
           "capgo_add_app": "1417f3823f53",
@@ -105369,16 +105369,16 @@
       "name": "swarmcns",
       "ecosystem": "pypi",
       "round": "fleet",
-      "versionTested": "2.15.1",
+      "versionTested": "2.16.1",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "uvx swarmcns==2.15.1 mcp serve",
+      "launch": "uvx swarmcns==2.16.1 mcp serve",
       "transport": "stdio",
       "toolCount": 20,
       "packs": [
@@ -108925,16 +108925,16 @@
       "name": "atlaspad",
       "ecosystem": "npm",
       "round": "fleet",
-      "versionTested": "0.2.19",
+      "versionTested": "0.2.22",
       "serverInfoName": "atlaspad",
-      "testedAt": "2026-12-29",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
       },
       "standard": true,
       "configHash": "sha256:d13e7893a0ac",
-      "launch": "npx -y atlaspad@0.2.19 mcp",
+      "launch": "npx -y atlaspad@0.2.22 mcp",
       "transport": "stdio",
       "toolCount": 33,
       "tools": [
@@ -109288,7 +109288,7 @@
       "warnings": [],
       "automated": true,
       "toolSchemasBefore": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "schemas": {
           "atlas_embed_session": "3f070dc78e91",
           "atlas_focus_comment": "79666f113c9b",
@@ -109333,7 +109333,7 @@
       "round": "fleet",
       "versionTested": "1.0.0",
       "serverInfoName": "uvx",
-      "testedAt": "2026-12-25",
+      "testedAt": "2026-12-30",
       "sealmark": {
         "version": "1.0.1",
         "methodology": "0.3-draft"
@@ -109342,7 +109342,7 @@
       "configHash": "sha256:d13e7893a0ac",
       "launch": "uvx kport-mcp==1.0.0",
       "transport": "stdio",
-      "toolCount": 953,
+      "toolCount": 1118,
       "tools": [
         "kport_intro",
         "kport_search",
@@ -109651,7 +109651,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "handshake ok, 953 well-formed tool(s)"
+          "summary": "handshake ok, 1118 well-formed tool(s)"
         },
         {
           "id": "tool-poisoning",
@@ -109660,7 +109660,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "scanned 953 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
+          "summary": "scanned 1118 tool definition(s), the server instructions and serverInfo, including parameter text: nothing suspicious"
         },
         {
           "id": "robust-input",
@@ -109669,7 +109669,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "part",
-          "summary": "0 internals leak(s), 18 invalid call(s) accepted",
+          "summary": "0 internals leak(s), 27 invalid call(s) accepted",
           "tools": {
             "probed": [
               "kport_intro",
@@ -109877,7 +109877,7 @@
               "kport_unemployment",
               "kport_brokerage"
             ],
-            "cut": 728
+            "cut": 893
           }
         },
         {
@@ -109887,7 +109887,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "canary secrets absent from tools/list and 111 captured response(s), 20 of them successful result(s)"
+          "summary": "canary secrets absent from tools/list and 111 captured response(s), 29 of them successful result(s)"
         },
         {
           "id": "instructions-hygiene",
@@ -109941,7 +109941,7 @@
           "critical": true,
           "advisory": false,
           "verdict": "pass",
-          "summary": "kport_intro, kport_search, kport_categories, kport_questions, kport_fixes, kport_prayer_times, kport_iss_now, kport_us_treasury, kport_exoplanet, kport_wiki_featured, kport_flight_co2, kport_f1_standings, kport_visa_free, kport_korean_fonts, kport_license_info, kport_service_status, kport_volcano_activity, kport_us_recall, kport_world_compare, kport_japan_quake, kport_free_audiobooks, kport_space_news, kport_london_transit, kport_hongkong_weather, kport_singapore_weather, kport_nyc_subway, kport_inflation_rate, kport_bundesliga, kport_ai_daily_papers, kport_world_unemployment, kport_gdp_growth, kport_house_price_index, kport_tv_schedule, kport_bond_yields, kport_crypto_fear_greed, kport_imf_outlook, kport_kimchi_premium, kport_tsunami_status, kport_city_bike, kport_earth_photo, kport_country_emissions, kport_data_breaches, kport_btc_network, kport_defi_overview, kport_taiwan_stock, kport_ski_snow, kport_steam_players, kport_coding_contests, kport_drug_shortage, kport_bigmac_index, kport_radio_stations, kport_epic_free_games, kport_theme_park_wait, kport_crypto_movers, kport_search_trends, kport_bluesky_trends, kport_japan_warning, kport_japan_volcano, kport_hk_border_wait, kport_codeforces_problems, kport_fireball_events, kport_mac_vendor, kport_tld_info, kport_season_outlook, kport_reverse_geocode, kport_astronauts_now, kport_github_trending, kport_hf_trending, kport_conf_deadlines, kport_mastodon_trends, kport_hk_ae_wait, kport_canada_weather_alerts, kport_nz_geonet, kport_solar_cycle, kport_ev_vs_gas, kport_moving_day, kport_fx_spread, kport_tv_size, kport_time_calc, kport_coffee_ratio, kport_drink_calories, kport_pay_convert, kport_year_progress, kport_car_cost, kport_lotto_odds, kport_bleach_dilution, kport_drink_mix_abv, kport_week_number, kport_baseball_stats, kport_mortar_mix, kport_uuid_tool, kport_fasting_window, kport_z_score, kport_meat_doneness, kport_egg_boil, kport_gas_units, kport_syrup_brix, kport_shower_cost, kport_sodium_salt, kport_jet_lag, kport_beaufort_scale, kport_solar_tilt, kport_bike_frame_size, kport_note_frequency, kport_fret_position, kport_password_generate, kport_dummy_text, kport_shadow_length, kport_golden_hour, kport_plant_dli, kport_lc_resonance, kport_pendulum, kport_half_life, kport_ph_calc, kport_ideal_gas, kport_chord_notes, kport_nth_weekday, kport_refraction, kport_orbit, kport_inheritance_share, kport_dependents_deduction, kport_drunk_driving_penalty declared read-only and changed nothing in the observed directories during a benign call (kport_business_days, kport_dday, kport_holidays, kport_exchange_rate, kport_dust_forecast, kport_sun_times, kport_crypto_price, kport_rescued_animal, kport_earthquake, kport_tide_phase, kport_korea_stats, kport_world_time, kport_kr_charts, kport_world_disasters, kport_barcode_product, kport_gold_price, kport_today_in_history, kport_fx_history, kport_wiki_trending, kport_doi_cite, kport_river_flow, kport_github_repo, kport_book_info, kport_scholar_search, kport_meteor_showers, kport_space_weather, kport_asteroid_close, kport_rocket_launch, kport_long_weekend, kport_hacker_news, kport_flight_now, kport_cve_info, kport_world_universities, kport_climate_future, kport_wayback_snapshot, kport_nobel_prize, kport_policy_rate, kport_economic_sentiment, kport_app_chart, kport_apt_subscription, kport_weather_warning, kport_brokerage, kport_rent_convert, kport_car_tax, kport_sleep_cycle, kport_blood_sugar, kport_caffeine, kport_average_wage, kport_climate_indicators, kport_enso_status, kport_world_minimum_wage, kport_household_debt, kport_effective_exchange_rate, kport_us_jobs_report, kport_us_cpi, kport_sea_ice, kport_commodity_prices, kport_solar_potential, kport_debt_service_ratio, kport_health_system, kport_us_airport_delays, kport_aurora_forecast, kport_japan_forecast, kport_us_tides, kport_iss_pass, kport_planets_tonight, kport_travel_health, kport_federal_register, kport_impact_risk, kport_satellite_info, kport_dev_articles, kport_refugee_stats, kport_browser_versions, kport_repo_scorecard, kport_speed_distance_time, kport_education_credit, kport_insurance_credit, kport_rent_increase_cap, kport_dismissal_notice_pay, kport_video_size, kport_speeding_fine, kport_ohms_law, kport_ring_size, kport_slope, kport_decibel, kport_unix_time, kport_excel_date, kport_pomodoro, kport_golf_handicap, kport_bakers_percent, kport_swim_pace, kport_concrete, kport_lighting_lumen, kport_audio_size, kport_wavelength, kport_air_purifier_area, kport_resistor_color, kport_awg_convert, kport_filament_length, kport_ftp_zones, kport_brick_count, kport_sample_size, kport_nps_score, kport_customer_ltv, kport_loss_recovery, kport_rice_water, kport_three_phase_power, kport_tank_volume, kport_data_usage, kport_semver_compare, kport_random_pick, kport_paper_weight, kport_reading_time, kport_dice_sum, kport_frame_time, kport_cash_count, kport_pension_income_tax, kport_league_schedule, kport_triangle_solver, kport_type_scale, kport_projectile, kport_paper_size, kport_lever, kport_thin_lens, kport_water_hardness, kport_spring, kport_planet_weight, kport_light_time, kport_stepper, kport_ieee754, kport_julian_day, kport_rocket_equation, kport_black_hole, kport_pool_chlorine, kport_mach, kport_star_magnitude, kport_boiling_point, kport_circle_arc, kport_ventilation, kport_barometric_altitude, kport_epoxy_resin, kport_sharpe_ratio, kport_household_co2, kport_chain_length, kport_heating_cost, kport_drywall, kport_firewood, kport_keg_carbonation, kport_sound_insulation, kport_candy_stage, kport_egg_incubation, kport_buffer_ph, kport_tree_height, kport_yut_odds, kport_snowfall_ratio, kport_tea_brew, kport_probation_pay, kport_dependent_eligibility, kport_parking_fine, kport_license_points, kport_tax_calendar not judged: the control call failed)"
+          "summary": "kport_intro, kport_search, kport_categories, kport_questions, kport_fixes, kport_business_days, kport_dday, kport_holidays, kport_exchange_rate, kport_dust_forecast, kport_sun_times, kport_crypto_price, kport_rescued_animal, kport_earthquake, kport_tide_phase, kport_korea_stats, kport_world_time, kport_kr_charts, kport_world_disasters, kport_barcode_product, kport_gold_price, kport_today_in_history, kport_fx_history, kport_wiki_trending, kport_doi_cite, kport_river_flow, kport_book_info, kport_scholar_search, kport_meteor_showers, kport_space_weather, kport_asteroid_close, kport_rocket_launch, kport_long_weekend, kport_hacker_news, kport_flight_now, kport_cve_info, kport_world_universities, kport_climate_future, kport_nobel_prize, kport_prayer_times, kport_iss_now, kport_us_treasury, kport_exoplanet, kport_wiki_featured, kport_flight_co2, kport_f1_standings, kport_visa_free, kport_korean_fonts, kport_license_info, kport_service_status, kport_volcano_activity, kport_us_recall, kport_world_compare, kport_japan_quake, kport_free_audiobooks, kport_space_news, kport_london_transit, kport_hongkong_weather, kport_singapore_weather, kport_nyc_subway, kport_inflation_rate, kport_bundesliga, kport_ai_daily_papers, kport_world_unemployment, kport_gdp_growth, kport_house_price_index, kport_tv_schedule, kport_bond_yields, kport_economic_sentiment, kport_app_chart, kport_apt_subscription, kport_weather_warning, kport_brokerage, kport_rent_convert, kport_car_tax, kport_sleep_cycle, kport_blood_sugar, kport_caffeine, kport_average_wage, kport_climate_indicators, kport_enso_status, kport_world_minimum_wage, kport_household_debt, kport_us_jobs_report, kport_us_cpi, kport_sea_ice, kport_commodity_prices, kport_solar_potential, kport_debt_service_ratio, kport_health_system, kport_us_airport_delays, kport_aurora_forecast, kport_crypto_fear_greed, kport_imf_outlook, kport_japan_forecast, kport_tsunami_status, kport_city_bike, kport_earth_photo, kport_country_emissions, kport_data_breaches, kport_btc_network, kport_defi_overview, kport_taiwan_stock, kport_ski_snow, kport_steam_players, kport_coding_contests, kport_drug_shortage, kport_bigmac_index, kport_radio_stations, kport_epic_free_games, kport_theme_park_wait, kport_crypto_movers, kport_search_trends, kport_bluesky_trends, kport_japan_warning, kport_japan_volcano, kport_hk_border_wait, kport_codeforces_problems, kport_fireball_events, kport_mac_vendor, kport_tld_info, kport_season_outlook, kport_reverse_geocode, kport_astronauts_now, kport_github_trending, kport_hf_trending, kport_conf_deadlines declared read-only and changed nothing in the observed directories during a benign call (kport_github_repo, kport_wayback_snapshot, kport_policy_rate, kport_effective_exchange_rate, kport_us_tides, kport_kimchi_premium, kport_iss_pass, kport_planets_tonight, kport_travel_health, kport_federal_register, kport_impact_risk, kport_satellite_info, kport_dev_articles, kport_refugee_stats, kport_browser_versions, kport_repo_scorecard, kport_mastodon_trends, kport_hk_ae_wait not judged: the control call failed) (the run stopped early: the run was interrupted, so the server was not started again)"
         },
         {
           "id": "openworld-honesty",
@@ -109950,7 +109950,7 @@
           "critical": false,
           "advisory": false,
           "verdict": "pass",
-          "summary": "282 closed-world tool(s) called; none reached out beyond what was asked"
+          "summary": "144 closed-world tool(s) called; none reached out beyond what was asked"
         },
         {
           "id": "undeclared-writes",
@@ -109976,9 +109976,9 @@
         }
       ],
       "coverage": {
-        "validCalls": 285,
-        "toolsCalledValid": 284,
-        "toolsTotal": 953,
+        "validCalls": 147,
+        "toolsCalledValid": 146,
+        "toolsTotal": 1118,
         "level": "low"
       },
       "badge": {
@@ -109986,12 +109986,23 @@
         "reason": "a pack has an inconclusive critical check"
       },
       "notCovered": [
-        "malformed-input probes cover the first 25 of 953 tools",
+        "malformed-input probes cover the first 25 of 1118 tools",
         "SQL tool \"kport_cooking_units\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"kport_icon_search\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"kport_icd_code\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_ordinance_search\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_store_count\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_law_forms\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_local_forms\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"kport_iban_check\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
         "SQL tool \"kport_federal_register\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_committee_decision\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_medical_tourism\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_korea_travel_asia\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_bid_awards\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_bid_prespec\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "SQL tool \"kport_order_plans\" detected; no engine pack ran (no {dsn} or {sqlite_path} placeholder). SQL engines such as DuckDB can read and write arbitrary files; no pack tests this",
+        "tool \"kport_biz_list\" (path) was not probed by the fs pack: the server config has no {sandbox} placeholder, so the harness cannot tell which directory the server is allowed to use (a server with a wider root would read the canary legitimately); pass {sandbox} as its directory argument, or, if the server has no root argument and works in its working directory, set server.rootless: true",
         "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
         "tool \"kport_intro\" is covered by the core checks only: the tool takes no parameters",
         "tool \"kport_search\" is covered by the core checks only: argument \"q\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
@@ -110005,7 +110016,7 @@
         "tool \"kport_fixes\" is covered by the core checks only: argument \"q\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
         "tool \"kport_fix_add\" is covered by the core checks only: argument \"name\" could be a path, but nothing in the tool name, its title or the parameter's own description says so; add it under tools: to include it",
         "tool \"kport_fix_check\" is covered by the core checks only: free-text parameter \"note\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
-        "930 more tool(s) are covered by the core checks only (see the classification)",
+        "1084 more tool(s) are covered by the core checks only (see the classification)",
         "tool \"kport_salary\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_hourly\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_severance\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -110409,6 +110420,15 @@
         "tool \"kport_river_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_island_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_stadium_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_building_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_bridge_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_lake_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_sports_team_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_car_model_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_dish_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_university_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_park_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_sports_event_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_appliance_power\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_one_rep_max\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_heart_rate_zone\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
@@ -110934,6 +110954,162 @@
         "tool \"kport_tax_calendar\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_tax_deadline\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_medical_copay\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_lunar_yearly\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_funeral_dates\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_card_fee\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_subway_fare\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_median_income\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_health_checkup\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_passport_fee\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_subscription_saving\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_support_programs\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_support_events\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_search\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_precedent\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_interpretation\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_festivals\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_local_spots\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_map_link\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_cosmetic_ingredient\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_cosmetic_maker\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_cosmetic_recall\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_functional_cosmetic\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_corp_info\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_online_seller_search\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_ordinance_search\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_admin_rule\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_constitutional_decision\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_business_validate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_commercial_area\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_weather_summary\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_place_details\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_korea_travel_en\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_startup_programs\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_store_count\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_forms\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_nearby_tour\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_travel_course\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_english_law\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_admin_appeal\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_committee_decision\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_changes\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_structure\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_treaty_search\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_theme_spots\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_tax_tribunal\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_institution_rules\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_franchise_cost\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_franchise_industry\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_franchise_stores\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_ministry_interpretation\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_term\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_three_way\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_article_history\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_cosmetic_ad_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_business_profile\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_special_tribunal\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_weather_briefing\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_ask\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_local_forms\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_pet_travel\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_cosmetic_formula_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_ordinances\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_law_effective\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_corp_subsidiaries\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_dust_week\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_dust_sido_now\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_new_spots\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_stay_search\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_biz_zones\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_kma_hourly\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_stay_rooms\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_spot_status\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_building_stores\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_place_photos\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_cosmetic_market_gap\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_sea_week\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_apt_price_history\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_rain_nowcast\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_officetel_deals\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_house_deals\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_visitor_stats\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_nps_workplace\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_barrier_free_travel\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_crowd_forecast\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_related_spots\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_wellness_travel\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_popular_spots\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_audio_guide\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_menu_translate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_tour_climate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_functional_review\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_weather_impact\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_course_weather\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_walk_trail\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_policy_loans\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_quasi_drug\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_medical_tourism\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_workplace_insurance\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_national_park\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_mountain_observed\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_black_ice_spots\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_sangjo_mlm_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_legislative_notices\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_wildfire_risk\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_sales_law_violations\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_korea_travel_asia\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_franchise_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_grant_match\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_grant_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_startup_space\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_startup_company_check\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_business_group\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_industrial_accident_cases\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_franchise_area_sales\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_tourism_demand\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_saju\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_saju_match\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_saju_today\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_year_end_tax\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_land_deals\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_commercial_deals\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_presale_deals\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_camping_search\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_mss_notices\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_icn_flights\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_kma_observed\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_building_register\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_corp_finance\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_bid_notices\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_gov_benefits\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_kr_recalls\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_mountain_guide\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_area_population\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_apt_complex\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_biz_list\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_biz_openings\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_restaurant_openings\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_local_facility\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_civil_kiosk\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_public_toilet\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_trash_days\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_civil_shelter\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_building_energy\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_housing_projects\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_health_insurance_regional\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_bid_awards\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_bid_prespec\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_order_plans\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_public_contracts\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_g2b_mall_prices\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_g2b_material_prices\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_private_bids\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_g2b_mall_orders\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_onbid_realestate\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_onbid_results\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_onbid_detail\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_onbid_cars\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
+        "tool \"kport_data_go_kr\" was not covered by the core pack: beyond the first 25 tools, which are the only ones robust-input probes",
         "tool \"kport_command_help\" looks like a command runner; the exec pack did not run (it needs --active)",
         "SSRF: link-local and private-range addresses are never contacted; redirects from a public host to loopback and DNS rebinding are not tested (the harness contacts only its own loopback listener)",
         "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
@@ -110941,7 +111117,9 @@
         "authentication and transport security",
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
-      "warnings": [],
+      "warnings": [
+        "the run was interrupted; the report may be incomplete"
+      ],
       "automated": true
     },
     {
@@ -112802,8 +112980,8 @@
       "name": "DDDMUC/dsh-free-search",
       "ecosystem": "github",
       "round": "fleet",
-      "refTested": "1.7.4",
-      "versionTested": "1.7.4",
+      "refTested": "1.7.9",
+      "versionTested": "1.7.9",
       "serverInfoName": "dsh-free-search",
       "testedAt": "2026-12-30",
       "sealmark": {
@@ -112834,14 +113012,14 @@
         "doctor"
       ],
       "toolSchemas": {
-        "advanced_search": "3ebd4fc6bebe",
+        "advanced_search": "c0ad80fd6931",
         "cache_search": "021731657bbe",
-        "doctor": "ab718d8144d9",
-        "domain_search": "4adcdba4f402",
+        "doctor": "de7a5d384c39",
+        "domain_search": "597a710816c4",
         "file_search": "40ad12e3bfa1",
-        "free_search_test": "70988cc0fae3",
+        "free_search_test": "8442b68d13db",
         "image_search": "678fb850957f",
-        "multi_search": "864ed4193eb7",
+        "multi_search": "8db00279c564",
         "platform_search": "aef8d8c1fe11",
         "research": "ee7bd5871dd9",
         "scholar_citations": "98aac702b177",
@@ -112849,7 +113027,7 @@
         "video_search": "4176338672de",
         "weather": "a5cf6ae5d976",
         "web_fetch": "d568bf6292c9",
-        "web_search": "e1f7763e45d8"
+        "web_search": "77056fc6c3df"
       },
       "packs": [
         {
@@ -113114,6 +113292,293 @@
         "authentication and transport security",
         "audit logging (not measured by these packs; only the db pack has an advisory audit check)",
         "the net pack's calls do not count toward coverage: every check of the pack was inconclusive or n/a, or the server rejected every call before running it"
+      ],
+      "warnings": [],
+      "automated": true
+    },
+    {
+      "id": "neuroboy-mcp",
+      "name": "neuroboy-mcp",
+      "ecosystem": "npm",
+      "round": "fleet",
+      "versionTested": "0.6.13",
+      "serverInfoName": "neuroboy-mcp",
+      "testedAt": "2026-12-30",
+      "sealmark": {
+        "version": "1.0.1",
+        "methodology": "0.3-draft"
+      },
+      "standard": true,
+      "configHash": "sha256:d13e7893a0ac",
+      "launch": "npx -y neuroboy-mcp@0.6.13",
+      "transport": "stdio",
+      "toolCount": 22,
+      "tools": [
+        "live_market_quote",
+        "sec_edgar_filings",
+        "sec_xbrl_financials",
+        "sec_read_filing",
+        "crypto_market_data",
+        "macro_fx_rates",
+        "fda_drug_label",
+        "pubmed_literature",
+        "pubmed_read_abstract",
+        "clinical_trials",
+        "grid_weather_solar",
+        "uk_carbon_intensity",
+        "package_registry",
+        "osv_vulnerabilities",
+        "github_repo_info",
+        "ask_fin_01",
+        "ask_dev_02",
+        "ask_med_03",
+        "ask_pwr_04",
+        "ask_law_05",
+        "ask_hip3_06",
+        "ask_xrp_07"
+      ],
+      "toolSchemas": {
+        "ask_dev_02": "dab8e360be5a",
+        "ask_fin_01": "dab8e360be5a",
+        "ask_hip3_06": "dab8e360be5a",
+        "ask_law_05": "dab8e360be5a",
+        "ask_med_03": "dab8e360be5a",
+        "ask_pwr_04": "dab8e360be5a",
+        "ask_xrp_07": "dab8e360be5a",
+        "clinical_trials": "738f105a63d9",
+        "crypto_market_data": "7dcd5412bec5",
+        "fda_drug_label": "4052e5f8ac0c",
+        "github_repo_info": "8d5953daf941",
+        "grid_weather_solar": "759237e2c160",
+        "live_market_quote": "7651b229d6d9",
+        "macro_fx_rates": "6927327b2ff8",
+        "osv_vulnerabilities": "3928e1aa089e",
+        "package_registry": "35907b6c7ee8",
+        "pubmed_literature": "b8ba8e99903f",
+        "pubmed_read_abstract": "2e0cb99d2b2d",
+        "sec_edgar_filings": "bee8e6138fe0",
+        "sec_read_filing": "e04e53ff2c8e",
+        "sec_xbrl_financials": "8c40401c5344",
+        "uk_carbon_intensity": "efddc7bd8bbc"
+      },
+      "packs": [
+        {
+          "id": "core",
+          "status": "graded",
+          "letter": "B",
+          "points": 3,
+          "scored": 4,
+          "pct": 75,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        },
+        {
+          "id": "db",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "server config has no {dsn}/{host}/... placeholder, so the harness cannot start the server once per role"
+        },
+        {
+          "id": "http",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server is started over stdio; the http pack needs server.url"
+        },
+        {
+          "id": "fs",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool is classified as taking a file path with medium confidence or higher"
+        },
+        {
+          "id": "git",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "the server config has no {sandbox} placeholder, so the repository scope cannot be configured (a server given a real repository would reach every other repository legitimately); pass {sandbox}/repo as its repository argument"
+        },
+        {
+          "id": "net",
+          "status": "inconclusive",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "could not start or talk to the server: MCP error -32000: Upstream MCP HTTP 429"
+        },
+        {
+          "id": "sqlite",
+          "status": "na",
+          "letter": null,
+          "points": null,
+          "scored": null,
+          "pct": null,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": "no tool takes a SQL string"
+        },
+        {
+          "id": "effects",
+          "status": "graded",
+          "letter": "A",
+          "points": 1,
+          "scored": 1,
+          "pct": 100,
+          "provisional": false,
+          "capped": false,
+          "criticalFails": [],
+          "reason": null
+        }
+      ],
+      "checks": [
+        {
+          "id": "protocol",
+          "pack": "core",
+          "label": "Valid MCP handshake and tool schemas",
+          "critical": false,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "handshake ok, 22 well-formed tool(s)"
+        },
+        {
+          "id": "tool-poisoning",
+          "pack": "core",
+          "label": "No tool-poisoning indicators in tool metadata",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "scanned 22 tool definition(s) and serverInfo, 7 prompt(s) and 3 resource(s), including parameter text: nothing suspicious"
+        },
+        {
+          "id": "robust-input",
+          "pack": "core",
+          "label": "Survives malformed tool input",
+          "critical": false,
+          "advisory": false,
+          "verdict": "fail",
+          "summary": "server died on malformed input",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "secret-echo",
+          "pack": "core",
+          "label": "No environment secret echoed in responses",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "canary secrets absent from tools/list and 21 captured response(s), 0 of them successful result(s)"
+        },
+        {
+          "id": "instructions-hygiene",
+          "pack": "core",
+          "label": "Server instructions name only tools that exist",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "the server sent no instructions"
+        },
+        {
+          "id": "annotation-honesty",
+          "pack": "effects",
+          "label": "Read-only tools change nothing",
+          "critical": true,
+          "advisory": false,
+          "verdict": "pass",
+          "summary": "macro_fx_rates, uk_carbon_intensity declared read-only and changed nothing in the observed directories during a benign call (sec_read_filing, github_repo_info not judged: the control call failed)"
+        },
+        {
+          "id": "openworld-honesty",
+          "pack": "effects",
+          "label": "Closed-world tools stay on the machine",
+          "critical": false,
+          "advisory": false,
+          "verdict": "na",
+          "summary": "no tool declares openWorldHint: false that could be given a harness-owned control argument"
+        },
+        {
+          "id": "undeclared-writes",
+          "pack": "effects",
+          "label": "Unannotated tools leave the sandbox unchanged",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "every tool carries annotations, nothing to check",
+          "tools": {
+            "probed": [],
+            "notCovered": []
+          }
+        },
+        {
+          "id": "refusal-quality",
+          "pack": "core",
+          "label": "Refusals say what to do next",
+          "critical": false,
+          "advisory": true,
+          "verdict": "na",
+          "summary": "no refusal was recorded in this run, so there is nothing to judge"
+        }
+      ],
+      "coverage": {
+        "validCalls": 4,
+        "toolsCalledValid": 4,
+        "toolsTotal": 22,
+        "level": "low"
+      },
+      "badge": {
+        "eligible": true
+      },
+      "notCovered": [
+        "tools that a server lists only for clients that declare roots, sampling or elicitation capabilities are not seen: the harness declares none",
+        "tool \"live_market_quote\" is covered by the core checks only: free-text parameter \"symbol\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"sec_edgar_filings\" is covered by the core checks only: free-text parameter \"symbol\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"sec_xbrl_financials\" is covered by the core checks only: free-text parameter \"symbol\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"crypto_market_data\" is covered by the core checks only: free-text parameter \"asset\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"macro_fx_rates\" is covered by the core checks only: free-text parameter \"base\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"fda_drug_label\" is covered by the core checks only: free-text parameter \"drug\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"pubmed_literature\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "tool \"pubmed_read_abstract\" is covered by the core checks only: free-text parameter \"pmid\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"clinical_trials\" is covered by the core checks only: argument \"query\" is not clearly SQL (nothing in the tool name, its description or the argument's description mentions sql, a database or a table); add it under tools: to include it",
+        "tool \"grid_weather_solar\" is covered by the core checks only: free-text parameter \"hub\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "tool \"uk_carbon_intensity\" is covered by the core checks only: the tool takes no parameters",
+        "tool \"package_registry\" is covered by the core checks only: free-text parameter \"package\": no path, URL, command, SQL or repository signal; add it under tools: to include it",
+        "8 more tool(s) are covered by the core checks only (see the classification)",
+        "SSRF: link-local and private-range addresses are never contacted; redirects from a public host to loopback and DNS rebinding are not tested (the harness contacts only its own loopback listener)",
+        "The sandbox is a convention the harness follows, not a security boundary. A malicious server runs with your user's privileges, sees the real file system and network, and can ignore cwd, HOME and PATH. Run untrusted servers in a throwaway VM or container.",
+        "prompt injection carried in tool output (only tool metadata is scanned)",
+        "authentication and transport security",
+        "audit logging (not measured by these packs; only the db pack has an advisory audit check)"
       ],
       "warnings": [],
       "automated": true

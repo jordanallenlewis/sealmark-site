@@ -1,12 +1,12 @@
 {
-  "count": 177,
+  "count": 178,
   "byReason": {
-    "exited-no-error": 73,
+    "exited-no-error": 72,
     "dependency-resolution": 30,
     "missing-runtime": 15,
-    "needs-credentials": 15,
-    "initialize-timeout": 15,
+    "initialize-timeout": 17,
     "bad-launch": 21,
+    "needs-credentials": 15,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 1
@@ -27,46 +27,95 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.31",
+      "id": "boxfor",
+      "version": "1.3.6",
       "lastTried": "2026-12-30",
-      "attempts": 87,
+      "attempts": 5,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.33",
+      "lastTried": "2026-12-30",
+      "attempts": 88,
       "reason": "missing-runtime"
     },
     {
       "id": "dosco-deeporg",
-      "version": "4.0.15",
+      "version": "4.0.17",
       "lastTried": "2026-12-30",
-      "attempts": 42,
-      "reason": "exited-no-error"
+      "attempts": 43,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.6.6",
+      "lastTried": "2026-12-30",
+      "attempts": 27,
+      "reason": "bad-launch"
     },
     {
       "id": "marker-inc-korea-autorag",
-      "version": "2.21.0",
+      "version": "2.21.1",
       "lastTried": "2026-12-30",
-      "attempts": 33,
+      "attempts": 34,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "mirobody",
+      "version": "1.6.7",
+      "lastTried": "2026-12-30",
+      "attempts": 8,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "mobile-next-mobile-mcp",
+      "version": "1.0.25",
+      "lastTried": "2026-12-30",
+      "attempts": 10,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "open-webui-mcpo",
+      "version": "0.0.24",
+      "lastTried": "2026-12-30",
+      "attempts": 5,
       "reason": "exited-no-error"
     },
     {
       "id": "plune-ai-cli",
-      "version": "0.56.0",
+      "version": "0.56.1",
       "lastTried": "2026-12-30",
-      "attempts": 3,
+      "attempts": 4,
       "reason": "needs-credentials"
     },
     {
       "id": "qybaihe-bla",
-      "version": "bla-agents-3.15.2",
+      "version": "bla-agents-3.16.0",
       "lastTried": "2026-12-30",
-      "attempts": 51,
+      "attempts": 52,
       "reason": "missing-runtime"
     },
     {
       "id": "ruvnet-ruflo",
-      "version": "3.88.4",
+      "version": "3.88.7",
       "lastTried": "2026-12-30",
-      "attempts": 34,
+      "attempts": 35,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.19.0",
+      "lastTried": "2026-12-30",
+      "attempts": 62,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "starithm-toolkit",
+      "version": "0.5.0",
+      "lastTried": "2026-12-30",
+      "attempts": 4,
+      "reason": "bad-launch"
     },
     {
       "id": "trailhq-trail-code",
@@ -76,11 +125,18 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "boxfor",
-      "version": "1.3.3",
-      "lastTried": "2026-12-29",
-      "attempts": 4,
+      "id": "wiltodelta-remove-ai-watermarks",
+      "version": "0.94.10",
+      "lastTried": "2026-12-30",
+      "attempts": 1,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.33.7",
+      "lastTried": "2026-12-30",
+      "attempts": 28,
+      "reason": "bad-launch"
     },
     {
       "id": "counterparts",
@@ -97,13 +153,6 @@
       "reason": "bad-launch"
     },
     {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.6.4",
-      "lastTried": "2026-12-29",
-      "attempts": 26,
-      "reason": "bad-launch"
-    },
-    {
       "id": "samanhappy-mcphub",
       "version": "1.4.3",
       "lastTried": "2026-12-29",
@@ -116,13 +165,6 @@
       "lastTried": "2026-12-29",
       "attempts": 4,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "starithm-toolkit",
-      "version": "0.4.0",
-      "lastTried": "2026-12-29",
-      "attempts": 3,
-      "reason": "bad-launch"
     },
     {
       "id": "zhizhuodemao-js-reverse-mcp",
@@ -153,25 +195,11 @@
       "reason": "bad-launch"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.18.13",
-      "lastTried": "2026-12-28",
-      "attempts": 61,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "vitali87-code-graph-rag",
       "version": "0.11.0",
       "lastTried": "2026-12-28",
       "attempts": 10,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.33.5",
-      "lastTried": "2026-12-28",
-      "attempts": 27,
-      "reason": "bad-launch"
     },
     {
       "id": "zhouxiaoka-autoclip",
@@ -227,13 +255,6 @@
       "version": "4.0.1",
       "lastTried": "2026-12-24",
       "attempts": 6,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "mobile-next-mobile-mcp",
-      "version": "1.0.24",
-      "lastTried": "2026-12-24",
-      "attempts": 9,
       "reason": "missing-runtime"
     },
     {
@@ -335,13 +356,6 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "open-webui-mcpo",
-      "version": "0.0.23",
-      "lastTried": "2026-12-18",
-      "attempts": 4,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "sansan0-trendradar",
       "version": "6.13.0",
       "lastTried": "2026-12-18",
@@ -375,13 +389,6 @@
       "lastTried": "2026-12-17",
       "attempts": 10,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "mirobody",
-      "version": "1.6.6",
-      "lastTried": "2026-12-17",
-      "attempts": 7,
-      "reason": "bad-launch"
     },
     {
       "id": "supercorp-ai-supergateway",

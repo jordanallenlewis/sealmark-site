@@ -1906,5 +1906,11 @@
     "name": "DDDMUC/dsh-free-search",
     "ecosystem": "github",
     "launch": "npx -y --package github:DDDMUC/dsh-free-search dsh-free-search-mcp"
+  },
+  {
+    "id": "neuroboy-mcp",
+    "name": "neuroboy-mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y neuroboy-mcp@0.6.13"
   }
 ]
