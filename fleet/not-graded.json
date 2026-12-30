@@ -1,12 +1,12 @@
 {
   "count": 177,
   "byReason": {
-    "exited-no-error": 72,
-    "missing-runtime": 15,
-    "bad-launch": 21,
-    "initialize-timeout": 16,
+    "exited-no-error": 73,
     "dependency-resolution": 30,
+    "missing-runtime": 15,
     "needs-credentials": 15,
+    "initialize-timeout": 15,
+    "bad-launch": 21,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 1
@@ -14,10 +14,66 @@
   "servers": [
     {
       "id": "arxhr007-aliens-eye",
-      "version": "2.16.0",
-      "lastTried": "2026-12-29",
-      "attempts": 6,
+      "version": "2.18.0",
+      "lastTried": "2026-12-30",
+      "attempts": 7,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "bourdon",
+      "version": "0.32.12",
+      "lastTried": "2026-12-30",
+      "attempts": 10,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.31",
+      "lastTried": "2026-12-30",
+      "attempts": 87,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "4.0.15",
+      "lastTried": "2026-12-30",
+      "attempts": 42,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "marker-inc-korea-autorag",
+      "version": "2.21.0",
+      "lastTried": "2026-12-30",
+      "attempts": 33,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "plune-ai-cli",
+      "version": "0.56.0",
+      "lastTried": "2026-12-30",
+      "attempts": 3,
+      "reason": "needs-credentials"
+    },
+    {
+      "id": "qybaihe-bla",
+      "version": "bla-agents-3.15.2",
+      "lastTried": "2026-12-30",
+      "attempts": 51,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.88.4",
+      "lastTried": "2026-12-30",
+      "attempts": 34,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "trailhq-trail-code",
+      "version": "0.34.1",
+      "lastTried": "2026-12-30",
+      "attempts": 4,
+      "reason": "initialize-timeout"
     },
     {
       "id": "boxfor",
@@ -25,13 +81,6 @@
       "lastTried": "2026-12-29",
       "attempts": 4,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.30",
-      "lastTried": "2026-12-29",
-      "attempts": 86,
-      "reason": "missing-runtime"
     },
     {
       "id": "counterparts",
@@ -48,39 +97,11 @@
       "reason": "bad-launch"
     },
     {
-      "id": "dosco-deeporg",
-      "version": "4.0.13",
-      "lastTried": "2026-12-29",
-      "attempts": 41,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "haris-musa-excel-mcp-server",
       "version": "2.6.4",
       "lastTried": "2026-12-29",
       "attempts": 26,
       "reason": "bad-launch"
-    },
-    {
-      "id": "marker-inc-korea-autorag",
-      "version": "extensions-registry",
-      "lastTried": "2026-12-29",
-      "attempts": 32,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "qybaihe-bla",
-      "version": "bla-agents-3.15.1",
-      "lastTried": "2026-12-29",
-      "attempts": 50,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "ruvnet-ruflo",
-      "version": "3.88.2",
-      "lastTried": "2026-12-29",
-      "attempts": 33,
-      "reason": "initialize-timeout"
     },
     {
       "id": "samanhappy-mcphub",
@@ -102,13 +123,6 @@
       "lastTried": "2026-12-29",
       "attempts": 3,
       "reason": "bad-launch"
-    },
-    {
-      "id": "trailhq-trail-code",
-      "version": "0.34.0",
-      "lastTried": "2026-12-29",
-      "attempts": 3,
-      "reason": "initialize-timeout"
     },
     {
       "id": "zhizhuodemao-js-reverse-mcp",
@@ -172,20 +186,6 @@
       "lastTried": "2026-12-27",
       "attempts": 1,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "plune-ai-cli",
-      "version": "0.55.1",
-      "lastTried": "2026-12-26",
-      "attempts": 2,
-      "reason": "needs-credentials"
-    },
-    {
-      "id": "bourdon",
-      "version": "0.32.10",
-      "lastTried": "2026-12-25",
-      "attempts": 9,
-      "reason": "dependency-resolution"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
