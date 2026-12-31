@@ -1,17 +1,73 @@
 {
   "count": 178,
   "byReason": {
-    "exited-no-error": 72,
-    "dependency-resolution": 30,
     "missing-runtime": 15,
     "initialize-timeout": 17,
+    "exited-no-error": 72,
     "bad-launch": 21,
+    "dependency-resolution": 30,
     "needs-credentials": 15,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 1
   },
   "servers": [
+    {
+      "id": "chrisryugj-kordoc",
+      "version": "4.26.35",
+      "lastTried": "2026-12-31",
+      "attempts": 89,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "chrisryugj-korean-law-mcp",
+      "version": "4.15.76",
+      "lastTried": "2026-12-31",
+      "attempts": 32,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "dosco-deeporg",
+      "version": "4.0.20",
+      "lastTried": "2026-12-31",
+      "attempts": 44,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "evalstate-fast-agent",
+      "version": "0.11.10",
+      "lastTried": "2026-12-31",
+      "attempts": 11,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.19.1",
+      "lastTried": "2026-12-31",
+      "attempts": 63,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "trailhq-trail-code",
+      "version": "0.35.2",
+      "lastTried": "2026-12-31",
+      "attempts": 5,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "wiltodelta-remove-ai-watermarks",
+      "version": "0.94.11",
+      "lastTried": "2026-12-31",
+      "attempts": 2,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.34.0",
+      "lastTried": "2026-12-31",
+      "attempts": 29,
+      "reason": "bad-launch"
+    },
     {
       "id": "arxhr007-aliens-eye",
       "version": "2.18.0",
@@ -32,20 +88,6 @@
       "lastTried": "2026-12-30",
       "attempts": 5,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "chrisryugj-kordoc",
-      "version": "4.26.33",
-      "lastTried": "2026-12-30",
-      "attempts": 88,
-      "reason": "missing-runtime"
-    },
-    {
-      "id": "dosco-deeporg",
-      "version": "4.0.17",
-      "lastTried": "2026-12-30",
-      "attempts": 43,
-      "reason": "initialize-timeout"
     },
     {
       "id": "haris-musa-excel-mcp-server",
@@ -104,38 +146,10 @@
       "reason": "initialize-timeout"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.19.0",
-      "lastTried": "2026-12-30",
-      "attempts": 62,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "starithm-toolkit",
       "version": "0.5.0",
       "lastTried": "2026-12-30",
       "attempts": 4,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "trailhq-trail-code",
-      "version": "0.34.1",
-      "lastTried": "2026-12-30",
-      "attempts": 4,
-      "reason": "initialize-timeout"
-    },
-    {
-      "id": "wiltodelta-remove-ai-watermarks",
-      "version": "0.94.10",
-      "lastTried": "2026-12-30",
-      "attempts": 1,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.33.7",
-      "lastTried": "2026-12-30",
-      "attempts": 28,
       "reason": "bad-launch"
     },
     {
@@ -214,13 +228,6 @@
       "lastTried": "2026-12-27",
       "attempts": 1,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "chrisryugj-korean-law-mcp",
-      "version": "4.15.75",
-      "lastTried": "2026-12-25",
-      "attempts": 31,
-      "reason": "missing-runtime"
     },
     {
       "id": "evil0ctal-douyin-tiktok-download-api",
@@ -325,13 +332,6 @@
       "version": "5.2.0",
       "lastTried": "2026-12-21",
       "attempts": 9,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "evalstate-fast-agent",
-      "version": "0.11.0",
-      "lastTried": "2026-12-21",
-      "attempts": 10,
       "reason": "exited-no-error"
     },
     {
