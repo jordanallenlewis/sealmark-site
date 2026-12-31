@@ -1912,5 +1912,11 @@
     "name": "neuroboy-mcp",
     "ecosystem": "npm",
     "launch": "npx -y neuroboy-mcp@0.6.13"
+  },
+  {
+    "id": "headrace-mcp",
+    "name": "@headrace/mcp",
+    "ecosystem": "npm",
+    "launch": "npx -y @headrace/mcp@0.1.0"
   }
 ]

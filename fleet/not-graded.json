@@ -1,10 +1,10 @@
 {
-  "count": 178,
+  "count": 179,
   "byReason": {
     "missing-runtime": 15,
-    "initialize-timeout": 17,
     "exited-no-error": 72,
-    "bad-launch": 21,
+    "initialize-timeout": 17,
+    "bad-launch": 22,
     "dependency-resolution": 30,
     "needs-credentials": 15,
     "not-mcp-server": 3,
@@ -14,9 +14,9 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.35",
+      "version": "4.26.36",
       "lastTried": "2026-12-31",
-      "attempts": 89,
+      "attempts": 90,
       "reason": "missing-runtime"
     },
     {
@@ -27,6 +27,13 @@
       "reason": "missing-runtime"
     },
     {
+      "id": "counterparts",
+      "version": "0.4.17",
+      "lastTried": "2026-12-31",
+      "attempts": 4,
+      "reason": "exited-no-error"
+    },
+    {
       "id": "dosco-deeporg",
       "version": "4.0.20",
       "lastTried": "2026-12-31",
@@ -34,11 +41,39 @@
       "reason": "initialize-timeout"
     },
     {
+      "id": "el4cteo-fast-anything",
+      "version": "4.5.0",
+      "lastTried": "2026-12-31",
+      "attempts": 7,
+      "reason": "missing-runtime"
+    },
+    {
       "id": "evalstate-fast-agent",
       "version": "0.11.10",
       "lastTried": "2026-12-31",
       "attempts": 11,
       "reason": "exited-no-error"
+    },
+    {
+      "id": "knockoutez-wigolo",
+      "version": "0.4.1",
+      "lastTried": "2026-12-31",
+      "attempts": 8,
+      "reason": "missing-runtime"
+    },
+    {
+      "id": "open-webui-mcpo",
+      "version": "0.0.25",
+      "lastTried": "2026-12-31",
+      "attempts": 6,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.88.11",
+      "lastTried": "2026-12-31",
+      "attempts": 36,
+      "reason": "initialize-timeout"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
@@ -49,9 +84,9 @@
     },
     {
       "id": "trailhq-trail-code",
-      "version": "0.35.2",
+      "version": "0.35.3",
       "lastTried": "2026-12-31",
-      "attempts": 5,
+      "attempts": 6,
       "reason": "initialize-timeout"
     },
     {
@@ -63,9 +98,23 @@
     },
     {
       "id": "xbrlkit",
-      "version": "0.34.0",
+      "version": "0.34.1",
       "lastTried": "2026-12-31",
-      "attempts": 29,
+      "attempts": 30,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "yushui2022-moltskin-browser",
+      "version": "1.0.22",
+      "lastTried": "2026-12-31",
+      "attempts": 1,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "zhouxiaoka-autoclip",
+      "version": "1.8.5",
+      "lastTried": "2026-12-31",
+      "attempts": 24,
       "reason": "bad-launch"
     },
     {
@@ -118,13 +167,6 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "open-webui-mcpo",
-      "version": "0.0.24",
-      "lastTried": "2026-12-30",
-      "attempts": 5,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "plune-ai-cli",
       "version": "0.56.1",
       "lastTried": "2026-12-30",
@@ -139,25 +181,11 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.88.7",
-      "lastTried": "2026-12-30",
-      "attempts": 35,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "starithm-toolkit",
       "version": "0.5.0",
       "lastTried": "2026-12-30",
       "attempts": 4,
       "reason": "bad-launch"
-    },
-    {
-      "id": "counterparts",
-      "version": "0.4.14",
-      "lastTried": "2026-12-29",
-      "attempts": 3,
-      "reason": "exited-no-error"
     },
     {
       "id": "deedy5-ddgs",
@@ -216,13 +244,6 @@
       "reason": "dependency-resolution"
     },
     {
-      "id": "zhouxiaoka-autoclip",
-      "version": "1.8.4",
-      "lastTried": "2026-12-28",
-      "attempts": 23,
-      "reason": "bad-launch"
-    },
-    {
       "id": "feder-cr-jobs-applier-ai-agent",
       "version": "jobs-latest",
       "lastTried": "2026-12-27",
@@ -256,13 +277,6 @@
       "lastTried": "2026-12-25",
       "attempts": 5,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "el4cteo-fast-anything",
-      "version": "4.0.1",
-      "lastTried": "2026-12-24",
-      "attempts": 6,
-      "reason": "missing-runtime"
     },
     {
       "id": "monkeytestai-monkeytester",
@@ -431,13 +445,6 @@
       "lastTried": "2026-12-14",
       "attempts": 1,
       "reason": "dependency-resolution"
-    },
-    {
-      "id": "knockoutez-wigolo",
-      "version": "0.4.0",
-      "lastTried": "2026-12-14",
-      "attempts": 7,
-      "reason": "missing-runtime"
     },
     {
       "id": "d4vinci-scrapling",

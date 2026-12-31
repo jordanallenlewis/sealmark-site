@@ -27,9 +27,9 @@ None.
 
 ## Where every graded server stands (2026-12-31)
 
-349 graded servers: 0 sent or drafted this run, 31 held for private handling, 35 waiting, 283 skipped.
+350 graded servers: 0 sent or drafted this run, 31 held for private handling, 35 waiting, 284 skipped.
 
-Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (1 in the last 24 hours), 30 per week (1 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
+Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (1 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
 Private security reports (GitHub private vulnerability reporting, never public): 2 sent in all; 24 repositories are held for them. Counts only.
 
@@ -48,7 +48,7 @@ Of 24 held repositories: 4 have private vulnerability reporting, 13 have none (l
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 164 |
+| nothing to fix (an A, or no check to name) | 165 |
 | no GitHub repository | 43 |
 | no tool reached (hygiene-only) | 42 |
 | already got its one issue | 13 |
