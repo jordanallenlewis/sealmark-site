@@ -2,8 +2,8 @@
   "count": 179,
   "byReason": {
     "missing-runtime": 15,
-    "exited-no-error": 72,
     "initialize-timeout": 17,
+    "exited-no-error": 72,
     "bad-launch": 22,
     "dependency-resolution": 30,
     "needs-credentials": 15,
@@ -14,10 +14,17 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.36",
-      "lastTried": "2026-12-31",
-      "attempts": 90,
+      "version": "4.26.39",
+      "lastTried": "2027-01-01",
+      "attempts": 91,
       "reason": "missing-runtime"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.88.18",
+      "lastTried": "2027-01-01",
+      "attempts": 37,
+      "reason": "initialize-timeout"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -67,13 +74,6 @@
       "lastTried": "2026-12-31",
       "attempts": 6,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "ruvnet-ruflo",
-      "version": "3.88.11",
-      "lastTried": "2026-12-31",
-      "attempts": 36,
-      "reason": "initialize-timeout"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
