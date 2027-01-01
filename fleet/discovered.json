@@ -1918,5 +1918,11 @@
     "name": "@headrace/mcp",
     "ecosystem": "npm",
     "launch": "npx -y @headrace/mcp@0.1.0"
+  },
+  {
+    "id": "mocopo-cli",
+    "name": "@mocopo/cli",
+    "ecosystem": "npm",
+    "launch": "npx -y @mocopo/cli@0.9.0 mcp-serve"
   }
 ]

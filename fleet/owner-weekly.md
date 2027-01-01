@@ -27,7 +27,7 @@ None.
 
 ## Where every graded server stands (2027-01-01)
 
-350 graded servers: 0 sent or drafted this run, 31 held for private handling, 36 waiting, 283 skipped.
+351 graded servers: 0 sent or drafted this run, 31 held for private handling, 38 waiting, 282 skipped.
 
 Sending: open: up to 2 this run. Caps: 2 per run, 6 per day (0 in the last 24 hours), 30 per week (1 in the last 7 days), at least 30 minutes between notices, one notice per owner per 7 days, one issue per repository ever.
 
@@ -40,19 +40,19 @@ Of 24 held repositories: 4 have private vulnerability reporting, 13 have none (l
 | Reason | Servers |
 |---|---|
 | weak signals only | 25 |
-| graded once; waits for a repeat run | 5 |
-| stale grade or failed re-test | 4 |
+| graded once; waits for a repeat run | 6 |
+| stale grade or failed re-test | 5 |
 | flaky across repeat runs | 2 |
 
 ### Skipped (until something changes)
 
 | Reason | Servers |
 |---|---|
-| nothing to fix (an A, or no check to name) | 164 |
-| no GitHub repository | 43 |
+| nothing to fix (an A, or no check to name) | 163 |
+| no GitHub repository | 44 |
 | no tool reached (hygiene-only) | 42 |
 | already got its one issue | 13 |
-| repository not found | 7 |
+| repository not found | 6 |
 | package in a subfolder of a larger repository | 4 |
 | launch line not reproducible as written | 3 |
 | root package is not the one tested | 3 |

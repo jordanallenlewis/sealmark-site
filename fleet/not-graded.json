@@ -1,10 +1,10 @@
 {
-  "count": 179,
+  "count": 178,
   "byReason": {
-    "missing-runtime": 15,
-    "initialize-timeout": 17,
+    "missing-runtime": 14,
     "exited-no-error": 72,
     "bad-launch": 22,
+    "initialize-timeout": 17,
     "dependency-resolution": 30,
     "needs-credentials": 15,
     "not-mcp-server": 3,
@@ -14,17 +14,52 @@
   "servers": [
     {
       "id": "chrisryugj-kordoc",
-      "version": "4.26.39",
+      "version": "4.26.42",
       "lastTried": "2027-01-01",
-      "attempts": 91,
+      "attempts": 92,
       "reason": "missing-runtime"
     },
     {
-      "id": "ruvnet-ruflo",
-      "version": "3.88.18",
+      "id": "counterparts",
+      "version": "0.4.18",
       "lastTried": "2027-01-01",
-      "attempts": 37,
+      "attempts": 5,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "el4cteo-fast-anything",
+      "version": "4.5.1",
+      "lastTried": "2027-01-01",
+      "attempts": 8,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "haris-musa-excel-mcp-server",
+      "version": "2.6.7",
+      "lastTried": "2027-01-01",
+      "attempts": 28,
+      "reason": "bad-launch"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.88.26",
+      "lastTried": "2027-01-01",
+      "attempts": 38,
       "reason": "initialize-timeout"
+    },
+    {
+      "id": "samuelgursky-davinci-resolve-mcp",
+      "version": "11.19.3",
+      "lastTried": "2027-01-01",
+      "attempts": 64,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "yushui2022-moltskin-browser",
+      "version": "1.0.23",
+      "lastTried": "2027-01-01",
+      "attempts": 2,
+      "reason": "bad-launch"
     },
     {
       "id": "chrisryugj-korean-law-mcp",
@@ -34,25 +69,11 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "counterparts",
-      "version": "0.4.17",
-      "lastTried": "2026-12-31",
-      "attempts": 4,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "dosco-deeporg",
       "version": "4.0.20",
       "lastTried": "2026-12-31",
       "attempts": 44,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "el4cteo-fast-anything",
-      "version": "4.5.0",
-      "lastTried": "2026-12-31",
-      "attempts": 7,
-      "reason": "missing-runtime"
     },
     {
       "id": "evalstate-fast-agent",
@@ -76,13 +97,6 @@
       "reason": "exited-no-error"
     },
     {
-      "id": "samuelgursky-davinci-resolve-mcp",
-      "version": "11.19.1",
-      "lastTried": "2026-12-31",
-      "attempts": 63,
-      "reason": "initialize-timeout"
-    },
-    {
       "id": "trailhq-trail-code",
       "version": "0.35.3",
       "lastTried": "2026-12-31",
@@ -101,13 +115,6 @@
       "version": "0.34.1",
       "lastTried": "2026-12-31",
       "attempts": 30,
-      "reason": "bad-launch"
-    },
-    {
-      "id": "yushui2022-moltskin-browser",
-      "version": "1.0.22",
-      "lastTried": "2026-12-31",
-      "attempts": 1,
       "reason": "bad-launch"
     },
     {
@@ -137,13 +144,6 @@
       "lastTried": "2026-12-30",
       "attempts": 5,
       "reason": "exited-no-error"
-    },
-    {
-      "id": "haris-musa-excel-mcp-server",
-      "version": "2.6.6",
-      "lastTried": "2026-12-30",
-      "attempts": 27,
-      "reason": "bad-launch"
     },
     {
       "id": "marker-inc-korea-autorag",
@@ -305,13 +305,6 @@
       "lastTried": "2026-12-23",
       "attempts": 10,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "mocopo-cli",
-      "version": "0.9.0",
-      "lastTried": "2026-12-23",
-      "attempts": 1,
-      "reason": "exited-no-error"
     },
     {
       "id": "darkzogx-youtube-automation-agent",
