@@ -233,6 +233,24 @@
       "url": "https://github.com/plugmcp-ai/plugmcp-mcp/issues/3",
       "badgeAtNotice": false,
       "author": "sealmark-bot"
+    },
+    {
+      "channel": "issue",
+      "id": "albert-weasker-niubigeo",
+      "repo": "Albert-Weasker/niubigeo",
+      "also": [],
+      "at": "2027-01-02",
+      "postedAt": "2027-01-02T07:13:13.706Z",
+      "version": "1.1.1",
+      "letter": "B",
+      "failing": [],
+      "named": [
+        "robust-input"
+      ],
+      "number": 288,
+      "url": "https://github.com/Albert-Weasker/niubigeo/issues/288",
+      "badgeAtNotice": false,
+      "author": "sealmark-bot"
     }
   ],
   "emails": [],
@@ -295,13 +313,6 @@
   "failures": [],
   "negative": [],
   "runs": [
-    {
-      "date": "2026-12-20",
-      "live": true,
-      "eligible": 0,
-      "sent": 0,
-      "explained": false
-    },
     {
       "date": "2026-12-20",
       "live": true,
@@ -503,6 +514,13 @@
       "live": true,
       "eligible": 0,
       "sent": 0,
+      "explained": false
+    },
+    {
+      "date": "2027-01-02",
+      "live": true,
+      "eligible": 1,
+      "sent": 1,
       "explained": false
     }
   ],

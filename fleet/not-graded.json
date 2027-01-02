@@ -1,17 +1,52 @@
 {
   "count": 178,
   "byReason": {
-    "missing-runtime": 14,
     "exited-no-error": 72,
-    "bad-launch": 22,
     "initialize-timeout": 17,
     "dependency-resolution": 30,
+    "bad-launch": 22,
+    "missing-runtime": 14,
     "needs-credentials": 15,
     "not-mcp-server": 3,
     "needs-service": 4,
     "unknown": 1
   },
   "servers": [
+    {
+      "id": "open-webui-mcpo",
+      "version": "0.1.1",
+      "lastTried": "2027-01-02",
+      "attempts": 7,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "ruvnet-ruflo",
+      "version": "3.88.29",
+      "lastTried": "2027-01-02",
+      "attempts": 39,
+      "reason": "initialize-timeout"
+    },
+    {
+      "id": "vitali87-code-graph-rag",
+      "version": "0.12.0",
+      "lastTried": "2027-01-02",
+      "attempts": 11,
+      "reason": "dependency-resolution"
+    },
+    {
+      "id": "wiltodelta-remove-ai-watermarks",
+      "version": "0.94.12",
+      "lastTried": "2027-01-02",
+      "attempts": 3,
+      "reason": "exited-no-error"
+    },
+    {
+      "id": "xbrlkit",
+      "version": "0.34.2",
+      "lastTried": "2027-01-02",
+      "attempts": 31,
+      "reason": "bad-launch"
+    },
     {
       "id": "chrisryugj-kordoc",
       "version": "4.26.42",
@@ -39,13 +74,6 @@
       "lastTried": "2027-01-01",
       "attempts": 28,
       "reason": "bad-launch"
-    },
-    {
-      "id": "ruvnet-ruflo",
-      "version": "3.88.26",
-      "lastTried": "2027-01-01",
-      "attempts": 38,
-      "reason": "initialize-timeout"
     },
     {
       "id": "samuelgursky-davinci-resolve-mcp",
@@ -90,32 +118,11 @@
       "reason": "missing-runtime"
     },
     {
-      "id": "open-webui-mcpo",
-      "version": "0.0.25",
-      "lastTried": "2026-12-31",
-      "attempts": 6,
-      "reason": "exited-no-error"
-    },
-    {
       "id": "trailhq-trail-code",
       "version": "0.35.3",
       "lastTried": "2026-12-31",
       "attempts": 6,
       "reason": "initialize-timeout"
-    },
-    {
-      "id": "wiltodelta-remove-ai-watermarks",
-      "version": "0.94.11",
-      "lastTried": "2026-12-31",
-      "attempts": 2,
-      "reason": "exited-no-error"
-    },
-    {
-      "id": "xbrlkit",
-      "version": "0.34.1",
-      "lastTried": "2026-12-31",
-      "attempts": 30,
-      "reason": "bad-launch"
     },
     {
       "id": "zhouxiaoka-autoclip",
@@ -235,13 +242,6 @@
       "lastTried": "2026-12-28",
       "attempts": 4,
       "reason": "bad-launch"
-    },
-    {
-      "id": "vitali87-code-graph-rag",
-      "version": "0.11.0",
-      "lastTried": "2026-12-28",
-      "attempts": 10,
-      "reason": "dependency-resolution"
     },
     {
       "id": "feder-cr-jobs-applier-ai-agent",
